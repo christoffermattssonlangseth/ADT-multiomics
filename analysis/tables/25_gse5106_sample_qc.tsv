@@ -1,0 +1,20 @@
+sample	title	data_processing	platform_id	treatment	array_label	PC1	PC2	PC3	median_sample_r	median_sample_r_robust_z	exact_duplicate_profile	missing_n	raw_q0	raw_q5	raw_q50	raw_q95	raw_q100	excluded_in_sensitivity
+GSM113921	Placebo treated, HIV-1 positive male, day 14 (1)	GCOSv1.2	GPL571	Placebo	P1	-7.8460765	25.833068	-4.0519593	0.90127167	0.97481297	False	0	0.3	4.6	107.8	3514.1	64105.3	False
+GSM115323	Placebo treated, HIV-1 positive male, day 14 (2)	GCOSv1.2	GPL571	Placebo	P2	-6.9730456	49.487576	-8.2410247	0.88993344	-0.96520585	False	0	0.3	4.6	108.9	3426.42	102937.1	False
+GSM115325	Placebo treated, HIV-1 positive male, day 14 (3)	GCOSv1.2	GPL571	Placebo	P3	-31.291277	-24.648486	19.949766	0.90332533	1.326204	False	0	0.1	3.9	114.1	3412.92	48092.2	False
+GSM115326	Placebo treated, HIV-1 positive male, day 14 (4)	GCOSv1.2	GPL571	Placebo	P4	-30.916953	-0.39077236	45.316259	0.89124024	-0.74160743	False	0	0.2	3.9	106.9	3560.8	83599.4	False
+GSM115327	Placebo treated, HIV-1 positive male, day 14 (5)	GCOSv1.2	GPL571	Placebo	P5	7.7217094	13.474123	10.676999	0.89257148	-0.51382534	False	0	0.6	5.1	111.9	3511.96	70334.2	False
+GSM115328	Placebo treated, HIV-1 positive male, day 14 (6)	GCOSv1.2	GPL571	Placebo	P6	-2.1820082	-52.310787	-27.441875	0.89689531	0.22600067	False	0	0.3	4.2	122.4	3282.72	53991.3	False
+GSM115329	Placebo treated, HIV-1 positive male, day 14 (7)	GCOSv1.2	GPL571	Placebo	P7	-0.62294133	-54.41335	13.750081	0.89531258	-0.044811562	False	0	0.6	5.3	128.3	3364.9	53711	False
+GSM115330	Placebo treated, HIV-1 positive male, day 14 (8)	GCOSv1.2	GPL571	Placebo	P8	16.686138	8.3731833	-39.572502	0.89467541	-0.15383467	False	0	0.6	4.5	110.3	3468.88	59230.8	False
+GSM115331	Placebo treated, HIV-1 positive male, day 14 (9)	GCOSv1.2	GPL571	Placebo	P9	5.3588828	-48.055037	-7.0831229	0.89557448	0	False	0	0.4	4.7	120.3	3434.72	58899.6	False
+GSM115332	Testosterone treated, HIV-1 positive male, day 14 (1)	GCOSv1.2	GPL571	Testosterone	T1	-24.096072	17.02856	2.7916316	0.90070804	0.87837385	False	0	0.2	4.2	107.8	3508.3	61522.6	False
+GSM115333	Testosterone treated, HIV-1 positive male, day 14 (2)	GCOSv1.2	GPL571	Testosterone	T2	-18.27626	36.601243	-6.1096015	0.89584175	0.04573132	False	0	0.3	4	102.6	3583.12	86215.5	False
+GSM115334	Testosterone treated, HIV-1 positive male, day 14 (3)	GCOSv1.2	GPL571	Testosterone	T3	-15.764956	-29.373228	26.583213	0.89951646	0.67448975	False	0	0.3	5	121.5	3399.54	57315.8	False
+GSM115335	Testosterone treated, HIV-1 positive male, day 14 (4)	GCOSv1.2	GPL571	Testosterone	T4	-2.0324197	26.846637	24.801544	0.89222094	-0.57380477	False	0	0.2	5.2	118.3	3434.64	87957.9	False
+GSM115336	Testosterone treated, HIV-1 positive male, day 14 (5)	GCOSv1.2	GPL571	Testosterone	T5	-33.884477	12.347295	2.6374189	0.90147846	1.010196	False	0	0.4	4	109.8	3530.28	65251.1	False
+GSM115337	Testosterone treated, HIV-1 positive male, day 14 (6)	GCOSv1.2	GPL571	Testosterone	T6	-20.252014	19.592193	24.422797	0.89530496	-0.046116539	False	0	0.2	4.4	106.7	3520.02	82805.6	False
+GSM115338	Testosterone treated, HIV-1 positive male, day 14 (7)	GCOSv1.2	GPL571	Testosterone	T7	-8.6921894	12.801098	-51.174451	0.896786	0.20729664	False	0	0.3	4.3	104.2	3572.46	53638.8	False
+GSM115339	Testosterone treated, HIV-1 positive male, day 14 (8)	GCOSv1.2	GPL571	Testosterone	T8	51.277748	6.1647392	-41.237645	0.8720283	-4.0288505	False	0	0.3	5.1	115.2	3324.86	83115.7	False
+GSM115340	Testosterone treated, HIV-1 positive male, day 14 (9)	GCOSv1.2	GPL571	Testosterone	T9	-6.1435143	-25.267285	-25.289213	0.90446154	1.5206135	False	0	0.2	4.6	120.1	3412.72	55482.2	False
+GSM115341	Testosterone treated, HIV-1 positive male, day 14 (10)	GCOSv1.2	GPL571	Testosterone	T10	127.92973	5.9092305	39.271685	0.81298198	-14.131928	False	0	1.1	7.6	142.9	3294.38	139234.4	True

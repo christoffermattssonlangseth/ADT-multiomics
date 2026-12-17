@@ -1,0 +1,5 @@
+model	k	complete_groups	cluster_sizes	silhouette	mean_coassignment_within	mean_coassignment_between
+all19	2	998	18;1	0.61597502	1	0
+all19	3	998	8;10;1	0.21620213	0.93830137	0.058081633
+drop2	2	1563	8;9	0.21206768	0.92496875	0.11363889
+drop2	3	1563	5;9;3	0.17114288	0.90518367	0.070988506

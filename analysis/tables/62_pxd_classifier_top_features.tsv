@@ -1,0 +1,181 @@
+protein_group	eligible_folds	selected_folds	n_positive	n_negative	cohort	model	n_folds	selection_fraction	mean_coef_all_folds	mean_abs_coef_all_folds	direction	gene	Genes	First.Protein.Description	hallmark_oxphos	mitocarta_complexes	differential_model	prior_log2FC	prior_t	prior_q	prior_DA_abs_t_rank	stability_rank
+P55290	19	19	19	0	all19	elastic_net	19	1	0.002003778	0.002003778	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	all19_observed	0.25388203	2.9088856	0.57587344	4	1
+P02792	19	19	19	0	all19	elastic_net	19	1	0.001895874	0.001895874	higher at month 6	FTL	FTL	Ferritin light chain	False	False	all19_observed	0.92664373	3.7742551	0.57587344	1	2
+Q06828	19	19	19	0	all19	elastic_net	19	1	0.001727921	0.001727921	higher at month 6	FMOD	FMOD	Fibromodulin	False	False	all19_observed	2.2032593	2.3559508	0.57587344	38	3
+Q15717	19	19	19	0	all19	elastic_net	19	1	0.0016177539	0.0016177539	higher at month 6	ELAVL1	ELAVL1	ELAV-like protein 1	False	False	all19_observed	0.20264692	2.6732296	0.57587344	12	4
+P07902	19	19	19	0	all19	elastic_net	19	1	0.0015262767	0.0015262767	higher at month 6	GALT	GALT	Galactose-1-phosphate uridylyltransferase	False	False	all19_observed	0.26219925	2.2415063	0.57587344	60	5
+P26368	19	19	19	0	all19	elastic_net	19	1	0.0015089804	0.0015089804	higher at month 6	U2AF2	U2AF2	Splicing factor U2AF 65 kDa subunit	False	False	all19_observed	0.17544283	1.8659872	0.57587344	213	6
+P46060	19	19	19	0	all19	elastic_net	19	1	0.0014663861	0.0014663861	higher at month 6	RANGAP1	RANGAP1	Ran GTPase-activating protein 1	False	False	all19_observed	0.29940546	2.3470335	0.57587344	41	7
+O75323	19	19	0	19	all19	elastic_net	19	1	-0.0014563814	0.0014563814	lower at month 6	NIPSNAP2	NIPSNAP2	Protein NipSnap homolog 2	False	False	all19_observed	-0.32362607	-2.3446328	0.57587344	42	8
+Q9BRT2	19	19	0	19	all19	elastic_net	19	1	-0.0014181742	0.0014181742	lower at month 6	UQCC2	UQCC2	Ubiquinol-cytochrome c reductase complex assembly factor 2	False	True	all19_observed	-0.31004776	-2.6973716	0.57587344	11	9
+Q13057	19	19	0	19	all19	elastic_net	19	1	-0.0014076315	0.0014076315	lower at month 6	COASY	COASY	Bifunctional coenzyme A synthase	False	False	all19_observed	-0.20553569	-1.9610617	0.57587344	177	10
+Q15642	19	19	0	19	all19	elastic_net	19	1	-0.0013922283	0.0013922283	lower at month 6	TRIP10	TRIP10	Cdc42-interacting protein 4	False	False	all19_observed	-0.18056176	-2.0480496	0.57587344	120	11
+O43583	19	19	0	19	all19	elastic_net	19	1	-0.0013839809	0.0013839809	lower at month 6	DENR	DENR	Density-regulated protein	False	False	all19_observed	-0.1804871	-2.1462186	0.57587344	89	12
+Q04446	19	19	0	19	all19	elastic_net	19	1	-0.0012945965	0.0012945965	lower at month 6	GBE1	GBE1	1,4-alpha-glucan-branching enzyme	False	False	all19_observed	-0.34735673	-2.7113555	0.57587344	10	13
+P35443	19	19	19	0	all19	elastic_net	19	1	0.0012660413	0.0012660413	higher at month 6	THBS4	THBS4	Thrombospondin-4	False	False	all19_observed	0.87457775	2.1330952	0.57587344	93	14
+P17931	19	19	19	0	all19	elastic_net	19	1	0.0012628966	0.0012628966	higher at month 6	LGALS3	LGALS3	Galectin-3	False	False	all19_observed	0.57472417	2.1609488	0.57587344	85	15
+P55290	19	19	19	0	all19	elastic_net_run	19	1	0.0020033065	0.0020033065	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	all19_observed	0.25388203	2.9088856	0.57587344	4	1
+P02792	19	19	19	0	all19	elastic_net_run	19	1	0.0018954507	0.0018954507	higher at month 6	FTL	FTL	Ferritin light chain	False	False	all19_observed	0.92664373	3.7742551	0.57587344	1	2
+Q06828	19	19	19	0	all19	elastic_net_run	19	1	0.0017275578	0.0017275578	higher at month 6	FMOD	FMOD	Fibromodulin	False	False	all19_observed	2.2032593	2.3559508	0.57587344	38	3
+Q15717	19	19	19	0	all19	elastic_net_run	19	1	0.0016173877	0.0016173877	higher at month 6	ELAVL1	ELAVL1	ELAV-like protein 1	False	False	all19_observed	0.20264692	2.6732296	0.57587344	12	4
+P07902	19	19	19	0	all19	elastic_net_run	19	1	0.0015259214	0.0015259214	higher at month 6	GALT	GALT	Galactose-1-phosphate uridylyltransferase	False	False	all19_observed	0.26219925	2.2415063	0.57587344	60	5
+P26368	19	19	19	0	all19	elastic_net_run	19	1	0.0015086367	0.0015086367	higher at month 6	U2AF2	U2AF2	Splicing factor U2AF 65 kDa subunit	False	False	all19_observed	0.17544283	1.8659872	0.57587344	213	6
+P46060	19	19	19	0	all19	elastic_net_run	19	1	0.0014660649	0.0014660649	higher at month 6	RANGAP1	RANGAP1	Ran GTPase-activating protein 1	False	False	all19_observed	0.29940546	2.3470335	0.57587344	41	7
+O75323	19	19	0	19	all19	elastic_net_run	19	1	-0.0014560853	0.0014560853	lower at month 6	NIPSNAP2	NIPSNAP2	Protein NipSnap homolog 2	False	False	all19_observed	-0.32362607	-2.3446328	0.57587344	42	8
+Q9BRT2	19	19	0	19	all19	elastic_net_run	19	1	-0.0014178702	0.0014178702	lower at month 6	UQCC2	UQCC2	Ubiquinol-cytochrome c reductase complex assembly factor 2	False	True	all19_observed	-0.31004776	-2.6973716	0.57587344	11	9
+Q13057	19	19	0	19	all19	elastic_net_run	19	1	-0.0014072947	0.0014072947	lower at month 6	COASY	COASY	Bifunctional coenzyme A synthase	False	False	all19_observed	-0.20553569	-1.9610617	0.57587344	177	10
+Q15642	19	19	0	19	all19	elastic_net_run	19	1	-0.0013919354	0.0013919354	lower at month 6	TRIP10	TRIP10	Cdc42-interacting protein 4	False	False	all19_observed	-0.18056176	-2.0480496	0.57587344	120	11
+O43583	19	19	0	19	all19	elastic_net_run	19	1	-0.0013836719	0.0013836719	lower at month 6	DENR	DENR	Density-regulated protein	False	False	all19_observed	-0.1804871	-2.1462186	0.57587344	89	12
+Q04446	19	19	0	19	all19	elastic_net_run	19	1	-0.0012943279	0.0012943279	lower at month 6	GBE1	GBE1	1,4-alpha-glucan-branching enzyme	False	False	all19_observed	-0.34735673	-2.7113555	0.57587344	10	13
+P35443	19	19	19	0	all19	elastic_net_run	19	1	0.0012657804	0.0012657804	higher at month 6	THBS4	THBS4	Thrombospondin-4	False	False	all19_observed	0.87457775	2.1330952	0.57587344	93	14
+P17931	19	19	19	0	all19	elastic_net_run	19	1	0.0012626186	0.0012626186	higher at month 6	LGALS3	LGALS3	Galectin-3	False	False	all19_observed	0.57472417	2.1609488	0.57587344	85	15
+P55290	19	19	19	0	all19	paired_elastic_net	19	1	0.0037672279	0.0037672279	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	all19_observed	0.25388203	2.9088856	0.57587344	4	1
+Q06828	19	19	19	0	all19	paired_elastic_net	19	1	0.0032177579	0.0032177579	higher at month 6	FMOD	FMOD	Fibromodulin	False	False	all19_observed	2.2032593	2.3559508	0.57587344	38	2
+P02792	19	19	19	0	all19	paired_elastic_net	19	1	0.0031070113	0.0031070113	higher at month 6	FTL	FTL	Ferritin light chain	False	False	all19_observed	0.92664373	3.7742551	0.57587344	1	3
+Q15717	19	19	19	0	all19	paired_elastic_net	19	1	0.0030687793	0.0030687793	higher at month 6	ELAVL1	ELAVL1	ELAV-like protein 1	False	False	all19_observed	0.20264692	2.6732296	0.57587344	12	4
+P07902	19	19	19	0	all19	paired_elastic_net	19	1	0.0028155675	0.0028155675	higher at month 6	GALT	GALT	Galactose-1-phosphate uridylyltransferase	False	False	all19_observed	0.26219925	2.2415063	0.57587344	60	5
+P46060	19	19	19	0	all19	paired_elastic_net	19	1	0.002730579	0.002730579	higher at month 6	RANGAP1	RANGAP1	Ran GTPase-activating protein 1	False	False	all19_observed	0.29940546	2.3470335	0.57587344	41	6
+O75323	19	19	0	19	all19	paired_elastic_net	19	1	-0.0025254604	0.0025254604	lower at month 6	NIPSNAP2	NIPSNAP2	Protein NipSnap homolog 2	False	False	all19_observed	-0.32362607	-2.3446328	0.57587344	42	7
+Q9BRT2	19	19	0	19	all19	paired_elastic_net	19	1	-0.0024856192	0.0024856192	lower at month 6	UQCC2	UQCC2	Ubiquinol-cytochrome c reductase complex assembly factor 2	False	True	all19_observed	-0.31004776	-2.6973716	0.57587344	11	8
+P26368	19	19	19	0	all19	paired_elastic_net	19	1	0.002466189	0.002466189	higher at month 6	U2AF2	U2AF2	Splicing factor U2AF 65 kDa subunit	False	False	all19_observed	0.17544283	1.8659872	0.57587344	213	9
+Q8N4H5	19	19	0	19	all19	paired_elastic_net	19	1	-0.0023989337	0.0023989337	lower at month 6	TOMM5	TOMM5	Mitochondrial import receptor subunit TOM5 homolog	False	False	all19_observed	-0.26954514	-3.0741044	0.57587344	3	10
+Q13057	19	19	0	19	all19	paired_elastic_net	19	1	-0.0023809686	0.0023809686	lower at month 6	COASY	COASY	Bifunctional coenzyme A synthase	False	False	all19_observed	-0.20553569	-1.9610617	0.57587344	177	11
+Q96IJ6	19	19	19	0	all19	paired_elastic_net	19	1	0.0022961805	0.0022961805	higher at month 6	GMPPA	GMPPA	Mannose-1-phosphate guanyltransferase alpha	False	False	all19_observed	0.28257069	2.8760956	0.57587344	6	12
+Q04446	19	19	0	19	all19	paired_elastic_net	19	1	-0.0022700788	0.0022700788	lower at month 6	GBE1	GBE1	1,4-alpha-glucan-branching enzyme	False	False	all19_observed	-0.34735673	-2.7113555	0.57587344	10	13
+Q15642	19	19	0	19	all19	paired_elastic_net	19	1	-0.0022148037	0.0022148037	lower at month 6	TRIP10	TRIP10	Cdc42-interacting protein 4	False	False	all19_observed	-0.18056176	-2.0480496	0.57587344	120	14
+Q9H0N5	19	19	0	19	all19	paired_elastic_net	19	1	-0.0022070274	0.0022070274	lower at month 6	PCBD2	PCBD2	Pterin-4-alpha-carbinolamine dehydratase 2	False	False	all19_observed	-0.26669274	-2.3741302	0.57587344	35	15
+P55290	19	19	19	0	all19	sparse	19	1	0.51753791	0.51753791	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	all19_observed	0.25388203	2.9088856	0.57587344	4	1
+P02792	19	19	19	0	all19	sparse	19	1	0.42712823	0.42712823	higher at month 6	FTL	FTL	Ferritin light chain	False	False	all19_observed	0.92664373	3.7742551	0.57587344	1	2
+P11766	19	16	0	16	all19	sparse	19	0.84210526	-0.34515743	0.34515743	lower at month 6	ADH5	ADH5	Alcohol dehydrogenase class-3	False	False	all19_observed	-0.23167333	-2.9024332	0.57587344	5	3
+Q9H9B4	19	10	0	10	all19	sparse	19	0.52631579	-0.19824043	0.19824043	lower at month 6	SFXN1	SFXN1	Sideroflexin-1	False	False	all19_observed	-0.27412585	-2.852152	0.57587344	7	4
+Q96IJ6	19	10	10	0	all19	sparse	19	0.52631579	0.19190409	0.19190409	higher at month 6	GMPPA	GMPPA	Mannose-1-phosphate guanyltransferase alpha	False	False	all19_observed	0.28257069	2.8760956	0.57587344	6	5
+Q06828	19	9	9	0	all19	sparse	19	0.47368421	0.15316673	0.15316673	higher at month 6	FMOD	FMOD	Fibromodulin	False	False	all19_observed	2.2032593	2.3559508	0.57587344	38	6
+Q15717	19	9	9	0	all19	sparse	19	0.47368421	0.10040256	0.10040256	higher at month 6	ELAVL1	ELAVL1	ELAV-like protein 1	False	False	all19_observed	0.20264692	2.6732296	0.57587344	12	7
+Q8N4H5	19	6	0	6	all19	sparse	19	0.31578947	-0.08855354	0.08855354	lower at month 6	TOMM5	TOMM5	Mitochondrial import receptor subunit TOM5 homolog	False	False	all19_observed	-0.26954514	-3.0741044	0.57587344	3	8
+Q9BRT2	19	6	0	6	all19	sparse	19	0.31578947	-0.054553866	0.054553866	lower at month 6	UQCC2	UQCC2	Ubiquinol-cytochrome c reductase complex assembly factor 2	False	True	all19_observed	-0.31004776	-2.6973716	0.57587344	11	9
+P61158	19	3	3	0	all19	sparse	19	0.15789474	0.023897093	0.023897093	higher at month 6	ACTR3	ACTR3	Actin-related protein 3	False	False	all19_observed	0.14917762	2.0747686	0.57587344	110	10
+Q15642	19	3	0	3	all19	sparse	19	0.15789474	-0.022936858	0.022936858	lower at month 6	TRIP10	TRIP10	Cdc42-interacting protein 4	False	False	all19_observed	-0.18056176	-2.0480496	0.57587344	120	11
+P14406	19	3	0	3	all19	sparse	19	0.15789474	-0.020263768	0.020263768	lower at month 6	COX7A2	COX7A2	Cytochrome c oxidase subunit 7A2, mitochondrial	True	True	all19_observed	-0.36037322	-3.1190387	0.57587344	2	12
+Q8NBX0	19	3	1	2	all19	sparse	19	0.15789474	-0.00107119	0.0018200379	lower at month 6	SCCPDH	SCCPDH	Saccharopine dehydrogenase-like oxidoreductase	False	False	all19_observed	-0.19589313	-2.309287	0.57587344	47	13
+P19367	19	2	0	2	all19	sparse	19	0.10526316	-0.013026551	0.013026551	lower at month 6	HK1	HK1	Hexokinase-1	False	False	all19_observed	-0.42670334	-2.6679927	0.57587344	13	14
+Q04446	19	2	0	2	all19	sparse	19	0.10526316	-0.0064582059	0.0064582059	lower at month 6	GBE1	GBE1	1,4-alpha-glucan-branching enzyme	False	False	all19_observed	-0.34735673	-2.7113555	0.57587344	10	15
+P02792	18	18	18	0	drop79	elastic_net	18	1	0.0021399054	0.0021399054	higher at month 6	FTL	FTL	Ferritin light chain	False	False	drop79_observed	0.97065585	3.8404197	0.63447693	1	1
+P55290	18	18	18	0	drop79	elastic_net	18	1	0.0018878682	0.0018878682	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	drop79_observed	0.25388203	3.0457104	0.63447693	6	2
+P07902	18	18	18	0	drop79	elastic_net	18	1	0.0018018916	0.0018018916	higher at month 6	GALT	GALT	Galactose-1-phosphate uridylyltransferase	False	False	drop79_observed	0.17438378	2.0683675	0.63447693	128	3
+Q15717	18	18	18	0	drop79	elastic_net	18	1	0.0017413479	0.0017413479	higher at month 6	ELAVL1	ELAVL1	ELAV-like protein 1	False	False	drop79_observed	0.20264692	2.8398799	0.63447693	11	4
+Q06828	18	18	18	0	drop79	elastic_net	18	1	0.0015989428	0.0015989428	higher at month 6	FMOD	FMOD	Fibromodulin	False	False	drop79_observed	2.010787	2.030215	0.63447693	150	5
+Q13057	18	18	0	18	drop79	elastic_net	18	1	-0.0015876211	0.0015876211	lower at month 6	COASY	COASY	Bifunctional coenzyme A synthase	False	False	drop79_observed	-0.22716777	-2.1628268	0.63447693	93	6
+O75323	18	18	0	18	drop79	elastic_net	18	1	-0.0014889352	0.0014889352	lower at month 6	NIPSNAP2	NIPSNAP2	Protein NipSnap homolog 2	False	False	drop79_observed	-0.32362607	-2.3926462	0.63447693	44	7
+Q8N4H5	18	18	0	18	drop79	elastic_net	18	1	-0.0014725842	0.0014725842	lower at month 6	TOMM5	TOMM5	Mitochondrial import receptor subunit TOM5 homolog	False	False	drop79_observed	-0.26954514	-3.2174001	0.63447693	4	8
+P45880	18	18	0	18	drop79	elastic_net	18	1	-0.0013877056	0.0013877056	lower at month 6	VDAC2	VDAC2	Voltage-dependent anion-selective channel protein 2	True	False	drop79_observed	-0.4033528	-3.2729257	0.63447693	3	9
+O43583	18	18	0	18	drop79	elastic_net	18	1	-0.0013743969	0.0013743969	lower at month 6	DENR	DENR	Density-regulated protein	False	False	drop79_observed	-0.18446177	-2.1801793	0.63447693	86	10
+P46060	18	18	18	0	drop79	elastic_net	18	1	0.0013648524	0.0013648524	higher at month 6	RANGAP1	RANGAP1	Ran GTPase-activating protein 1	False	False	drop79_observed	0.26700386	2.0916395	0.63447693	120	11
+P26368	18	18	18	0	drop79	elastic_net	18	1	0.001351095	0.001351095	higher at month 6	U2AF2	U2AF2	Splicing factor U2AF 65 kDa subunit	False	False	drop79_observed	0.17544283	1.9508437	0.63822455	181	12
+P26885	18	18	18	0	drop79	elastic_net	18	1	0.0013129353	0.0013129353	higher at month 6	FKBP2	FKBP2	Peptidyl-prolyl cis-trans isomerase FKBP2	False	False	drop79_observed	0.15114981	2.109312	0.63447693	112	13
+P21796	18	18	0	18	drop79	elastic_net	18	1	-0.0013038434	0.0013038434	lower at month 6	VDAC1	VDAC1	Voltage-dependent anion-selective channel protein 1	True	False	drop79_observed	-0.38206999	-2.9417357	0.63447693	9	14
+Q9BRT2	18	18	0	18	drop79	elastic_net	18	1	-0.0012922505	0.0012922505	lower at month 6	UQCC2	UQCC2	Ubiquinol-cytochrome c reductase complex assembly factor 2	False	True	drop79_observed	-0.31004776	-2.7731339	0.63447693	13	15
+P02792	18	18	18	0	drop79	elastic_net_run	18	1	0.0021395346	0.0021395346	higher at month 6	FTL	FTL	Ferritin light chain	False	False	drop79_observed	0.97065585	3.8404197	0.63447693	1	1
+P55290	18	18	18	0	drop79	elastic_net_run	18	1	0.0018875481	0.0018875481	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	drop79_observed	0.25388203	3.0457104	0.63447693	6	2
+P07902	18	18	18	0	drop79	elastic_net_run	18	1	0.0018019826	0.0018019826	higher at month 6	GALT	GALT	Galactose-1-phosphate uridylyltransferase	False	False	drop79_observed	0.17438378	2.0683675	0.63447693	128	3
+Q15717	18	18	18	0	drop79	elastic_net_run	18	1	0.0017411696	0.0017411696	higher at month 6	ELAVL1	ELAVL1	ELAV-like protein 1	False	False	drop79_observed	0.20264692	2.8398799	0.63447693	11	4
+Q06828	18	18	18	0	drop79	elastic_net_run	18	1	0.0015986825	0.0015986825	higher at month 6	FMOD	FMOD	Fibromodulin	False	False	drop79_observed	2.010787	2.030215	0.63447693	150	5
+Q13057	18	18	0	18	drop79	elastic_net_run	18	1	-0.0015876398	0.0015876398	lower at month 6	COASY	COASY	Bifunctional coenzyme A synthase	False	False	drop79_observed	-0.22716777	-2.1628268	0.63447693	93	6
+O75323	18	18	0	18	drop79	elastic_net_run	18	1	-0.0014886691	0.0014886691	lower at month 6	NIPSNAP2	NIPSNAP2	Protein NipSnap homolog 2	False	False	drop79_observed	-0.32362607	-2.3926462	0.63447693	44	7
+Q8N4H5	18	18	0	18	drop79	elastic_net_run	18	1	-0.0014723366	0.0014723366	lower at month 6	TOMM5	TOMM5	Mitochondrial import receptor subunit TOM5 homolog	False	False	drop79_observed	-0.26954514	-3.2174001	0.63447693	4	8
+P45880	18	18	0	18	drop79	elastic_net_run	18	1	-0.0013876257	0.0013876257	lower at month 6	VDAC2	VDAC2	Voltage-dependent anion-selective channel protein 2	True	False	drop79_observed	-0.4033528	-3.2729257	0.63447693	3	9
+O43583	18	18	0	18	drop79	elastic_net_run	18	1	-0.0013743487	0.0013743487	lower at month 6	DENR	DENR	Density-regulated protein	False	False	drop79_observed	-0.18446177	-2.1801793	0.63447693	86	10
+P46060	18	18	18	0	drop79	elastic_net_run	18	1	0.0013652061	0.0013652061	higher at month 6	RANGAP1	RANGAP1	Ran GTPase-activating protein 1	False	False	drop79_observed	0.26700386	2.0916395	0.63447693	120	11
+P26368	18	18	18	0	drop79	elastic_net_run	18	1	0.0013505642	0.0013505642	higher at month 6	U2AF2	U2AF2	Splicing factor U2AF 65 kDa subunit	False	False	drop79_observed	0.17544283	1.9508437	0.63822455	181	12
+P26885	18	18	18	0	drop79	elastic_net_run	18	1	0.0013126421	0.0013126421	higher at month 6	FKBP2	FKBP2	Peptidyl-prolyl cis-trans isomerase FKBP2	False	False	drop79_observed	0.15114981	2.109312	0.63447693	112	13
+P21796	18	18	0	18	drop79	elastic_net_run	18	1	-0.0013038619	0.0013038619	lower at month 6	VDAC1	VDAC1	Voltage-dependent anion-selective channel protein 1	True	False	drop79_observed	-0.38206999	-2.9417357	0.63447693	9	14
+Q9BRT2	18	18	0	18	drop79	elastic_net_run	18	1	-0.0012922886	0.0012922886	lower at month 6	UQCC2	UQCC2	Ubiquinol-cytochrome c reductase complex assembly factor 2	False	True	drop79_observed	-0.31004776	-2.7731339	0.63447693	13	15
+P02792	18	18	18	0	drop79	paired_elastic_net	18	1	0.0032773399	0.0032773399	higher at month 6	FTL	FTL	Ferritin light chain	False	False	drop79_observed	0.97065585	3.8404197	0.63447693	1	1
+P55290	18	18	18	0	drop79	paired_elastic_net	18	1	0.003264886	0.003264886	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	drop79_observed	0.25388203	3.0457104	0.63447693	6	2
+P07902	18	18	18	0	drop79	paired_elastic_net	18	1	0.0030819439	0.0030819439	higher at month 6	GALT	GALT	Galactose-1-phosphate uridylyltransferase	False	False	drop79_observed	0.17438378	2.0683675	0.63447693	128	3
+Q15717	18	18	18	0	drop79	paired_elastic_net	18	1	0.0029566036	0.0029566036	higher at month 6	ELAVL1	ELAVL1	ELAV-like protein 1	False	False	drop79_observed	0.20264692	2.8398799	0.63447693	11	4
+Q06828	18	18	18	0	drop79	paired_elastic_net	18	1	0.0027084215	0.0027084215	higher at month 6	FMOD	FMOD	Fibromodulin	False	False	drop79_observed	2.010787	2.030215	0.63447693	150	5
+Q8N4H5	18	18	0	18	drop79	paired_elastic_net	18	1	-0.0025343407	0.0025343407	lower at month 6	TOMM5	TOMM5	Mitochondrial import receptor subunit TOM5 homolog	False	False	drop79_observed	-0.26954514	-3.2174001	0.63447693	4	6
+Q13057	18	18	0	18	drop79	paired_elastic_net	18	1	-0.0025207316	0.0025207316	lower at month 6	COASY	COASY	Bifunctional coenzyme A synthase	False	False	drop79_observed	-0.22716777	-2.1628268	0.63447693	93	7
+O75323	18	18	0	18	drop79	paired_elastic_net	18	1	-0.0024327079	0.0024327079	lower at month 6	NIPSNAP2	NIPSNAP2	Protein NipSnap homolog 2	False	False	drop79_observed	-0.32362607	-2.3926462	0.63447693	44	8
+P45880	18	18	0	18	drop79	paired_elastic_net	18	1	-0.0023962962	0.0023962962	lower at month 6	VDAC2	VDAC2	Voltage-dependent anion-selective channel protein 2	True	False	drop79_observed	-0.4033528	-3.2729257	0.63447693	3	9
+P21796	18	18	0	18	drop79	paired_elastic_net	18	1	-0.002252367	0.002252367	lower at month 6	VDAC1	VDAC1	Voltage-dependent anion-selective channel protein 1	True	False	drop79_observed	-0.38206999	-2.9417357	0.63447693	9	10
+P46060	18	18	18	0	drop79	paired_elastic_net	18	1	0.0022107066	0.0022107066	higher at month 6	RANGAP1	RANGAP1	Ran GTPase-activating protein 1	False	False	drop79_observed	0.26700386	2.0916395	0.63447693	120	11
+P26368	18	18	18	0	drop79	paired_elastic_net	18	1	0.0021966617	0.0021966617	higher at month 6	U2AF2	U2AF2	Splicing factor U2AF 65 kDa subunit	False	False	drop79_observed	0.17544283	1.9508437	0.63822455	181	12
+Q9BRT2	18	18	0	18	drop79	paired_elastic_net	18	1	-0.0021478683	0.0021478683	lower at month 6	UQCC2	UQCC2	Ubiquinol-cytochrome c reductase complex assembly factor 2	False	True	drop79_observed	-0.31004776	-2.7731339	0.63447693	13	13
+O14548	18	18	0	18	drop79	paired_elastic_net	18	1	-0.0021328721	0.0021328721	lower at month 6	COX7A2L	COX7A2L	Cytochrome c oxidase subunit 7A-related protein, mitochondrial	True	True	drop79_observed	-0.31579214	-2.2509355	0.63447693	66	14
+P26885	18	18	18	0	drop79	paired_elastic_net	18	1	0.0021264814	0.0021264814	higher at month 6	FKBP2	FKBP2	Peptidyl-prolyl cis-trans isomerase FKBP2	False	False	drop79_observed	0.15114981	2.109312	0.63447693	112	15
+P02792	18	18	18	0	drop79	sparse	18	1	0.38976797	0.38976797	higher at month 6	FTL	FTL	Ferritin light chain	False	False	drop79_observed	0.97065585	3.8404197	0.63447693	1	1
+Q9H8H3	18	16	16	0	drop79	sparse	18	0.88888889	0.21874108	0.21874108	higher at month 6	TMT1A	TMT1A	Thiol S-methyltransferase TMT1A	False	False	drop79_observed	0.36656135	3.604202	0.63447693	2	2
+Q8N4H5	18	15	0	15	drop79	sparse	18	0.83333333	-0.25092514	0.25092514	lower at month 6	TOMM5	TOMM5	Mitochondrial import receptor subunit TOM5 homolog	False	False	drop79_observed	-0.26954514	-3.2174001	0.63447693	4	3
+Q15717	18	12	12	0	drop79	sparse	18	0.66666667	0.16292341	0.16292341	higher at month 6	ELAVL1	ELAVL1	ELAV-like protein 1	False	False	drop79_observed	0.20264692	2.8398799	0.63447693	11	4
+Q9H9B4	18	12	0	12	drop79	sparse	18	0.66666667	-0.097699487	0.097699487	lower at month 6	SFXN1	SFXN1	Sideroflexin-1	False	False	drop79_observed	-0.27412585	-2.9635643	0.63447693	8	5
+P14406	18	12	0	12	drop79	sparse	18	0.66666667	-0.057024401	0.057024401	lower at month 6	COX7A2	COX7A2	Cytochrome c oxidase subunit 7A2, mitochondrial	True	True	drop79_observed	-0.36037322	-3.2058398	0.63447693	5	6
+P11766	18	11	0	11	drop79	sparse	18	0.61111111	-0.16807202	0.16807202	lower at month 6	ADH5	ADH5	Alcohol dehydrogenase class-3	False	False	drop79_observed	-0.19588184	-2.7231465	0.63447693	15	7
+P45880	18	11	0	11	drop79	sparse	18	0.61111111	-0.062360041	0.062360041	lower at month 6	VDAC2	VDAC2	Voltage-dependent anion-selective channel protein 2	True	False	drop79_observed	-0.4033528	-3.2729257	0.63447693	3	8
+P55290	18	10	10	0	drop79	sparse	18	0.55555556	0.13677261	0.13677261	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	drop79_observed	0.25388203	3.0457104	0.63447693	6	9
+P09382	18	9	0	9	drop79	sparse	18	0.5	-0.096371889	0.096371889	lower at month 6	LGALS1	LGALS1	Galectin-1	False	False	drop79_observed	-0.17133225	-2.5309181	0.63447693	31	10
+Q04837	18	9	0	9	drop79	sparse	18	0.5	-0.074265391	0.074265391	lower at month 6	SSBP1	SSBP1	Single-stranded DNA-binding protein, mitochondrial	False	False	drop79_observed	-0.20905284	-2.7149638	0.63447693	16	11
+P35527	18	7	7	0	drop79	sparse	18	0.38888889	0.085863885	0.085863885	higher at month 6	KRT9	KRT9	Keratin, type I cytoskeletal 9	False	False	drop79_observed	1.1597273	3.0161316	0.63447693	7	12
+Q96IJ6	18	7	7	0	drop79	sparse	18	0.38888889	0.023617627	0.023617627	higher at month 6	GMPPA	GMPPA	Mannose-1-phosphate guanyltransferase alpha	False	False	drop79_observed	0.23443858	2.6556686	0.63447693	19	13
+P21796	18	7	0	7	drop79	sparse	18	0.38888889	-0.016074281	0.016074281	lower at month 6	VDAC1	VDAC1	Voltage-dependent anion-selective channel protein 1	True	False	drop79_observed	-0.38206999	-2.9417357	0.63447693	9	14
+Q9GZY8	18	6	0	6	drop79	sparse	18	0.33333333	-0.035493806	0.035493806	lower at month 6	MFF	MFF	Mitochondrial fission factor	False	False	drop79_observed	-0.14285678	-2.0227762	0.63447693	152	15
+P02792	17	17	17	0	drop79_58	elastic_net	17	1	0.0057825515	0.0057825515	higher at month 6	FTL	FTL	Ferritin light chain	False	False	drop2_observed	1.0494547	4.1186242	0.070934497	6	1
+P26368	17	17	17	0	drop79_58	elastic_net	17	1	0.0056370845	0.0056370845	higher at month 6	U2AF2	U2AF2	Splicing factor U2AF 65 kDa subunit	False	False	drop2_observed	0.21379623	2.534746	0.11218317	322	2
+P46976	17	17	0	17	drop79_58	elastic_net	17	1	-0.0055890638	0.0055890638	lower at month 6	GYG1	GYG1	Glycogenin-1	False	False	drop2_observed	-0.33615874	-3.4071111	0.070934497	69	3
+O43768	17	17	0	17	drop79_58	elastic_net	17	1	-0.0055263993	0.0055263993	lower at month 6	ENSA	ENSA	Alpha-endosulfine	False	False	drop2_observed	-0.27236754	-3.499512	0.070934497	57	4
+Q13057	17	17	0	17	drop79_58	elastic_net	17	1	-0.005182608	0.005182608	lower at month 6	COASY	COASY	Bifunctional coenzyme A synthase	False	False	drop2_observed	-0.25140953	-2.3700391	0.132205	383	5
+P07902	17	17	17	0	drop79_58	elastic_net	17	1	0.0051818103	0.0051818103	higher at month 6	GALT	GALT	Galactose-1-phosphate uridylyltransferase	False	False	drop2_observed	0.14098421	1.7708764	0.24478899	678	6
+P17931	17	17	17	0	drop79_58	elastic_net	17	1	0.0049199559	0.0049199559	higher at month 6	LGALS3	LGALS3	Galectin-3	False	False	drop2_observed	0.72265564	3.6113404	0.070934497	39	7
+P17174	17	17	0	17	drop79_58	elastic_net	17	1	-0.0047248262	0.0047248262	lower at month 6	GOT1	GOT1	Aspartate aminotransferase, cytoplasmic	False	False	drop2_observed	-0.34577543	-4.418948	0.070934497	3	8
+P55290	17	17	17	0	drop79_58	elastic_net	17	1	0.0046924588	0.0046924588	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	drop2_observed	0.23766478	2.8405889	0.085975959	216	9
+O75323	17	17	0	17	drop79_58	elastic_net	17	1	-0.004674867	0.004674867	lower at month 6	NIPSNAP2	NIPSNAP2	Protein NipSnap homolog 2	False	False	drop2_observed	-0.41810996	-3.9203596	0.070934497	14	10
+P60174	17	17	0	17	drop79_58	elastic_net	17	1	-0.0044474361	0.0044474361	lower at month 6	TPI1	TPI1	Triosephosphate isomerase	False	False	drop2_observed	-0.32262181	-4.7093746	0.070934497	1	11
+Q15642	17	17	0	17	drop79_58	elastic_net	17	1	-0.0044258085	0.0044258085	lower at month 6	TRIP10	TRIP10	Cdc42-interacting protein 4	False	False	drop2_observed	-0.23753213	-3.6169104	0.070934497	37	12
+Q9NVH6	17	17	0	17	drop79_58	elastic_net	17	1	-0.0044105379	0.0044105379	lower at month 6	TMLHE	TMLHE	Trimethyllysine dioxygenase, mitochondrial	False	False	drop2_observed	-0.48422641	-3.100527	0.070934497	143	13
+O60240	17	17	17	0	drop79_58	elastic_net	17	1	0.0043866515	0.0043866515	higher at month 6	PLIN1	PLIN1	Perilipin-1	False	False	drop2_observed	1.560669	2.6634037	0.10835402	273	14
+O43583	17	17	0	17	drop79_58	elastic_net	17	1	-0.0043796622	0.0043796622	lower at month 6	DENR	DENR	Density-regulated protein	False	False	drop2_observed	-0.22497011	-2.9253688	0.079133525	194	15
+P02792	17	17	17	0	drop79_58	elastic_net_run	17	1	0.0057812971	0.0057812971	higher at month 6	FTL	FTL	Ferritin light chain	False	False	drop2_observed	1.0494547	4.1186242	0.070934497	6	1
+P26368	17	17	17	0	drop79_58	elastic_net_run	17	1	0.005634307	0.005634307	higher at month 6	U2AF2	U2AF2	Splicing factor U2AF 65 kDa subunit	False	False	drop2_observed	0.21379623	2.534746	0.11218317	322	2
+P46976	17	17	0	17	drop79_58	elastic_net_run	17	1	-0.0055875757	0.0055875757	lower at month 6	GYG1	GYG1	Glycogenin-1	False	False	drop2_observed	-0.33615874	-3.4071111	0.070934497	69	3
+O43768	17	17	0	17	drop79_58	elastic_net_run	17	1	-0.0055264097	0.0055264097	lower at month 6	ENSA	ENSA	Alpha-endosulfine	False	False	drop2_observed	-0.27236754	-3.499512	0.070934497	57	4
+Q13057	17	17	0	17	drop79_58	elastic_net_run	17	1	-0.0051834551	0.0051834551	lower at month 6	COASY	COASY	Bifunctional coenzyme A synthase	False	False	drop2_observed	-0.25140953	-2.3700391	0.132205	383	5
+P07902	17	17	17	0	drop79_58	elastic_net_run	17	1	0.0051827668	0.0051827668	higher at month 6	GALT	GALT	Galactose-1-phosphate uridylyltransferase	False	False	drop2_observed	0.14098421	1.7708764	0.24478899	678	6
+P17931	17	17	17	0	drop79_58	elastic_net_run	17	1	0.0049176179	0.0049176179	higher at month 6	LGALS3	LGALS3	Galectin-3	False	False	drop2_observed	0.72265564	3.6113404	0.070934497	39	7
+P17174	17	17	0	17	drop79_58	elastic_net_run	17	1	-0.0047230793	0.0047230793	lower at month 6	GOT1	GOT1	Aspartate aminotransferase, cytoplasmic	False	False	drop2_observed	-0.34577543	-4.418948	0.070934497	3	8
+P55290	17	17	17	0	drop79_58	elastic_net_run	17	1	0.0046910513	0.0046910513	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	drop2_observed	0.23766478	2.8405889	0.085975959	216	9
+O75323	17	17	0	17	drop79_58	elastic_net_run	17	1	-0.0046732429	0.0046732429	lower at month 6	NIPSNAP2	NIPSNAP2	Protein NipSnap homolog 2	False	False	drop2_observed	-0.41810996	-3.9203596	0.070934497	14	10
+P60174	17	17	0	17	drop79_58	elastic_net_run	17	1	-0.0044470396	0.0044470396	lower at month 6	TPI1	TPI1	Triosephosphate isomerase	False	False	drop2_observed	-0.32262181	-4.7093746	0.070934497	1	11
+Q15642	17	17	0	17	drop79_58	elastic_net_run	17	1	-0.0044285971	0.0044285971	lower at month 6	TRIP10	TRIP10	Cdc42-interacting protein 4	False	False	drop2_observed	-0.23753213	-3.6169104	0.070934497	37	12
+Q9NVH6	17	17	0	17	drop79_58	elastic_net_run	17	1	-0.0044107231	0.0044107231	lower at month 6	TMLHE	TMLHE	Trimethyllysine dioxygenase, mitochondrial	False	False	drop2_observed	-0.48422641	-3.100527	0.070934497	143	13
+O60240	17	17	17	0	drop79_58	elastic_net_run	17	1	0.0043872828	0.0043872828	higher at month 6	PLIN1	PLIN1	Perilipin-1	False	False	drop2_observed	1.560669	2.6634037	0.10835402	273	14
+O43583	17	17	0	17	drop79_58	elastic_net_run	17	1	-0.0043795017	0.0043795017	lower at month 6	DENR	DENR	Density-regulated protein	False	False	drop2_observed	-0.22497011	-2.9253688	0.079133525	194	15
+P26368	17	17	17	0	drop79_58	paired_elastic_net	17	1	0.0096889326	0.0096889326	higher at month 6	U2AF2	U2AF2	Splicing factor U2AF 65 kDa subunit	False	False	drop2_observed	0.21379623	2.534746	0.11218317	322	1
+P46976	17	17	0	17	drop79_58	paired_elastic_net	17	1	-0.0095028158	0.0095028158	lower at month 6	GYG1	GYG1	Glycogenin-1	False	False	drop2_observed	-0.33615874	-3.4071111	0.070934497	69	2
+O43768	17	17	0	17	drop79_58	paired_elastic_net	17	1	-0.0093385683	0.0093385683	lower at month 6	ENSA	ENSA	Alpha-endosulfine	False	False	drop2_observed	-0.27236754	-3.499512	0.070934497	57	3
+P07902	17	17	17	0	drop79_58	paired_elastic_net	17	1	0.0092459049	0.0092459049	higher at month 6	GALT	GALT	Galactose-1-phosphate uridylyltransferase	False	False	drop2_observed	0.14098421	1.7708764	0.24478899	678	4
+P55290	17	17	17	0	drop79_58	paired_elastic_net	17	1	0.0091608985	0.0091608985	higher at month 6	CDH13	CDH13	Cadherin-13	False	False	drop2_observed	0.23766478	2.8405889	0.085975959	216	5
+P17174	17	17	0	17	drop79_58	paired_elastic_net	17	1	-0.0086484411	0.0086484411	lower at month 6	GOT1	GOT1	Aspartate aminotransferase, cytoplasmic	False	False	drop2_observed	-0.34577543	-4.418948	0.070934497	3	6
+Q13057	17	17	0	17	drop79_58	paired_elastic_net	17	1	-0.0085825343	0.0085825343	lower at month 6	COASY	COASY	Bifunctional coenzyme A synthase	False	False	drop2_observed	-0.25140953	-2.3700391	0.132205	383	7
+P02792	17	17	17	0	drop79_58	paired_elastic_net	17	1	0.0085824467	0.0085824467	higher at month 6	FTL	FTL	Ferritin light chain	False	False	drop2_observed	1.0494547	4.1186242	0.070934497	6	8
+Q06828	17	17	17	0	drop79_58	paired_elastic_net	17	1	0.0085113031	0.0085113031	higher at month 6	FMOD	FMOD	Fibromodulin	False	False	drop2_observed	2.7254862	3.2669908	0.070934497	96	9
+O75323	17	17	0	17	drop79_58	paired_elastic_net	17	1	-0.0081865355	0.0081865355	lower at month 6	NIPSNAP2	NIPSNAP2	Protein NipSnap homolog 2	False	False	drop2_observed	-0.41810996	-3.9203596	0.070934497	14	10
+Q15717	17	17	17	0	drop79_58	paired_elastic_net	17	1	0.0080921246	0.0080921246	higher at month 6	ELAVL1	ELAVL1	ELAV-like protein 1	False	False	drop2_observed	0.20347606	2.8279951	0.086752639	220	11
+P17931	17	17	17	0	drop79_58	paired_elastic_net	17	1	0.0078362151	0.0078362151	higher at month 6	LGALS3	LGALS3	Galectin-3	False	False	drop2_observed	0.72265564	3.6113404	0.070934497	39	12
+Q05086	17	17	0	17	drop79_58	paired_elastic_net	17	1	-0.0077278983	0.0077278983	lower at month 6	UBE3A	UBE3A	Ubiquitin-protein ligase E3A	False	False	drop2_observed	-0.34786674	-2.5716775	0.10875683	307	13
+Q9H0N5	17	17	0	17	drop79_58	paired_elastic_net	17	1	-0.0076659878	0.0076659878	lower at month 6	PCBD2	PCBD2	Pterin-4-alpha-carbinolamine dehydratase 2	False	False	drop2_observed	-0.24612639	-3.4531318	0.070934497	62	14
+P60174	17	17	0	17	drop79_58	paired_elastic_net	17	1	-0.0076307411	0.0076307411	lower at month 6	TPI1	TPI1	Triosephosphate isomerase	False	False	drop2_observed	-0.32262181	-4.7093746	0.070934497	1	15
+P17174	17	17	0	17	drop79_58	sparse	17	1	-0.074210263	0.074210263	lower at month 6	GOT1	GOT1	Aspartate aminotransferase, cytoplasmic	False	False	drop2_observed	-0.34577543	-4.418948	0.070934497	3	1
+P60174	17	17	0	17	drop79_58	sparse	17	1	-0.071095283	0.071095283	lower at month 6	TPI1	TPI1	Triosephosphate isomerase	False	False	drop2_observed	-0.32262181	-4.7093746	0.070934497	1	2
+Q9BXI3	17	17	0	17	drop79_58	sparse	17	1	-0.070649422	0.070649422	lower at month 6	NT5C1A	NT5C1A	Cytosolic 5'-nucleotidase 1A	False	False	drop2_observed	-0.34005845	-4.0982889	0.070934497	7	3
+Q15642	17	17	0	17	drop79_58	sparse	17	1	-0.067634451	0.067634451	lower at month 6	TRIP10	TRIP10	Cdc42-interacting protein 4	False	False	drop2_observed	-0.23753213	-3.6169104	0.070934497	37	4
+Q04446	17	17	0	17	drop79_58	sparse	17	1	-0.062279956	0.062279956	lower at month 6	GBE1	GBE1	1,4-alpha-glucan-branching enzyme	False	False	drop2_observed	-0.34017684	-3.907875	0.070934497	18	5
+Q9BRT2	17	17	0	17	drop79_58	sparse	17	1	-0.05614267	0.05614267	lower at month 6	UQCC2	UQCC2	Ubiquinol-cytochrome c reductase complex assembly factor 2	False	True	drop2_observed	-0.377512	-3.9588342	0.070934497	12	6
+P53814	17	17	0	17	drop79_58	sparse	17	1	-0.053457779	0.053457779	lower at month 6	SMTN	SMTN	Smoothelin	False	False	drop2_observed	-0.48967609	-4.382269	0.070934497	4	7
+O15427	17	17	0	17	drop79_58	sparse	17	1	-0.047565228	0.047565228	lower at month 6	SLC16A3	SLC16A3	Monocarboxylate transporter 4	False	False	drop2_observed	-0.41667286	-4.0656392	0.070934497	9	8
+Q00688	17	17	0	17	drop79_58	sparse	17	1	-0.046625772	0.046625772	lower at month 6	FKBP3	FKBP3	Peptidyl-prolyl cis-trans isomerase FKBP3	False	False	drop2_observed	-0.26425199	-3.6683065	0.070934497	32	9
+P14854	17	17	0	17	drop79_58	sparse	17	1	-0.043213216	0.043213216	lower at month 6	COX6B1	COX6B1	Cytochrome c oxidase subunit 6B1	True	True	drop2_observed	-0.37297543	-3.9590318	0.070934497	11	10
+P56381	17	17	0	17	drop79_58	sparse	17	1	-0.041697439	0.041697439	lower at month 6	ATP5F1E	ATP5F1E	ATP synthase subunit epsilon, mitochondrial	True	True	drop2_observed	-0.4333016	-4.23697	0.070934497	5	11
+P09622	17	17	0	17	drop79_58	sparse	17	1	-0.041588764	0.041588764	lower at month 6	DLD	DLD	Dihydrolipoyl dehydrogenase, mitochondrial	True	False	drop2_observed	-0.35788041	-3.9036982	0.070934497	19	12
+P13929	17	17	0	17	drop79_58	sparse	17	1	-0.040027991	0.040027991	lower at month 6	ENO3	ENO3	Beta-enolase	False	False	drop2_observed	-0.29321075	-4.0930401	0.070934497	8	13
+Q03154	17	17	0	17	drop79_58	sparse	17	1	-0.034513104	0.034513104	lower at month 6	ACY1	ACY1	Aminoacylase-1	False	False	drop2_observed	-0.35755423	-3.9168295	0.070934497	15	14
+P04406	17	17	0	17	drop79_58	sparse	17	1	-0.028484098	0.028484098	lower at month 6	GAPDH	GAPDH	Glyceraldehyde-3-phosphate dehydrogenase	False	False	drop2_observed	-0.31402517	-4.5635744	0.070934497	2	15

@@ -1,0 +1,67 @@
+% One-page sample-size note, KI house style (same preamble as main.tex). Build: tectonic power_note.tex
+\documentclass[10pt,a4paper]{article}
+\usepackage[top=1.8cm,bottom=1.8cm,left=2.0cm,right=2.0cm,headsep=0.5cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{DM Sans}
+\usepackage{xcolor}
+\definecolor{kiplum}{HTML}{4F0433}
+\definecolor{kicoral}{HTML}{FF876F}
+\definecolor{kigrey}{HTML}{666666}
+\usepackage{booktabs,array}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt,leftmargin=1.2em}
+\usepackage{microtype}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\newcommand{\sh}[1]{\par\vspace{5pt}{\normalsize\bfseries\color{kiplum}\MakeUppercase{#1}}\par\vspace{1pt}}
+\begin{document}
+{\scriptsize\color{kiplum}\bfseries SAMPLE-SIZE NOTE \textbullet\ MUSCLE OXPHOS \textbullet\ ADT $\pm$ EXERCISE}\par\vspace{4pt}
+{\LARGE\bfseries\color{kiplum} How many men does the trial need?\par}
+\vspace{4pt}{\color{kicoral}\rule{\linewidth}{1.2pt}}
+
+\sh{Basis}
+Change in the Hallmark OXPHOS protein score (6 months of ADT minus baseline, log$_2$) in vastus lateralis from 19 men, public data PXD061070 (Caeiro et al., 2026). Two-sided $\alpha=0.05$, 80\% power; normal approximation with a $t$-correction.
+
+\sh{Observed effect of ADT}
+\begin{center}\small
+\begin{tabular}{lcccc}
+\toprule
+Analysis & $n$ & Mean change & SD of change & Pairs for 80\% power\\
+\midrule
+All participants & 19 & $-0.45$ & 1.04 & 45\\
+Excluding two post hoc outliers & 17 & $-0.30$ & 0.36 & 13\\
+\bottomrule
+\end{tabular}
+\end{center}
+The spread is dominated by two men (subjects 79 and 58). The exclusion is our own rule, not the authors', so the second row is optimistic. \textbf{Plan with the first row.}
+
+\sh{Exercise vs usual care}
+Men needed per arm for 80\% (90\%) power, if exercise offsets a share of the ADT-induced decline:
+\begin{center}\small
+\begin{tabular}{lcc}
+\toprule
+Exercise offsets & All 19 SD & Outlier-excluded SD\\
+\midrule
+100\% (full prevention) & 86 (115) & 23 (31)\\
+50\% & 340 (455) & 90 (119)\\
+33\% & 779 (1043) & 204 (272)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\sh{What it means}
+\begin{itemize}
+\item 20--30 men per arm can detect only a \emph{large} effect, and only if the spread is as small as in the outlier-excluded data.
+\item Prespecify a few pathway-level scores (OXPHOS first) and use the paired baseline/follow-up design. Treat single proteins and secondary programmes (ECM, coagulation; $d_z$ 0.20 and 0.30 in all 19) as exploratory.
+\item ECM also rises with training in public data (GSE267512), so it is a poor marker of exercise counteracting ADT.
+\end{itemize}
+
+\sh{Caveats}
+\begin{itemize}
+\item One 19-man study, no exercise arm: order-of-magnitude only, likely inflated by the winner's curse.
+\item The share of the ADT effect that exercise offsets is an assumption; no public dataset estimates it.
+\item Exercise-arm variance and attrition are unknown. Not exact $t$-test power.
+\end{itemize}
+
+{\scriptsize\color{kigrey}\vfill Source: ADT-multiomics re-analysis (\texttt{analysis/tables/pxd\_subject\_pathway\_scores.tsv}), 16 December 2026.}
+\end{document}

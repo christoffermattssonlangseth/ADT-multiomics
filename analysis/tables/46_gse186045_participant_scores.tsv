@@ -1,0 +1,183 @@
+subject	arm	sex	matching_stratum	pathway	log2_change	scope
+1A	Exercise	male	Pair 1	Oxidative phosphorylation	0.12405857	standard
+1B	Control	male	Pair 1	Oxidative phosphorylation	-0.28736377	standard
+2A	Control	male	Pair 2	Oxidative phosphorylation	-0.16145499	standard
+2B	Exercise	male	Pair 2	Oxidative phosphorylation	0.13029397	standard
+3A	Exercise	male	Pair 3	Oxidative phosphorylation	0.28972301	standard
+3B	Control	male	Pair 3	Oxidative phosphorylation	-0.10563568	standard
+4A	Exercise	male	Pair 4	Oxidative phosphorylation	0.091612377	standard
+4B	Control	male	Pair 4	Oxidative phosphorylation	-0.29378753	standard
+5A	Control	male	Pair 5	Oxidative phosphorylation	-0.31349307	standard
+5B	Exercise	male	Pair 5	Oxidative phosphorylation	-0.035349885	standard
+6A	Control	female	Trio female	Oxidative phosphorylation	-0.31382024	standard
+6B1	Exercise	female	Trio female	Oxidative phosphorylation	0.026225034	standard
+6B2	Exercise	female	Trio female	Oxidative phosphorylation	0.28196956	standard
+1A	Exercise	male	Pair 1	Coagulation	0.51033068	standard
+1B	Control	male	Pair 1	Coagulation	0.17252695	standard
+2A	Control	male	Pair 2	Coagulation	-0.059091911	standard
+2B	Exercise	male	Pair 2	Coagulation	-0.44940898	standard
+3A	Exercise	male	Pair 3	Coagulation	-0.16851888	standard
+3B	Control	male	Pair 3	Coagulation	0.03371804	standard
+4A	Exercise	male	Pair 4	Coagulation	0.23330225	standard
+4B	Control	male	Pair 4	Coagulation	0.1121337	standard
+5A	Control	male	Pair 5	Coagulation	-0.074372047	standard
+5B	Exercise	male	Pair 5	Coagulation	-0.061612585	standard
+6A	Control	female	Trio female	Coagulation	-0.048754932	standard
+6B1	Exercise	female	Trio female	Coagulation	-0.052773529	standard
+6B2	Exercise	female	Trio female	Coagulation	0.15321562	standard
+1A	Exercise	male	Pair 1	Inflammatory response	0.35691108	standard
+1B	Control	male	Pair 1	Inflammatory response	0.29468361	standard
+2A	Control	male	Pair 2	Inflammatory response	0.062271434	standard
+2B	Exercise	male	Pair 2	Inflammatory response	-0.32592118	standard
+3A	Exercise	male	Pair 3	Inflammatory response	-0.093999597	standard
+3B	Control	male	Pair 3	Inflammatory response	0.21304591	standard
+4A	Exercise	male	Pair 4	Inflammatory response	0.12026246	standard
+4B	Control	male	Pair 4	Inflammatory response	0.29977892	standard
+5A	Control	male	Pair 5	Inflammatory response	0.1185874	standard
+5B	Exercise	male	Pair 5	Inflammatory response	-0.030034487	standard
+6A	Control	female	Trio female	Inflammatory response	0.071311075	standard
+6B1	Exercise	female	Trio female	Inflammatory response	0.028127313	standard
+6B2	Exercise	female	Trio female	Inflammatory response	0.16455818	standard
+1A	Exercise	male	Pair 1	Androgen response	0.16930206	standard
+1B	Control	male	Pair 1	Androgen response	0.24315017	standard
+2A	Control	male	Pair 2	Androgen response	-0.085593004	standard
+2B	Exercise	male	Pair 2	Androgen response	-0.21303846	standard
+3A	Exercise	male	Pair 3	Androgen response	-0.06502143	standard
+3B	Control	male	Pair 3	Androgen response	0.18267029	standard
+4A	Exercise	male	Pair 4	Androgen response	0.10752138	standard
+4B	Control	male	Pair 4	Androgen response	0.14057394	standard
+5A	Control	male	Pair 5	Androgen response	-0.058718814	standard
+5B	Exercise	male	Pair 5	Androgen response	-0.097499621	standard
+6A	Control	female	Trio female	Androgen response	-0.110928	standard
+6B1	Exercise	female	Trio female	Androgen response	0.0215203	standard
+6B2	Exercise	female	Trio female	Androgen response	0.096734974	standard
+1A	Exercise	male	Pair 1	TNFα via NF-κB	0.090481443	standard
+1B	Control	male	Pair 1	TNFα via NF-κB	0.34606452	standard
+2A	Control	male	Pair 2	TNFα via NF-κB	0.040750447	standard
+2B	Exercise	male	Pair 2	TNFα via NF-κB	-0.68565051	standard
+3A	Exercise	male	Pair 3	TNFα via NF-κB	-0.38887245	standard
+3B	Control	male	Pair 3	TNFα via NF-κB	0.43326539	standard
+4A	Exercise	male	Pair 4	TNFα via NF-κB	0.078363029	standard
+4B	Control	male	Pair 4	TNFα via NF-κB	0.22803239	standard
+5A	Control	male	Pair 5	TNFα via NF-κB	0.14075593	standard
+5B	Exercise	male	Pair 5	TNFα via NF-κB	-0.21968285	standard
+6A	Control	female	Trio female	TNFα via NF-κB	0.11607865	standard
+6B1	Exercise	female	Trio female	TNFα via NF-κB	0.03117741	standard
+6B2	Exercise	female	Trio female	TNFα via NF-κB	-0.1649595	standard
+1A	Exercise	male	Pair 1	ECM organization	0.6682326	standard
+1B	Control	male	Pair 1	ECM organization	0.15432212	standard
+2A	Control	male	Pair 2	ECM organization	-0.11219524	standard
+2B	Exercise	male	Pair 2	ECM organization	-0.3898345	standard
+3A	Exercise	male	Pair 3	ECM organization	-0.23148725	standard
+3B	Control	male	Pair 3	ECM organization	0.0074390653	standard
+4A	Exercise	male	Pair 4	ECM organization	0.33855139	standard
+4B	Control	male	Pair 4	ECM organization	0.097489573	standard
+5A	Control	male	Pair 5	ECM organization	-0.038990446	standard
+5B	Exercise	male	Pair 5	ECM organization	-0.05731387	standard
+6A	Control	female	Trio female	ECM organization	-0.095791161	standard
+6B1	Exercise	female	Trio female	ECM organization	-0.058540258	standard
+6B2	Exercise	female	Trio female	ECM organization	0.10043942	standard
+1A	Exercise	male	Pair 1	TCA cycle	0.09039126	standard
+1B	Control	male	Pair 1	TCA cycle	-0.28730991	standard
+2A	Control	male	Pair 2	TCA cycle	-0.1137031	standard
+2B	Exercise	male	Pair 2	TCA cycle	0.14261478	standard
+3A	Exercise	male	Pair 3	TCA cycle	0.33771047	standard
+3B	Control	male	Pair 3	TCA cycle	-0.028693354	standard
+4A	Exercise	male	Pair 4	TCA cycle	0.13429981	standard
+4B	Control	male	Pair 4	TCA cycle	-0.35014887	standard
+5A	Control	male	Pair 5	TCA cycle	-0.34211641	standard
+5B	Exercise	male	Pair 5	TCA cycle	0.067669306	standard
+6A	Control	female	Trio female	TCA cycle	-0.31272617	standard
+6B1	Exercise	female	Trio female	TCA cycle	0.08344594	standard
+6B2	Exercise	female	Trio female	TCA cycle	0.29080264	standard
+1A	Exercise	male	Pair 1	Respiratory electron transport	0.10519909	standard
+1B	Control	male	Pair 1	Respiratory electron transport	-0.28657081	standard
+2A	Control	male	Pair 2	Respiratory electron transport	-0.17225402	standard
+2B	Exercise	male	Pair 2	Respiratory electron transport	0.10468726	standard
+3A	Exercise	male	Pair 3	Respiratory electron transport	0.2967477	standard
+3B	Control	male	Pair 3	Respiratory electron transport	-0.080130978	standard
+4A	Exercise	male	Pair 4	Respiratory electron transport	0.050454762	standard
+4B	Control	male	Pair 4	Respiratory electron transport	-0.31249997	standard
+5A	Control	male	Pair 5	Respiratory electron transport	-0.33187079	standard
+5B	Exercise	male	Pair 5	Respiratory electron transport	-0.023821803	standard
+6A	Control	female	Trio female	Respiratory electron transport	-0.34315762	standard
+6B1	Exercise	female	Trio female	Respiratory electron transport	0.0489347	standard
+6B2	Exercise	female	Trio female	Respiratory electron transport	0.27538958	standard
+1A	Exercise	male	Pair 1	Complex I subunits	0.089180161	standard
+1B	Control	male	Pair 1	Complex I subunits	-0.36822334	standard
+2A	Control	male	Pair 2	Complex I subunits	-0.17806256	standard
+2B	Exercise	male	Pair 2	Complex I subunits	0.046418626	standard
+3A	Exercise	male	Pair 3	Complex I subunits	0.30771029	standard
+3B	Control	male	Pair 3	Complex I subunits	-0.088299969	standard
+4A	Exercise	male	Pair 4	Complex I subunits	0.056514352	standard
+4B	Control	male	Pair 4	Complex I subunits	-0.33763072	standard
+5A	Control	male	Pair 5	Complex I subunits	-0.33816441	standard
+5B	Exercise	male	Pair 5	Complex I subunits	-0.022260242	standard
+6A	Control	female	Trio female	Complex I subunits	-0.30092297	standard
+6B1	Exercise	female	Trio female	Complex I subunits	0.010245407	standard
+6B2	Exercise	female	Trio female	Complex I subunits	0.32032091	standard
+1A	Exercise	male	Pair 1	Complex II subunits	0.24508024	standard
+1B	Control	male	Pair 1	Complex II subunits	-0.39139824	standard
+2A	Control	male	Pair 2	Complex II subunits	-0.16438766	standard
+2B	Exercise	male	Pair 2	Complex II subunits	0.18467102	standard
+3A	Exercise	male	Pair 3	Complex II subunits	0.44450795	standard
+3B	Control	male	Pair 3	Complex II subunits	0.031851851	standard
+4A	Exercise	male	Pair 4	Complex II subunits	0.08742361	standard
+4B	Control	male	Pair 4	Complex II subunits	-0.57057204	standard
+5A	Control	male	Pair 5	Complex II subunits	-0.55088444	standard
+5B	Exercise	male	Pair 5	Complex II subunits	0.085997997	standard
+6A	Control	female	Trio female	Complex II subunits	-0.38451354	standard
+6B1	Exercise	female	Trio female	Complex II subunits	0.1606832	standard
+6B2	Exercise	female	Trio female	Complex II subunits	0.4415348	standard
+1A	Exercise	male	Pair 1	Complex III subunits	0.079722265	standard
+1B	Control	male	Pair 1	Complex III subunits	-0.49635962	standard
+2A	Control	male	Pair 2	Complex III subunits	-0.26847836	standard
+2B	Exercise	male	Pair 2	Complex III subunits	0.089330732	standard
+3A	Exercise	male	Pair 3	Complex III subunits	0.41103262	standard
+3B	Control	male	Pair 3	Complex III subunits	-0.15189062	standard
+4A	Exercise	male	Pair 4	Complex III subunits	0.08775057	standard
+4B	Control	male	Pair 4	Complex III subunits	-0.44974181	standard
+5A	Control	male	Pair 5	Complex III subunits	-0.37668452	standard
+5B	Exercise	male	Pair 5	Complex III subunits	-0.003618846	standard
+6A	Control	female	Trio female	Complex III subunits	-0.41441981	standard
+6B1	Exercise	female	Trio female	Complex III subunits	0.03221415	standard
+6B2	Exercise	female	Trio female	Complex III subunits	0.39644545	standard
+1A	Exercise	male	Pair 1	Complex IV subunits	0.020656414	standard
+1B	Control	male	Pair 1	Complex IV subunits	-0.36638082	standard
+2A	Control	male	Pair 2	Complex IV subunits	-0.25062216	standard
+2B	Exercise	male	Pair 2	Complex IV subunits	0.023669646	standard
+3A	Exercise	male	Pair 3	Complex IV subunits	0.31159735	standard
+3B	Control	male	Pair 3	Complex IV subunits	-0.081557584	standard
+4A	Exercise	male	Pair 4	Complex IV subunits	0.10608102	standard
+4B	Control	male	Pair 4	Complex IV subunits	-0.35299254	standard
+5A	Control	male	Pair 5	Complex IV subunits	-0.21389952	standard
+5B	Exercise	male	Pair 5	Complex IV subunits	-0.032178095	standard
+6A	Control	female	Trio female	Complex IV subunits	-0.33062148	standard
+6B1	Exercise	female	Trio female	Complex IV subunits	0.011015971	standard
+6B2	Exercise	female	Trio female	Complex IV subunits	0.27897645	standard
+1A	Exercise	male	Pair 1	Complex V subunits	0.081117439	standard
+1B	Control	male	Pair 1	Complex V subunits	-0.41059581	standard
+2A	Control	male	Pair 2	Complex V subunits	-0.26866066	standard
+2B	Exercise	male	Pair 2	Complex V subunits	0.10925423	standard
+3A	Exercise	male	Pair 3	Complex V subunits	0.38426033	standard
+3B	Control	male	Pair 3	Complex V subunits	-0.071775209	standard
+4A	Exercise	male	Pair 4	Complex V subunits	0.049434036	standard
+4B	Control	male	Pair 4	Complex V subunits	-0.39113217	standard
+5A	Control	male	Pair 5	Complex V subunits	-0.42719762	standard
+5B	Exercise	male	Pair 5	Complex V subunits	-0.0055621875	standard
+6A	Control	female	Trio female	Complex V subunits	-0.39543344	standard
+6B1	Exercise	female	Trio female	Complex V subunits	0.038015136	standard
+6B2	Exercise	female	Trio female	Complex V subunits	0.37864919	standard
+1A	Exercise	male	Pair 1	Oxidative phosphorylation	0.11227773	ADT OXPHOS members
+1B	Control	male	Pair 1	Oxidative phosphorylation	-0.39756106	ADT OXPHOS members
+2A	Control	male	Pair 2	Oxidative phosphorylation	-0.20165244	ADT OXPHOS members
+2B	Exercise	male	Pair 2	Oxidative phosphorylation	0.13006767	ADT OXPHOS members
+3A	Exercise	male	Pair 3	Oxidative phosphorylation	0.36953487	ADT OXPHOS members
+3B	Control	male	Pair 3	Oxidative phosphorylation	-0.14948991	ADT OXPHOS members
+4A	Exercise	male	Pair 4	Oxidative phosphorylation	0.11211347	ADT OXPHOS members
+4B	Control	male	Pair 4	Oxidative phosphorylation	-0.42635002	ADT OXPHOS members
+5A	Control	male	Pair 5	Oxidative phosphorylation	-0.37571816	ADT OXPHOS members
+5B	Exercise	male	Pair 5	Oxidative phosphorylation	0.034792513	ADT OXPHOS members
+6A	Control	female	Trio female	Oxidative phosphorylation	-0.38233646	ADT OXPHOS members
+6B1	Exercise	female	Trio female	Oxidative phosphorylation	0.028039442	ADT OXPHOS members
+6B2	Exercise	female	Trio female	Oxidative phosphorylation	0.32553098	ADT OXPHOS members

@@ -1,0 +1,4 @@
+model	features_submitted	features_tested	symbol_representatives	n_control	n_exercise	n_nominal_p_lt_05	n_BH_q_lt_05	minimum_p	minimum_q	top_ensembl_version	top_gene
+control_change	17730	11804	11804	6	0	2605	205	1.0471927e-07	0.0012361063	ENSG00000077009.13	NMRK2
+exercise_change	17730	11804	11804	0	7	1670	0	1.2364167e-05	0.068982751	ENSG00000064651.14	SLC12A2
+exercise_minus_control	17730	11804	11804	6	7	2209	371	2.6349257e-08	0.00031102662	ENSG00000077009.13	NMRK2

@@ -1,0 +1,27 @@
+subject	visit	paper_arm	paper_sex	matching_stratum	paper_age	genic_reads
+1A	PRE	Exercise	M	Pair 1	23	23289414
+1A	POST	Exercise	M	Pair 1	23	23883966
+1B	PRE	Control	M	Pair 1	20	21895002
+1B	POST	Control	M	Pair 1	20	20919752
+2A	PRE	Control	M	Pair 2	25	35617009
+2A	POST	Control	M	Pair 2	25	27810248
+2B	PRE	Exercise	M	Pair 2	25	18426179
+2B	POST	Exercise	M	Pair 2	25	22924575
+3A	PRE	Exercise	M	Pair 3	49	23871098
+3A	POST	Exercise	M	Pair 3	49	21301068
+3B	PRE	Control	M	Pair 3	47	19411521
+3B	POST	Control	M	Pair 3	47	15177645
+4A	PRE	Exercise	M	Pair 4	42	24836248
+4A	POST	Exercise	M	Pair 4	42	15915890
+4B	PRE	Control	M	Pair 4	42	23797512
+4B	POST	Control	M	Pair 4	42	28789912
+5A	PRE	Control	M	Pair 5	19	30485501
+5A	POST	Control	M	Pair 5	20	33347242
+5B	PRE	Exercise	M	Pair 5	20	24210713
+5B	POST	Exercise	M	Pair 5	20	25566254
+6A	PRE	Control	F	Trio female	22	82276318
+6A	POST	Control	F	Trio female	22	92316046
+6B1	PRE	Exercise	F	Trio female	22	80517453
+6B1	POST	Exercise	F	Trio female	23	82080568
+6B2	PRE	Exercise	F	Trio female	21	88505426
+6B2	POST	Exercise	F	Trio female	21	74928206

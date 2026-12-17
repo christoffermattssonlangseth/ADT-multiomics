@@ -1,0 +1,3 @@
+metric	n_proteins	observed	n_permutations	exceedances	p_upper	null_median	null_95th	p_Holm
+opposite_signs_count	31	31	9999	4	0.0005	21	27	0.0006
+opposite_and_closer_count	31	30	9999	2	0.0003	16	22	0.0006

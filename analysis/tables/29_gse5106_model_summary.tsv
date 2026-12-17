@@ -1,0 +1,5 @@
+model	n_samples	n_genes	genes_BH05	top_q	logFC_rho_vs_primary
+gse5106_primary	19	12501	0	0.64345012	1
+gse5106_probe_average	19	12501	0	0.50309805	0.8795955
+gse5106_omit_odd	18	12501	1	0.02743229	0.91272684
+gse5106_quantile	19	12501	0	0.5717766	0.99388839

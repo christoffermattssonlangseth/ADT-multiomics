@@ -1,0 +1,153 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\usepackage{setspace}
+\setstretch{1.08}
+\graphicspath{{../analysis/figures/}}
+
+\title{Re-analysis of public muscle omics data on androgen deprivation:\\
+mitochondrial signatures, response heterogeneity, and what cannot yet be said about exercise}
+\author{Exploratory analysis prepared for the ADT-multiomics project}
+\date{16 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+Androgen deprivation therapy (ADT) for prostate cancer is associated with loss of muscle mass and function, but few human muscle omics datasets are public. We re-analysed the two we could find: (i) PXD061070, vastus lateralis DIA proteomics from 19 men before and after six months of ADT (Caeiro et al., 2026), and (ii) GSE43437, vastus lateralis microarrays from four placebo and five goserelin-treated healthy young men after eight weeks of strength training. In the proteomics data, no individual protein passed a 5\% false discovery rate. Pathway-level analysis nevertheless showed a consistent decrease of oxidative phosphorylation (OXPHOS) proteins (Hallmark NES $-3.33$), with a mean participant-level change of $-0.45$ log$_2$ (95\% CI $-0.95$ to $+0.05$), and an increase of extracellular matrix and coagulation proteins that was only supported after excluding two candidate outlier participants chosen post hoc. The goserelin transcriptome pointed in the same mitochondrial direction (Hallmark OXPHOS NES $-2.52$; participant-level $-0.08$ log$_2$, 95\% CI $-0.28$ to $+0.11$), but with nine arrays no gene was significant, and agreement between the two datasets was not distinguishable from chance (Spearman $\rho=0.18$, exact $p=0.47$). Neither dataset has an ADT-by-exercise contrast, so an exercise ``rescue'' cannot be estimated from public data. We discuss which results are robust, which depend on analytic choices, and what this implies for the planned randomised trial.
+\end{abstract}
+
+\section{Introduction}
+ADT reduces circulating testosterone to castrate levels and is a mainstay of treatment for advanced prostate cancer. Lean mass falls and fat mass rises within months, and aerobic capacity, strength and patient-reported function decline~\cite{Caeiro2026}. Resistance exercise can counteract part of the loss of muscle fibre size and capillarisation in men on ADT~\cite{Overkamp2023}, but the molecular basis of both the harm and the rescue is poorly characterised. Earlier muscle studies in this setting were targeted, measuring a handful of myogenic or proteolytic genes~\cite{Dawson2021}, or small: nine men had muscle RNA-seq before and after four weeks of ADT~\cite{Cheung2017}, with no deposited accession we could find. Pharmacological testosterone suppression with the GnRH analogue goserelin in healthy young men has been used as a model of the endocrine component, with and without training~\cite{Kvorning2007,Gharahdaghi2022}.
+
+A forthcoming randomised trial of ADT with or without exercise will collect blood and muscle and adipose biopsies with a focus on transcriptomics and proteomics. As preparation, we asked what the public data already say: which pathways respond to ADT in muscle, how variable the response is between men, and whether public data can say anything about modification by exercise.
+
+\section{Data}
+\paragraph{PXD061070.} Caeiro et al.~\cite{Caeiro2026} biopsied the vastus lateralis of 19 men with prostate cancer before ADT and after six months, and measured protein abundance by data-independent acquisition (Orbitrap Exploris 480; FragPipe library, DIA-NN quantification). We used the processed DIA-NN protein group matrix (1,824 groups, 38 runs), the SDRF design file and the submission sample list; raw files ($\approx$90~GB) were not downloaded. There is no exercise arm and no concurrent control group. The published analysis excluded two outlier participants without naming them.
+
+\paragraph{GSE43437.} Nine vastus lateralis biopsies (four placebo, five goserelin; ages 19--31) on Affymetrix HG-U133 Plus 2.0, taken four hours after the last session of eight weeks of strength training in a trial in which goserelin or placebo was given for twelve weeks~\cite{Kvorning2007}. Both arms trained. There is a single time point and no baseline, so only the between-group contrast is estimable. The series description matches the 22-man trial of Kvorning et al.; we did not verify that the nine arrays are a subset of those men.
+
+\section{Methods}
+\paragraph{Proteomics.} Log$_2$ intensities were median-centred per run. Each protein was modelled by a one-sample linear model on within-subject differences (baseline vs.\ month six), equivalent to fixed subject blocking, with Smyth-style empirical Bayes variance moderation and Benjamini--Hochberg (BH) correction. Proteins required at least 50\% complete pairs and 60\% observed in each visit (1,762 groups tested). Sensitivity analyses varied the completeness filter, centring, imputation (near-minimum replacement and an approximation of the paper's 50--100\% of minimum rule), and the participants included. R was unavailable, so the moderated $t$ statistic was implemented in Python; the original DESeq2 analysis and its exact GSEA were not reproduced.
+
+\paragraph{Outlier candidates.} Because the authors' exclusions are unknown, we ranked pairs by missingness, correlation with other runs and within-pair correlation. Subject 79 (month-six run: 41.1\% missing, median correlation 0.45 with other runs) was the clearest candidate; subject 58 had the most atypical paired change. We therefore report all 19 pairs as the primary analysis and the exclusion of 79 and 58 (17 pairs) as a \emph{post hoc sensitivity analysis}. The exclusion rule is ours, not the authors', and results that depend on it should be read as hypothesis-generating.
+
+\paragraph{Microarrays.} The deposited RMA values (already log$_2$) were used for all 54,675 probes. Probes with a single unambiguous Entrez gene (42,904) were collapsed to 20,846 genes by the probe with highest mean intensity, chosen without reference to the group contrast, with probe averaging as a sensitivity analysis. Groups were compared by moderated $t$-tests.
+
+\paragraph{Pathways.} Preranked competitive enrichment (GSEApy) used the signed moderated $t$ and Hallmark, Reactome, GO and MitoCarta~3.0 OXPHOS complex gene sets. Because competitive tests treat genes as independent and cannot calibrate sample-level evidence, we also computed a participant-level score for 13 focused pathways: the mean log$_2$ change across the pathway's measured proteins within each participant, tested by an exact paired sign-flip test (PXD061070) or an exact permutation of all 126 group labelings (GSE43437). Focused tests were corrected by BH within each model.
+
+\paragraph{Cross-dataset comparison.} Proteome log$_2$ changes were compared with transcriptome changes for 1,584 unambiguously matched genes by Spearman correlation, direction agreement, and rank-based tests, with $p$-values from permuting the GEO group labels (126 permutations; the smallest attainable $p$ is about 0.008).
+
+\section{Results}
+\subsection{Quality control}
+The matrix, SDRF and sample list agreed on all 38 runs and 19 baseline--month-six pairs. Of 69,312 possible measurements 2,552 (3.68\%) were missing (2.57\% at baseline, 4.79\% at month six), and 998 protein groups were observed in every run. The median within-pair correlation was 0.971, but across-protein correlation could not be used to confirm sample identity (only 6 of 19 baselines were most similar to their own month-six sample). In GSE43437 all array correlations were 0.991--0.995 and no array was removed (Figures~\ref{fig:qc1}, \ref{fig:qc2}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{01_pxd_qc.png}
+\caption{Quality control of PXD061070: missingness, intensity distributions and pairing.}
+\label{fig:qc1}
+\end{figure}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{02_geo_qc.png}
+\caption{Quality control of GSE43437.}
+\label{fig:qc2}
+\end{figure}
+
+\subsection{Individual proteins and genes}
+No protein reached $q<0.05$ in the primary model (0 of 1,762) nor after excluding subjects 79 and 58 (0 of 1,762). Nominal $p<0.05$ was reached by 104 proteins with all pairs, 501 after excluding 79 and 58, 121 excluding 79 only and 69 excluding 79 and 51, showing how much the individual-protein picture depends on a few participants. The top protein with all pairs was ferritin light chain (FTL, $+0.93$ log$_2$, $p=0.0011$, $q=0.58$). Rankings were stable to near-minimum imputation (Spearman $\rho=0.955$ against the primary model) and less so to broad paper-style replacement ($\rho=0.68$); log$_2$ effects with and without 79 and 58 correlated at $\rho=0.90$.
+
+In GSE43437, 0 of 20,846 genes reached $q<0.05$ (1,034 at nominal $p<0.05$); the leading gene was NDUFAF3 ($-0.28$ log$_2$, $p=1.4\times10^{-4}$, $q=0.97$). At the probe level EGLN1 (224314\_s\_at) had $q=0.050$, but this probe was not the gene-level representative (Figure~\ref{fig:diff}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{03_differential.png}
+\caption{Differential abundance (PXD061070, six months of ADT vs.\ baseline) and differential expression (GSE43437, goserelin vs.\ placebo).}
+\label{fig:diff}
+\end{figure}
+
+\subsection{Pathway-level changes}
+In the proteome, Hallmark oxidative phosphorylation was the most strongly down-ranked set (NES $-3.33$, 135 matched genes) and was negative in all 12 model branches (NES $-3.85$ to $-3.03$). Reactome respiratory electron transport ($-3.26$), GO mitochondrial inner membrane ($-3.10$) and all five MitoCarta complex sets were also negative; Hallmark coagulation ($+2.95$), complement ($+2.33$), Reactome ECM organisation ($+2.43$) and innate immune system ($+2.57$) were positive. These recover the main programmes reported by Caeiro et al. Hallmark TNF$\alpha$ signalling via NF-$\kappa$B was weak ($q=0.78$), and the Hallmark inflammatory set had too few measured genes for enrichment analysis, so the inflammatory interpretation depends on pathway definition.
+
+The participant-level scores give a more cautious picture (Table~\ref{tab:scores}, Figure~\ref{fig:scores}). With all 19 pairs the OXPHOS score fell by $-0.45$ log$_2$ (95\% CI $-0.95$ to $+0.05$; exact $p=0.023$; focused $q=0.053$), and the interval includes zero. With the same 80 proteins in the 17 retained pairs the change was $-0.30$ (95\% CI $-0.49$ to $-0.12$; $q=0.0046$). ECM and coagulation scores were not significant with all pairs ($+0.17$ and $+0.31$; $q=0.49$ and $0.27$) and became so only after the post hoc exclusion ($+0.33$, $q=0.033$; $+0.41$, $q=0.043$). Using the broader protein set obtained by excluding only subject 79, OXPHOS was $-0.23$ ($q=0.105$) and ECM and coagulation had positive estimates with $q>0.40$. The direction of the OXPHOS result is therefore robust across analyses, while its statistical support, and especially that of the ECM and coagulation increases, depends on which participants are included.
+
+\begin{table}[ht]
+\centering
+\caption{Participant-level pathway scores (mean log$_2$ change across measured proteins; exact tests; BH $q$ within model).}
+\label{tab:scores}
+\begin{tabular}{lcccc}
+\toprule
+Pathway & Analysis & Mean log$_2$ (95\% CI) & $p$ & $q$ \\
+\midrule
+OXPHOS & ADT, 19 pairs & $-0.45$ ($-0.95$, $+0.05$) & 0.023 & 0.053 \\
+OXPHOS & ADT, 17 pairs & $-0.30$ ($-0.49$, $-0.12$) & 0.0014 & 0.0046 \\
+ECM organisation & ADT, 19 pairs & $+0.17$ & -- & 0.49 \\
+ECM organisation & ADT, 17 pairs & $+0.33$ & -- & 0.033 \\
+Coagulation & ADT, 19 pairs & $+0.31$ & -- & 0.27 \\
+Coagulation & ADT, 17 pairs & $+0.41$ & -- & 0.043 \\
+OXPHOS & goserelin vs placebo & $-0.08$ ($-0.28$, $+0.11$) & 0.33 & $>0.05$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{04_pathway_scores.png}
+\caption{Participant-level pathway scores with 95\% confidence intervals. Left: paired change after six months of ADT (19 pairs, and 17 pairs after excluding subjects 79 and 58 for the same proteins). Right: goserelin minus placebo after training (representative probes, and probe averages).}
+\label{fig:scores}
+\end{figure}
+
+In the goserelin microarrays, competitive enrichment ranked Hallmark OXPHOS lower (NES $-2.52$, $q=5.7\times10^{-16}$; probe-averaged NES $-2.37$) and also Reactome mitochondrial translation ($-2.85$) and GO mitochondrial inner membrane ($-2.69$), with positive TNF$\alpha$ signalling ($+1.75$) and ECM organisation ($+1.49$). The participant-level OXPHOS difference was small and its interval spans zero ($-0.08$ log$_2$; 95\% CI $-0.28$ to $+0.11$; exact $p=0.33$), and none of the 13 focused scores passed $q<0.05$. The very small competitive $q$-values should not be over-interpreted, as they reflect gene-set permutation across correlated genes and not sampling uncertainty over nine men.
+
+\subsection{Heterogeneity between men}
+The OXPHOS score fell in 15 of 19 men (14 of 17 after exclusion). Scores ranged from $-4.34$ to $+0.95$ log$_2$ with all pairs, almost entirely because of subject 79, and from $-1.03$ to $+0.22$ among the 17 retained pairs. Hierarchical clustering split off subject 79 alone; after exclusion it produced groups of 8 and 9 with a low silhouette (0.21), i.e.\ weak structure (Figure~\ref{fig:het}). No clinical outcome labels were available to relate these profiles to functional decline.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{05_subject_heterogeneity.png}
+\caption{Per-participant pathway changes and clustering of paired protein changes.}
+\label{fig:het}
+\end{figure}
+
+\subsection{Agreement between the proteome and the goserelin transcriptome}
+Across 1,584 matched genes, direction agreed for 58.6\% (929/1,584; exact $p=0.54$) and the rank correlation of log$_2$ changes was $\rho=0.18$ ($p=0.47$); it was $\rho=0.26$ ($p=0.34$) excluding subjects 79 and 58 and $0.09$--$0.31$ when GSE43437 arrays were omitted one at a time. Among the 132 shared Hallmark OXPHOS genes, proteins fell by $0.36$ log$_2$ on average and the corresponding RNA ranks were lower than background by 0.12 (unit rank scale; $p=0.37$). No cross-dataset test passed its family-wise correction (Figure~\ref{fig:cross}). The two datasets thus share a mitochondrial \emph{direction} but do not provide statistical evidence of a shared signature.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{06_cross_dataset.png}
+\caption{Cross-dataset comparison of ADT proteome changes and goserelin transcriptome changes for matched genes.}
+\label{fig:cross}
+\end{figure}
+
+\section{Discussion}
+\paragraph{What is reasonably supported.} The OXPHOS direction is consistent across all sensitivity analyses, across all five respiratory complexes, in 15 of 19 men, and in the independent goserelin transcriptome. This fits the primary report of reduced mitochondrial pathways after six months of ADT~\cite{Caeiro2026} and with the physiological decline in aerobic capacity. It sits less comfortably with that study's finding of unchanged mitochondrial respiration, so the change may be in abundance of respiratory chain proteins without a measurable change in function at six months.
+
+\paragraph{What depends on analytic choices.} Statistical support for the OXPHOS decrease crosses conventional thresholds only when subjects 79 and 58 are dropped, and the ECM and coagulation increases depend on that exclusion. Those two participants were chosen by us from quality metrics because the authors did not name theirs; the choice is plausible but not independent of the result. No individual protein was significant in any branch.
+
+\paragraph{What cannot be concluded.} GSE43437 has nine arrays and one post-training time point, with both arms trained, so it cannot separate constitutive testosterone effects, chronic training adaptation and the acute exercise response, and cannot estimate an interaction. PXD061070 has no control or exercise arm, so a six-month contrast also includes time and any behavioural change. The datasets differ in age, cancer status, exposure length, tissue handling and modality (protein vs.\ RNA), and bulk muscle abundance reflects fibre type and stromal, immune and blood-protein content. An exercise rescue of the ADT signature therefore cannot be estimated from public data.
+
+\paragraph{Implications for the planned trial.} Mitochondrial OXPHOS is a justified candidate pathway for the randomised exercise-by-visit contrast; ECM, coagulation and inflammation are more tentative. The 19-man pairing shows that a single aberrant run can dominate a cohort of this size, which argues for prespecified QC and exclusion rules, pooled reference samples across batches, and blood protein contamination markers. Finally, we found no public adipose-tissue or plasma omics for ADT with or without exercise, which are components of the planned trial that have no precedent in open data.
+
+\paragraph{Limitations.} The moderated $t$ statistic was implemented in Python and not the original limma/DESeq2 pipeline; the published exclusions and imputation could not be reproduced exactly; competitive enrichment $p$-values are anti-conservative; the participant-level tests assume exchangeability or symmetry under the null; and 126 permutations bound the resolution of all GSE43437 tests.
+
+\section*{Data and code availability}
+Datasets: PRIDE PXD061070 and GEO GSE43437. All scripts, tables and figures are in the \texttt{analysis/} folder (\texttt{analysis/REPORT.md} lists the files).
+
+\begin{thebibliography}{9}\small
+\bibitem{Caeiro2026} Caeiro L, Garcia JM, et al. Muscle mitochondria, function, mass, and quality of life in prostate cancer during androgen deprivation therapy. \emph{Nat Commun} 2026;17:6884. doi:10.1038/s41467-026-73542-x
+\bibitem{Overkamp2023} Overkamp M, et al. Resistance exercise counteracts the impact of androgen deprivation therapy on muscle characteristics in cancer patients. \emph{J Clin Endocrinol Metab} 2023. doi:10.1210/clinem/dgad245
+\bibitem{Dawson2021} Dawson JK, et al. Effect of periodized resistance training on skeletal muscle during androgen deprivation therapy for prostate cancer: a pilot randomized trial. \emph{Integr Cancer Ther} 2021. doi:10.1177/15347354211035442
+\bibitem{Cheung2017} Cheung AS, et al. Actin alpha cardiac muscle 1 gene expression is upregulated in the skeletal muscle of men undergoing androgen deprivation therapy for prostate cancer. \emph{J Steroid Biochem Mol Biol} 2017. doi:10.1016/j.jsbmb.2017.07.029
+\bibitem{Kvorning2007} Kvorning T, et al. Suppression of testosterone does not blunt mRNA expression of myoD, myogenin, IGF, myostatin or androgen receptor post strength training in humans. \emph{J Physiol} 2007. doi:10.1113/jphysiol.2006.122671
+\bibitem{Gharahdaghi2022} Gharahdaghi N, et al. Pharmacological hypogonadism impairs molecular transducers of exercise-induced muscle growth in humans. \emph{J Cachexia Sarcopenia Muscle} 2022;13:1134--1150. doi:10.1002/jcsm.12843
+\end{thebibliography}
+\end{document}

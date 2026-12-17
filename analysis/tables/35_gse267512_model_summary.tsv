@@ -1,0 +1,4 @@
+model	pairs	features	features_BH05	features_BH05_up	features_BH05_down	representative_genes	top_q	logFC_rho_vs_primary
+gse267512_primary	24	13295	26	16	10	12459	0.015653023	1
+gse267512_library_only	24	13295	26	14	12	12459	0.017217648	0.99964398
+gse267512_stricter_filter	24	12404	27	16	11	11797	0.013255847	1
