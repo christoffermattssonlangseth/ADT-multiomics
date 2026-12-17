@@ -1,0 +1,11 @@
+branch	contrast	stratum	n_shared_genes	n_bedrest_pairs	assignments	n_shared_hallmark_oxphos	n_shared_adt80_in_tested_genes	adt_oxphos_mean	bedrest_oxphos_mean	test	statistic	perm_null_center	p	q_new_within_branch	reference	target	target_contrast	family
+strict_observed	BR10-BR0	1	1098	5	32	122	78	-0.36981793	-0.41511747	Spearman log2FC	0.05318121	0	0.75	0.91015625	PXD061070	PXD028435	BR10-BR0 1	global
+strict_observed	BR10-BR0	1	1098	5	32	122	78	-0.36981793	-0.41511747	Sign concordance fraction	0.57923497	0.5	0.5	0.91015625	PXD061070	PXD028435	BR10-BR0 1	global
+strict_observed	BR10-BR0	all_adjusted	1110	9	512	122	78	-0.36916695	-0.30021121	Spearman log2FC	0.010672146	0	0.91015625	0.91015625	PXD061070	PXD028435	BR10-BR0 all_adjusted	global
+strict_observed	BR10-BR0	all_adjusted	1110	9	512	122	78	-0.36916695	-0.30021121	Sign concordance fraction	0.56306306	0.5	0.46484375	0.91015625	PXD061070	PXD028435	BR10-BR0 all_adjusted	global
+one_fibre_observed	BR10-BR0	1	1346	8	256	128	79	-0.36828215	-0.19303112	Spearman log2FC	-0.046602134	0	0.59375	0.93359375	PXD061070	PXD028435	BR10-BR0 1	global
+one_fibre_observed	BR10-BR0	1	1346	8	256	128	79	-0.36828215	-0.19303112	Sign concordance fraction	0.54086181	0.5	0.6640625	0.93359375	PXD061070	PXD028435	BR10-BR0 1	global
+one_fibre_observed	BR10-BR0	2A	1265	9	512	125	79	-0.3719879	-0.071900345	Spearman log2FC	-0.011177739	0	0.93359375	0.93359375	PXD061070	PXD028435	BR10-BR0 2A	global
+one_fibre_observed	BR10-BR0	2A	1265	9	512	125	79	-0.3719879	-0.071900345	Sign concordance fraction	0.48932806	0.5	0.93359375	0.93359375	PXD061070	PXD028435	BR10-BR0 2A	global
+one_fibre_observed	BR10-BR0	all_adjusted	1455	10	1024	130	80	-0.3663487	-0.23801609	Spearman log2FC	-0.051753405	0	0.61328125	0.93359375	PXD061070	PXD028435	BR10-BR0 all_adjusted	global
+one_fibre_observed	BR10-BR0	all_adjusted	1455	10	1024	130	80	-0.3663487	-0.23801609	Sign concordance fraction	0.53195876	0.5	0.63867188	0.93359375	PXD061070	PXD028435	BR10-BR0 all_adjusted	global

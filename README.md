@@ -4,7 +4,7 @@ Re-analysis of public muscle (and plasma) omics datasets relevant to androgen de
 
 - `analysis/` scripts, numbered tables and figures, and `REPORT.md` (start here)
 - `paper/` LaTeX draft (`main.tex`, build with `tectonic main.tex`) and a one-page sample-size note
-- `data/README.md` lists the public datasets and where to download them (PXD061070, GSE43437, GSE5106, GSE267512, GSE186045, PXD024448). Raw data are not stored in this repository.
+- `data/README.md` lists the public datasets and where to download them (PXD061070, GSE43437, GSE5106, GSE267512, GSE186045, PXD024448, PXD028435, PXD032969). Raw data are not stored in this repository.
 
 ## Key takeaways
 
@@ -14,9 +14,10 @@ Re-analysis of public muscle (and plasma) omics datasets relevant to androgen de
 4. **Gene-level agreement between datasets is weak.** Agreement with the ADT proteome is not distinguishable from chance for goserelin, testosterone, training and bedrest, and nothing passes correction across the pooled cross-study tests.
 5. **The ADT effect is small relative to differences between men.** A leave-one-man-out classifier on all 1,762 proteins separates baseline from six months poorly (AUC 0.61), whereas the OXPHOS score read within a man ranks 15 of 19 pairs correctly. This favours a paired baseline and follow-up design with a prespecified pathway score as primary readout.
 6. **Plan the sample size with the cautious numbers.** About 45 men for a paired within-arm OXPHOS change (13 if the two outliers are excluded), and roughly 340 per arm to detect an exercise effect that offsets half of the decline. A trial of 20-30 per arm is informative only for large effects on a few prespecified scores.
-7. **Plasma responds cleanly to androgen suppression.** In PXD024448 all 31 selected proteins reverse after testosterone replacement, but the panel was selected on those same visits and only 4 of 9 proteins shared with ADT muscle agree in direction.
-8. **Exploratory:** ferritin light chain (FTL) rises in ADT muscle (+0.93 log2; nominal p = 0.001, q = 0.58). Blood-protein change explains little of it, but macrophage markers were not quantified, so the source is unresolved.
-9. **Design lessons:** a single bad run (subject 79, first injection, 41% missing) can drive a 19-man cohort. Prespecify QC and exclusion rules, run pooled reference samples across batches, and record prep batches.
+7. **Bedrest proteomes add weak protein-level support.** In single-fibre muscle proteomics (PXD028435) 10 days of bedrest lowers OXPHOS by -0.49 log2 in type 1 fibres (5 men, CI -1.34 to +0.37) and -0.33 after fibre-type adjustment (9 men), about the size seen in ADT on matched proteins, but nothing is corrected-significant and 11 filenames conflict with the annotation. Bedrest plasma (PXD032969) shows no general rise in the blood proteins that rose in ADT muscle (six-marker panel -0.03, p = 0.64), so the "blood content" explanation is neither supported nor excluded.
+8. **Plasma responds cleanly to androgen suppression.** In PXD024448 all 31 selected proteins reverse after testosterone replacement, but the panel was selected on those same visits and only 4 of 9 proteins shared with ADT muscle agree in direction.
+9. **Exploratory:** ferritin light chain (FTL) rises in ADT muscle (+0.93 log2; nominal p = 0.001, q = 0.58). Blood-protein change explains little of it, but macrophage markers were not quantified, so the source is unresolved.
+10. **Design lessons:** a single bad run (subject 79, first injection, 41% missing) can drive a 19-man cohort. Prespecify QC and exclusion rules, run pooled reference samples across batches, and record prep batches.
 
 All numbers are from `analysis/REPORT.md`; the post hoc choices are labelled there.
 

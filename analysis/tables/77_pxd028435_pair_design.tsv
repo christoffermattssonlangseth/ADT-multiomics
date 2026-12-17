@@ -1,0 +1,41 @@
+branch	contrast	stratum	n_pairs	min_pairs_for_feature	n_proteins_tested	n_groups_observed_in_every_pair	subjects	matched_types_by_subject
+strict_observed	BR5-BR0	1	5	3	1742	976	S2;S3;S5;S6;S8	S2=1;S3=1;S5=1;S6=1;S8=1
+strict_observed	BR5-BR0	2A	3	3	628	628	S1;S5;S8	S1=2A;S5=2A;S8=2A
+strict_observed	BR5-BR0	2X	0	NA	0	0		
+strict_observed	BR5-BR0	all_adjusted	8	4	1942	572	S1;S10;S2;S3;S4;S5;S6;S8	S1=2A;S10=mix2ax;S2=1;S3=1;S4=mix2ax;S5=1,2A;S6=1;S8=1,2A
+strict_observed	BR10-BR0	1	5	3	1717	796	S10;S2;S3;S5;S6	S10=1;S2=1;S3=1;S5=1;S6=1
+strict_observed	BR10-BR0	2A	2	3	0	832	S2;S8	S2=2A;S8=2A
+strict_observed	BR10-BR0	2X	1	NA	0	1126	S1	S1=2X
+strict_observed	BR10-BR0	all_adjusted	9	5	1718	581	S1;S10;S2;S3;S4;S5;S6;S7;S8	S1=2X,mix2ax;S10=1;S2=1,2A;S3=1;S4=mix2ax;S5=1,mix2ax;S6=1;S7=mix2ax;S8=2A
+one_fibre_observed	BR5-BR0	1	7	4	2890	1183	S1;S2;S3;S5;S6;S8;S9	S1=1;S2=1;S3=1;S5=1;S6=1;S8=1;S9=1
+one_fibre_observed	BR5-BR0	2A	7	4	2458	1106	S1;S2;S3;S5;S6;S8;S9	S1=2A;S2=2A;S3=2A;S5=2A;S6=2A;S8=2A;S9=2A
+one_fibre_observed	BR5-BR0	2X	5	NA	0	684	S1;S10;S3;S7;S9	S1=2X;S10=2X;S3=2X;S7=2X;S9=2X
+one_fibre_observed	BR5-BR0	all_adjusted	10	5	3853	1469	S1;S10;S2;S3;S4;S5;S6;S7;S8;S9	S1=1,2A,2X;S10=2X,mix2ax;S2=1,2A,mix2ax;S3=1,2A,2X,mix2ax;S4=mix2ax;S5=1,2A,mix2ax;S6=1,2A;S7=2X;S8=1,2A,mix2ax;S9=1,2A,2X,mix2ax
+one_fibre_observed	BR10-BR0	1	8	4	2966	962	S1;S10;S2;S3;S5;S6;S8;S9	S1=1;S10=1;S2=1;S3=1;S5=1;S6=1;S8=1;S9=1
+one_fibre_observed	BR10-BR0	2A	9	5	2277	927	S1;S2;S3;S4;S5;S6;S7;S8;S9	S1=2A;S2=2A;S3=2A;S4=2A;S5=2A;S6=2A;S7=2A;S8=2A;S9=2A
+one_fibre_observed	BR10-BR0	2X	2	NA	0	1924	S1;S7	S1=2X;S7=2X
+one_fibre_observed	BR10-BR0	all_adjusted	10	5	3984	1604	S1;S10;S2;S3;S4;S5;S6;S7;S8;S9	S1=1,2A,2X,mix2ax;S10=1;S2=1,2A,mix2ax;S3=1,2A,mix2ax;S4=2A,mix12a,mix2ax;S5=1,2A,mix2ax;S6=1,2A;S7=2A,2X,mix2ax;S8=1,2A,mix12a,mix2ax;S9=1,2A,mix2ax
+strict_unshifted	BR5-BR0	1	5	NA	0	976	S2;S3;S5;S6;S8	S2=1;S3=1;S5=1;S6=1;S8=1
+strict_unshifted	BR5-BR0	2A	3	NA	0	628	S1;S5;S8	S1=2A;S5=2A;S8=2A
+strict_unshifted	BR5-BR0	2X	0	NA	0	0		
+strict_unshifted	BR5-BR0	all_adjusted	8	NA	0	572	S1;S10;S2;S3;S4;S5;S6;S8	S1=2A;S10=mix2ax;S2=1;S3=1;S4=mix2ax;S5=1,2A;S6=1;S8=1,2A
+strict_unshifted	BR10-BR0	1	5	NA	0	796	S10;S2;S3;S5;S6	S10=1;S2=1;S3=1;S5=1;S6=1
+strict_unshifted	BR10-BR0	2A	2	NA	0	832	S2;S8	S2=2A;S8=2A
+strict_unshifted	BR10-BR0	2X	1	NA	0	1126	S1	S1=2X
+strict_unshifted	BR10-BR0	all_adjusted	9	NA	0	581	S1;S10;S2;S3;S4;S5;S6;S7;S8	S1=2X,mix2ax;S10=1;S2=1,2A;S3=1;S4=mix2ax;S5=1,mix2ax;S6=1;S7=mix2ax;S8=2A
+strict_omit_filename_flags	BR5-BR0	1	5	NA	0	954	S2;S3;S5;S6;S8	S2=1;S3=1;S5=1;S6=1;S8=1
+strict_omit_filename_flags	BR5-BR0	2A	2	NA	0	1209	S1;S5	S1=2A;S5=2A
+strict_omit_filename_flags	BR5-BR0	2X	0	NA	0	0		
+strict_omit_filename_flags	BR5-BR0	all_adjusted	8	NA	0	569	S1;S10;S2;S3;S4;S5;S6;S8	S1=2A;S10=mix2ax;S2=1;S3=1;S4=mix2ax;S5=1,2A;S6=1;S8=1
+strict_omit_filename_flags	BR10-BR0	1	5	NA	0	796	S10;S2;S3;S5;S6	S10=1;S2=1;S3=1;S5=1;S6=1
+strict_omit_filename_flags	BR10-BR0	2A	1	NA	0	1867	S2	S2=2A
+strict_omit_filename_flags	BR10-BR0	2X	1	NA	0	1126	S1	S1=2X
+strict_omit_filename_flags	BR10-BR0	all_adjusted	7	NA	0	765	S1;S10;S2;S3;S4;S5;S6	S1=2X,mix2ax;S10=1;S2=1,2A;S3=1;S4=mix2ax;S5=1,mix2ax;S6=1
+strict_low_tail	BR5-BR0	1	5	NA	0	5949	S2;S3;S5;S6;S8	S2=1;S3=1;S5=1;S6=1;S8=1
+strict_low_tail	BR5-BR0	2A	3	NA	0	5529	S1;S5;S8	S1=2A;S5=2A;S8=2A
+strict_low_tail	BR5-BR0	2X	0	NA	0	0		
+strict_low_tail	BR5-BR0	all_adjusted	8	NA	0	4778	S1;S10;S2;S3;S4;S5;S6;S8	S1=2A;S10=mix2ax;S2=1;S3=1;S4=mix2ax;S5=1,2A;S6=1;S8=1,2A
+strict_low_tail	BR10-BR0	1	5	NA	0	5949	S10;S2;S3;S5;S6	S10=1;S2=1;S3=1;S5=1;S6=1
+strict_low_tail	BR10-BR0	2A	2	NA	0	5529	S2;S8	S2=2A;S8=2A
+strict_low_tail	BR10-BR0	2X	1	NA	0	4423	S1	S1=2X
+strict_low_tail	BR10-BR0	all_adjusted	9	NA	0	4778	S1;S10;S2;S3;S4;S5;S6;S7;S8	S1=2X,mix2ax;S10=1;S2=1,2A;S3=1;S4=mix2ax;S5=1,mix2ax;S6=1;S7=mix2ax;S8=2A

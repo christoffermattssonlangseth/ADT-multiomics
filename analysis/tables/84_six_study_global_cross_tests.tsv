@@ -1,0 +1,70 @@
+reference	target	target_contrast	family	test	n	statistic	p	q_five_study	branch	contrast	stratum	n_bedrest_pairs	assignments	n_shared_hallmark_oxphos	n_shared_adt80_in_tested_genes	adt_oxphos_mean	bedrest_oxphos_mean	perm_null_center	q_new_within_branch	q_expanded_global	n_tests_in_expanded_global
+PXD061070	GSE43437	published primary contrast	global	Spearman log2FC	1584	0.18357635	0.46825397	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE43437	published primary contrast	global	Sign concordance fraction	1584	0.5864899	0.53968254	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE43437	published primary contrast	global	Reference-up mean centered target rank	100	0.090846494	0.6031746	0.84980867	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.86672794	69
+PXD061070	GSE43437	published primary contrast	global	Reference-down mean centered target rank	100	-0.12928617	0.19047619	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE43437	published primary contrast	global	Reference-up minus reference-down target rank	200	0.22013266	0.4047619	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE5106	published primary contrast	global	Spearman log2FC	1417	-0.27076906	0.045703522	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE5106	published primary contrast	global	Sign concordance fraction	1417	0.41354975	0.10792613	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE5106	published primary contrast	global	Reference-up mean centered target rank	100	-0.10087571	0.18521726	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE5106	published primary contrast	global	Reference-down mean centered target rank	100	0.16644068	0.064355149	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE5106	published primary contrast	global	Reference-up minus reference-down target rank	200	-0.26731638	0.057730196	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE267512	published primary contrast	global	Spearman log2FC	1634	0.090753413	0.7142	0.87590566	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.89599636	69
+PXD061070	GSE267512	published primary contrast	global	Sign concordance fraction	1634	0.57282742	0.50405	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE267512	published primary contrast	global	Reference-up mean centered target rank	100	0.13127985	0.40265	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE267512	published primary contrast	global	Reference-down mean centered target rank	100	0.085848132	0.5555	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE267512	published primary contrast	global	Reference-up minus reference-down target rank	200	0.045431721	0.86455	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+GSE43437	GSE267512	published primary contrast	global	Spearman log2FC	11284	0.055817917	0.6228	0.84980867	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.86672794	69
+GSE43437	GSE267512	published primary contrast	global	Sign concordance fraction	11284	0.52437079	0.5108	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE43437	GSE267512	published primary contrast	global	Reference-up mean centered target rank	100	0.028056368	0.68935	0.8616875	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.88083611	69
+GSE43437	GSE267512	published primary contrast	global	Reference-down mean centered target rank	100	0.0074359656	0.9389	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+GSE43437	GSE267512	published primary contrast	global	Reference-up minus reference-down target rank	200	0.020620402	0.8985	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+PXD061070	GSE186045	control_change	global	Spearman log2FC	1585	0.33188104	0.125	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE186045	control_change	global	Sign concordance fraction	1585	0.60252366	0.0625	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE186045	control_change	global	Reference-up mean centered target rank	100	0.090625	0.15625	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE186045	control_change	global	Reference-down mean centered target rank	100	-0.23444444	0.1875	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE186045	control_change	global	Reference-up minus reference-down target rank	200	0.32506944	0.125	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE186045	exercise_change	global	Spearman log2FC	1585	-0.15612443	0.46875	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE186045	exercise_change	global	Sign concordance fraction	1585	0.40757098	0.1875	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE186045	exercise_change	global	Reference-up mean centered target rank	100	-0.058775253	0.671875	0.8616875	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.88083611	69
+PXD061070	GSE186045	exercise_change	global	Reference-down mean centered target rank	100	0.16885732	0.25	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE186045	exercise_change	global	Reference-up minus reference-down target rank	200	-0.22763258	0.34375	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE186045	exercise_minus_control	global	Spearman log2FC	1585	-0.32251343	0.1497669	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE186045	exercise_minus_control	global	Sign concordance fraction	1585	0.39684543	0.15617716	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE186045	exercise_minus_control	global	Reference-up mean centered target rank	100	-0.10047348	0.40909091	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+PXD061070	GSE186045	exercise_minus_control	global	Reference-down mean centered target rank	100	0.24883838	0.067599068	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+PXD061070	GSE186045	exercise_minus_control	global	Reference-up minus reference-down target rank	200	-0.34931187	0.15850816	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+GSE267512	GSE186045	control_change	global	Spearman log2FC	11104	-0.10305445	0.53125	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	control_change	global	Sign concordance fraction	11104	0.46037464	0.5	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	control_change	global	Reference-up mean centered target rank	100	-0.095537242	0.5625	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	control_change	global	Reference-down mean centered target rank	100	0.14828965	0.375	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	control_change	global	Reference-up minus reference-down target rank	200	-0.24382689	0.4375	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	exercise_change	global	Spearman log2FC	11104	0.09913971	0.640625	0.84980867	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.86672794	69
+GSE267512	GSE186045	exercise_change	global	Sign concordance fraction	11104	0.51612032	0.8125	0.97796143	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.98355263	69
+GSE267512	GSE186045	exercise_change	global	Reference-up mean centered target rank	100	0.1352058	0.421875	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	exercise_change	global	Reference-down mean centered target rank	100	-0.12244529	0.296875	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	exercise_change	global	Reference-up minus reference-down target rank	200	0.25765109	0.296875	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	exercise_minus_control	global	Spearman log2FC	11104	0.15062444	0.33624709	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	exercise_minus_control	global	Sign concordance fraction	11104	0.54574928	0.38986014	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	exercise_minus_control	global	Reference-up mean centered target rank	100	0.16600378	0.27447552	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE267512	GSE186045	exercise_minus_control	global	Reference-down mean centered target rank	100	-0.18512294	0.18822844	0.72829131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.77310924	69
+GSE267512	GSE186045	exercise_minus_control	global	Reference-up minus reference-down target rank	200	0.35112672	0.21736597	0.78493266	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE5106	GSE186045	control_change	global	Spearman log2FC	8381	-0.041883163	0.40625	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE5106	GSE186045	control_change	global	Sign concordance fraction	8381	0.47870183	0.4375	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE5106	GSE186045	control_change	global	Reference-up mean centered target rank	100	-0.036378282	0.4375	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE5106	GSE186045	control_change	global	Reference-down mean centered target rank	100	-0.021159905	0.53125	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE5106	GSE186045	control_change	global	Reference-up minus reference-down target rank	200	-0.015218377	0.90625	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+GSE5106	GSE186045	exercise_change	global	Spearman log2FC	8381	-0.052064254	0.6875	0.8616875	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.88083611	69
+GSE5106	GSE186045	exercise_change	global	Sign concordance fraction	8381	0.47774729	0.640625	0.84980867	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.86672794	69
+GSE5106	GSE186045	exercise_change	global	Reference-up mean centered target rank	100	-0.002274463	0.984375	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+GSE5106	GSE186045	exercise_change	global	Reference-down mean centered target rank	100	-0.026263723	0.859375	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+GSE5106	GSE186045	exercise_change	global	Reference-up minus reference-down target rank	200	0.02398926	0.953125	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+GSE5106	GSE186045	exercise_minus_control	global	Spearman log2FC	8381	0.0046524315	0.96153846	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+GSE5106	GSE186045	exercise_minus_control	global	Sign concordance fraction	8381	0.4989858	0.98426573	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+GSE5106	GSE186045	exercise_minus_control	global	Reference-up mean centered target rank	100	0.047324582	0.38111888	0.8125	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.82579787	69
+GSE5106	GSE186045	exercise_minus_control	global	Reference-down mean centered target rank	100	0.0071945107	0.95862471	0.984375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+GSE5106	GSE186045	exercise_minus_control	global	Reference-up minus reference-down target rank	200	0.040130072	0.82750583	0.97796143	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.984375	69
+PXD061070	PXD028435	BR10-BR0 1	global	Spearman log2FC	1098	0.05318121	0.75	NA	strict_observed	BR10-BR0	1	5	32	122	78	-0.36981793	-0.41511747	0	0.91015625	0.92410714	69
+PXD061070	PXD028435	BR10-BR0 1	global	Sign concordance fraction	1098	0.57923497	0.5	NA	strict_observed	BR10-BR0	1	5	32	122	78	-0.36981793	-0.41511747	0.5	0.91015625	0.82579787	69
+PXD061070	PXD028435	BR10-BR0 all_adjusted	global	Spearman log2FC	1110	0.010672146	0.91015625	NA	strict_observed	BR10-BR0	all_adjusted	9	512	122	78	-0.36916695	-0.30021121	0	0.91015625	0.984375	69
+PXD061070	PXD028435	BR10-BR0 all_adjusted	global	Sign concordance fraction	1110	0.56306306	0.46484375	NA	strict_observed	BR10-BR0	all_adjusted	9	512	122	78	-0.36916695	-0.30021121	0.5	0.91015625	0.82579787	69

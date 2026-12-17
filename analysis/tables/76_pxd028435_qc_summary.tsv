@@ -1,0 +1,15 @@
+quantity	n
+SDRF_rows	263
+SDRF_non_vastus_or_non_bedrest	30
+MaxQuant_all_LFQ_headers	234
+Matched_individual_fibres	233
+Pooled_LFQ_headers_excluded	1
+MaxQuant_protein_groups_submitted	8167
+Potential contaminant	160
+Reverse	172
+Only identified by site	486
+Protein_groups_with_any_flag	709
+Protein_groups_after_row_QC	7458
+Protein_groups_detected_in_any_bedrest_fibre	7189
+Detection_QC_min_groups	1000
+Runs_failing_detection_QC	0

@@ -1,0 +1,1576 @@
+pathway	subject	n_genes	matched_fibre_types	baseline_score	followup_score	change	branch	contrast	stratum
+Oxidative phosphorylation	S2	111	1	3.2320879	2.7600303	-0.47205761	strict_observed	BR5-BR0	1
+Oxidative phosphorylation	S3	111	1	3.3463391	3.5872391	0.24090004	strict_observed	BR5-BR0	1
+Oxidative phosphorylation	S5	111	1	3.2215119	3.2803949	0.058883034	strict_observed	BR5-BR0	1
+Oxidative phosphorylation	S6	111	1	3.3733488	3.4513154	0.077966593	strict_observed	BR5-BR0	1
+Oxidative phosphorylation	S8	111	1	3.536842	3.4578593	-0.078982651	strict_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S2	71	1	3.607302	3.1981747	-0.40912729	strict_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S3	71	1	3.8340246	4.0821705	0.24814598	strict_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S5	71	1	3.6226892	3.7509388	0.12824963	strict_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S6	71	1	3.8139817	3.9439359	0.1299542	strict_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S8	71	1	4.0453714	3.9216067	-0.12376476	strict_observed	BR5-BR0	1
+Complex I subunits	S2	30	1	2.8314798	2.1212527	-0.71022707	strict_observed	BR5-BR0	1
+Complex I subunits	S3	30	1	2.5165773	2.7784527	0.26187547	strict_observed	BR5-BR0	1
+Complex I subunits	S5	30	1	2.6082789	2.7098528	0.10157394	strict_observed	BR5-BR0	1
+Complex I subunits	S6	30	1	2.6323773	2.7539291	0.12155179	strict_observed	BR5-BR0	1
+Complex I subunits	S8	30	1	2.6691015	2.5912357	-0.077865747	strict_observed	BR5-BR0	1
+Complex II subunits	S2	2	1	4.1005255	3.6204354	-0.48009008	strict_observed	BR5-BR0	1
+Complex II subunits	S3	2	1	3.9076073	4.2112794	0.30367213	strict_observed	BR5-BR0	1
+Complex II subunits	S5	2	1	4.48497	4.058218	-0.42675197	strict_observed	BR5-BR0	1
+Complex II subunits	S6	2	1	4.3433339	4.3139916	-0.029342309	strict_observed	BR5-BR0	1
+Complex II subunits	S8	2	1	4.053666	4.1592544	0.10558845	strict_observed	BR5-BR0	1
+Complex III subunits	S2	8	1	4.7756917	4.0469111	-0.72878058	strict_observed	BR5-BR0	1
+Complex III subunits	S3	8	1	4.5149658	4.8730657	0.35809997	strict_observed	BR5-BR0	1
+Complex III subunits	S5	8	1	4.2634997	4.8653638	0.60186409	strict_observed	BR5-BR0	1
+Complex III subunits	S6	8	1	4.3717189	5.0260787	0.65435984	strict_observed	BR5-BR0	1
+Complex III subunits	S8	8	1	4.7141473	4.8800904	0.16594304	strict_observed	BR5-BR0	1
+Complex IV subunits	S2	10	1	3.0632742	2.0159793	-1.0472949	strict_observed	BR5-BR0	1
+Complex IV subunits	S3	10	1	3.0734425	3.3405249	0.26708234	strict_observed	BR5-BR0	1
+Complex IV subunits	S5	10	1	3.104606	3.2339323	0.12932623	strict_observed	BR5-BR0	1
+Complex IV subunits	S6	10	1	2.9947578	3.5062427	0.51148489	strict_observed	BR5-BR0	1
+Complex IV subunits	S8	10	1	3.2599274	3.2865756	0.026648194	strict_observed	BR5-BR0	1
+Complex V subunits	S2	11	1	4.2328722	3.377856	-0.85501619	strict_observed	BR5-BR0	1
+Complex V subunits	S3	11	1	4.2679105	4.658479	0.39056852	strict_observed	BR5-BR0	1
+Complex V subunits	S5	11	1	3.1154018	3.7878326	0.67243079	strict_observed	BR5-BR0	1
+Complex V subunits	S6	11	1	4.0115376	4.5307449	0.51920734	strict_observed	BR5-BR0	1
+Complex V subunits	S8	11	1	4.5133537	4.2747949	-0.23855887	strict_observed	BR5-BR0	1
+ECM organization	S2	30	1	0.18166234	2.5050989	2.3234365	strict_observed	BR5-BR0	1
+ECM organization	S3	30	1	1.7446605	1.4280839	-0.31657661	strict_observed	BR5-BR0	1
+ECM organization	S5	30	1	1.7045198	0.96358202	-0.74093781	strict_observed	BR5-BR0	1
+ECM organization	S6	30	1	1.7090166	1.0759057	-0.63311097	strict_observed	BR5-BR0	1
+ECM organization	S8	30	1	1.3134294	0.59301286	-0.72041655	strict_observed	BR5-BR0	1
+Coagulation	S2	16	1	-1.4556102	1.7312051	3.1868153	strict_observed	BR5-BR0	1
+Coagulation	S3	16	1	2.7637407	1.801581	-0.96215969	strict_observed	BR5-BR0	1
+Coagulation	S5	16	1	2.8920525	0.63060474	-2.2614477	strict_observed	BR5-BR0	1
+Coagulation	S6	16	1	3.5492751	2.4952691	-1.0540061	strict_observed	BR5-BR0	1
+Coagulation	S8	16	1	2.1934467	0.50083571	-1.692611	strict_observed	BR5-BR0	1
+Oxidative phosphorylation	S1	93	2A	2.9945823	3.4239113	0.42932897	strict_observed	BR5-BR0	2A
+Oxidative phosphorylation	S5	93	2A	3.3863185	3.623201	0.23688246	strict_observed	BR5-BR0	2A
+Oxidative phosphorylation	S8	93	2A	2.5957099	3.903669	1.3079591	strict_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S1	65	2A	3.2477985	3.683319	0.43552055	strict_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S5	65	2A	3.7009384	3.8912062	0.19026782	strict_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S8	65	2A	2.8838594	4.18821	1.3043506	strict_observed	BR5-BR0	2A
+Complex I subunits	S1	23	2A	2.1542769	2.6221077	0.46783082	strict_observed	BR5-BR0	2A
+Complex I subunits	S5	23	2A	2.3511831	2.8994366	0.54825344	strict_observed	BR5-BR0	2A
+Complex I subunits	S8	23	2A	1.7323871	2.7214596	0.98907241	strict_observed	BR5-BR0	2A
+Complex II subunits	S1	2	2A	3.4862733	3.871839	0.38556563	strict_observed	BR5-BR0	2A
+Complex II subunits	S5	2	2A	3.8174082	3.9138958	0.096487578	strict_observed	BR5-BR0	2A
+Complex II subunits	S8	2	2A	2.3834293	4.2600393	1.8766099	strict_observed	BR5-BR0	2A
+Complex III subunits	S1	8	2A	4.2119929	4.2245962	0.012603318	strict_observed	BR5-BR0	2A
+Complex III subunits	S5	8	2A	4.2141002	4.7128712	0.49877097	strict_observed	BR5-BR0	2A
+Complex III subunits	S8	8	2A	3.1080546	4.9350447	1.8269901	strict_observed	BR5-BR0	2A
+Complex IV subunits	S1	8	2A	2.1417174	2.5513219	0.40960448	strict_observed	BR5-BR0	2A
+Complex IV subunits	S5	8	2A	3.0472878	3.827767	0.78047922	strict_observed	BR5-BR0	2A
+Complex IV subunits	S8	8	2A	2.5829835	3.5991901	1.0162066	strict_observed	BR5-BR0	2A
+Complex V subunits	S1	10	2A	3.1899321	3.8967884	0.70685629	strict_observed	BR5-BR0	2A
+Complex V subunits	S5	10	2A	3.8610125	3.637776	-0.22323653	strict_observed	BR5-BR0	2A
+Complex V subunits	S8	10	2A	3.7489194	4.6324962	0.88357676	strict_observed	BR5-BR0	2A
+ECM organization	S1	24	2A	0.74619632	1.3372953	0.59109898	strict_observed	BR5-BR0	2A
+ECM organization	S5	24	2A	2.1244239	1.4940967	-0.63032722	strict_observed	BR5-BR0	2A
+ECM organization	S8	24	2A	1.505043	0.72696865	-0.77807439	strict_observed	BR5-BR0	2A
+Coagulation	S1	19	2A	-0.042850292	0.86848667	0.91133697	strict_observed	BR5-BR0	2A
+Coagulation	S5	19	2A	2.4384736	0.62367024	-1.8148034	strict_observed	BR5-BR0	2A
+Coagulation	S8	19	2A	2.0456476	0.12642515	-1.9192224	strict_observed	BR5-BR0	2A
+Oxidative phosphorylation	S1	90	2A	3.0915694	3.4256638	0.3340944	strict_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S10	90	mix2ax	2.465525	1.7140354	-0.7514896	strict_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S2	90	1	3.7667455	3.2367785	-0.52996694	strict_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S3	90	1	3.7663149	4.0525265	0.28621159	strict_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S4	90	mix2ax	3.4969635	2.9845316	-0.51243189	strict_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S5	90	1;2A	3.5140614	3.6946407	0.18057925	strict_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S6	90	1	3.7922253	3.9162158	0.12399053	strict_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S8	90	1;2A	3.3007215	3.8838293	0.58310774	strict_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	64	2A	3.3436591	3.6981013	0.3544422	strict_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	64	mix2ax	2.6915935	1.9823709	-0.70922265	strict_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	64	1	4.0358223	3.4956601	-0.54016217	strict_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	64	1	4.0642607	4.3265056	0.26224492	strict_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	64	mix2ax	3.764753	3.2509644	-0.51378861	strict_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	64	1;2A	3.7532472	3.9405228	0.18727567	strict_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	64	1	4.0655023	4.1823956	0.11689327	strict_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S8	64	1;2A	3.5636448	4.1543616	0.59071679	strict_observed	BR5-BR0	all_adjusted
+Complex I subunits	S1	20	2A	2.1973062	2.683578	0.48627177	strict_observed	BR5-BR0	all_adjusted
+Complex I subunits	S10	20	mix2ax	1.5255622	0.98533665	-0.54022557	strict_observed	BR5-BR0	all_adjusted
+Complex I subunits	S2	20	1	3.1817327	2.509865	-0.6718677	strict_observed	BR5-BR0	all_adjusted
+Complex I subunits	S3	20	1	2.7739978	3.1295714	0.35557356	strict_observed	BR5-BR0	all_adjusted
+Complex I subunits	S4	20	mix2ax	2.6478021	1.9895955	-0.65820668	strict_observed	BR5-BR0	all_adjusted
+Complex I subunits	S5	20	1;2A	2.8875616	2.9946845	0.10712291	strict_observed	BR5-BR0	all_adjusted
+Complex I subunits	S6	20	1	3.1486628	3.1819529	0.033290112	strict_observed	BR5-BR0	all_adjusted
+Complex I subunits	S8	20	1;2A	2.471956	2.9123496	0.44039362	strict_observed	BR5-BR0	all_adjusted
+Complex II subunits	S1	2	2A	3.4862733	3.871839	0.38556563	strict_observed	BR5-BR0	all_adjusted
+Complex II subunits	S10	2	mix2ax	2.9558536	2.1357354	-0.82011819	strict_observed	BR5-BR0	all_adjusted
+Complex II subunits	S2	2	1	4.1005255	3.6204354	-0.48009008	strict_observed	BR5-BR0	all_adjusted
+Complex II subunits	S3	2	1	3.9076073	4.2112794	0.30367213	strict_observed	BR5-BR0	all_adjusted
+Complex II subunits	S4	2	mix2ax	3.5180568	3.3152025	-0.20285436	strict_observed	BR5-BR0	all_adjusted
+Complex II subunits	S5	2	1;2A	4.1511891	3.9860569	-0.1651322	strict_observed	BR5-BR0	all_adjusted
+Complex II subunits	S6	2	1	4.3433339	4.3139916	-0.029342309	strict_observed	BR5-BR0	all_adjusted
+Complex II subunits	S8	2	1;2A	3.2185477	4.2096469	0.9910992	strict_observed	BR5-BR0	all_adjusted
+Complex III subunits	S1	7	2A	4.5059907	4.397032	-0.10895875	strict_observed	BR5-BR0	all_adjusted
+Complex III subunits	S10	7	mix2ax	3.150894	2.666329	-0.48456503	strict_observed	BR5-BR0	all_adjusted
+Complex III subunits	S2	7	1	5.0861618	4.3083482	-0.77781356	strict_observed	BR5-BR0	all_adjusted
+Complex III subunits	S3	7	1	4.9166322	5.1197958	0.20316359	strict_observed	BR5-BR0	all_adjusted
+Complex III subunits	S4	7	mix2ax	4.8192678	4.1363605	-0.6829073	strict_observed	BR5-BR0	all_adjusted
+Complex III subunits	S5	7	1;2A	4.6903618	5.041759	0.35139716	strict_observed	BR5-BR0	all_adjusted
+Complex III subunits	S6	7	1	4.6889899	5.180102	0.49111213	strict_observed	BR5-BR0	all_adjusted
+Complex III subunits	S8	7	1;2A	3.9522457	5.1321365	1.1798908	strict_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S1	7	2A	2.6231416	2.8934793	0.2703377	strict_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S10	7	mix2ax	1.568699	1.0250027	-0.54369626	strict_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S2	7	1	3.7228626	2.6750114	-1.0478513	strict_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S3	7	1	3.0070263	3.4343184	0.42729217	strict_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S4	7	mix2ax	3.2457117	2.0873191	-1.1583926	strict_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S5	7	1;2A	2.6703304	3.0996081	0.42927772	strict_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S6	7	1	3.1741198	3.4249219	0.25080214	strict_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S8	7	1;2A	2.7071099	3.3441226	0.63701272	strict_observed	BR5-BR0	all_adjusted
+Complex V subunits	S1	10	2A	3.1899321	3.8967884	0.70685629	strict_observed	BR5-BR0	all_adjusted
+Complex V subunits	S10	10	mix2ax	3.1177987	2.2275516	-0.89024717	strict_observed	BR5-BR0	all_adjusted
+Complex V subunits	S2	10	1	4.3861095	3.6013279	-0.78478155	strict_observed	BR5-BR0	all_adjusted
+Complex V subunits	S3	10	1	4.5038552	4.7388479	0.23499272	strict_observed	BR5-BR0	all_adjusted
+Complex V subunits	S4	10	mix2ax	4.076767	3.7418864	-0.33488062	strict_observed	BR5-BR0	all_adjusted
+Complex V subunits	S5	10	1;2A	3.6379614	3.8633657	0.22540433	strict_observed	BR5-BR0	all_adjusted
+Complex V subunits	S6	10	1	4.1592811	4.7541646	0.59488341	strict_observed	BR5-BR0	all_adjusted
+Complex V subunits	S8	10	1;2A	4.2280477	4.5599621	0.33191439	strict_observed	BR5-BR0	all_adjusted
+ECM organization	S1	21	2A	0.79693964	1.5112916	0.714352	strict_observed	BR5-BR0	all_adjusted
+ECM organization	S10	21	mix2ax	0.87862017	0.81159839	-0.067021777	strict_observed	BR5-BR0	all_adjusted
+ECM organization	S2	21	1	1.1330224	2.423376	1.2903536	strict_observed	BR5-BR0	all_adjusted
+ECM organization	S3	21	1	1.5645308	1.3755722	-0.18895861	strict_observed	BR5-BR0	all_adjusted
+ECM organization	S4	21	mix2ax	1.5725097	1.4246108	-0.14789887	strict_observed	BR5-BR0	all_adjusted
+ECM organization	S5	21	1;2A	1.676306	1.6401753	-0.036130691	strict_observed	BR5-BR0	all_adjusted
+ECM organization	S6	21	1	1.2924274	1.0742434	-0.21818394	strict_observed	BR5-BR0	all_adjusted
+ECM organization	S8	21	1;2A	1.1562749	1.1999711	0.043696208	strict_observed	BR5-BR0	all_adjusted
+Coagulation	S1	9	2A	-0.100907	1.3688084	1.4697154	strict_observed	BR5-BR0	all_adjusted
+Coagulation	S10	9	mix2ax	1.6980058	-0.17638796	-1.8743937	strict_observed	BR5-BR0	all_adjusted
+Coagulation	S2	9	1	-1.6401766	1.811681	3.4518576	strict_observed	BR5-BR0	all_adjusted
+Coagulation	S3	9	1	2.9849406	2.0534907	-0.93144986	strict_observed	BR5-BR0	all_adjusted
+Coagulation	S4	9	mix2ax	0.35954304	1.4796791	1.1201361	strict_observed	BR5-BR0	all_adjusted
+Coagulation	S5	9	1;2A	3.092487	1.3531321	-1.7393549	strict_observed	BR5-BR0	all_adjusted
+Coagulation	S6	9	1	3.4863208	2.1550905	-1.3312303	strict_observed	BR5-BR0	all_adjusted
+Coagulation	S8	9	1;2A	2.5799672	1.2237453	-1.3562219	strict_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S10	100	1	3.5301542	2.7692447	-0.76090957	strict_observed	BR10-BR0	1
+Oxidative phosphorylation	S2	100	1	3.5038871	2.9423026	-0.56158452	strict_observed	BR10-BR0	1
+Oxidative phosphorylation	S3	100	1	3.6064699	3.6768778	0.070407916	strict_observed	BR10-BR0	1
+Oxidative phosphorylation	S5	100	1	3.4663173	3.7363678	0.27005049	strict_observed	BR10-BR0	1
+Oxidative phosphorylation	S6	100	1	3.613323	2.1595507	-1.4537723	strict_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S10	67	1	3.9520401	3.2348847	-0.71715542	strict_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S2	67	1	3.7939917	3.34166	-0.45233165	strict_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S3	67	1	4.0285849	4.1149523	0.086367316	strict_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S5	67	1	3.8172627	4.1100339	0.29277123	strict_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S6	67	1	4.0154422	2.5416241	-1.4738181	strict_observed	BR10-BR0	1
+Complex I subunits	S10	24	1	2.6105824	1.535993	-1.0745894	strict_observed	BR10-BR0	1
+Complex I subunits	S2	24	1	3.081066	2.2403055	-0.8407605	strict_observed	BR10-BR0	1
+Complex I subunits	S3	24	1	2.7064497	2.7443902	0.037940442	strict_observed	BR10-BR0	1
+Complex I subunits	S5	24	1	2.8547368	3.2494951	0.39475835	strict_observed	BR10-BR0	1
+Complex I subunits	S6	24	1	2.9024488	1.3784507	-1.5239981	strict_observed	BR10-BR0	1
+Complex II subunits	S10	2	1	3.8209875	3.2387928	-0.58219472	strict_observed	BR10-BR0	1
+Complex II subunits	S2	2	1	4.1005255	3.5641264	-0.53639915	strict_observed	BR10-BR0	1
+Complex II subunits	S3	2	1	3.9076073	4.1190549	0.21144764	strict_observed	BR10-BR0	1
+Complex II subunits	S5	2	1	4.48497	4.3475486	-0.13742137	strict_observed	BR10-BR0	1
+Complex II subunits	S6	2	1	4.3433339	2.9233018	-1.4200321	strict_observed	BR10-BR0	1
+Complex III subunits	S10	7	1	4.6393265	4.0235624	-0.61576413	strict_observed	BR10-BR0	1
+Complex III subunits	S2	7	1	4.8083121	3.9216049	-0.88670718	strict_observed	BR10-BR0	1
+Complex III subunits	S3	7	1	4.5761127	4.9195709	0.34345814	strict_observed	BR10-BR0	1
+Complex III subunits	S5	7	1	4.2713802	4.9303234	0.6589432	strict_observed	BR10-BR0	1
+Complex III subunits	S6	7	1	4.3980241	3.1485408	-1.2494833	strict_observed	BR10-BR0	1
+Complex IV subunits	S10	9	1	3.8177349	3.0155434	-0.80219149	strict_observed	BR10-BR0	1
+Complex IV subunits	S2	9	1	3.2917281	2.1146556	-1.1770724	strict_observed	BR10-BR0	1
+Complex IV subunits	S3	9	1	3.2913155	3.0361806	-0.25513489	strict_observed	BR10-BR0	1
+Complex IV subunits	S5	9	1	3.2621594	3.5213563	0.2591969	strict_observed	BR10-BR0	1
+Complex IV subunits	S6	9	1	3.1387093	1.3019852	-1.8367241	strict_observed	BR10-BR0	1
+Complex V subunits	S10	11	1	4.2494319	3.6905839	-0.55884802	strict_observed	BR10-BR0	1
+Complex V subunits	S2	11	1	4.2328722	3.1727879	-1.0600843	strict_observed	BR10-BR0	1
+Complex V subunits	S3	11	1	4.2679105	4.4095937	0.14168322	strict_observed	BR10-BR0	1
+Complex V subunits	S5	11	1	3.1154018	4.4065859	1.2911841	strict_observed	BR10-BR0	1
+Complex V subunits	S6	11	1	4.0115376	3.0073372	-1.0042004	strict_observed	BR10-BR0	1
+ECM organization	S10	26	1	1.2442602	0.56765629	-0.67660389	strict_observed	BR10-BR0	1
+ECM organization	S2	26	1	0.13932733	0.89538681	0.75605947	strict_observed	BR10-BR0	1
+ECM organization	S3	26	1	1.8037985	2.5158279	0.71202939	strict_observed	BR10-BR0	1
+ECM organization	S5	26	1	1.9408742	1.1130107	-0.82786358	strict_observed	BR10-BR0	1
+ECM organization	S6	26	1	1.8525573	-0.0086238183	-1.8611811	strict_observed	BR10-BR0	1
+Coagulation	S10	13	1	1.8476454	-0.37089543	-2.2185409	strict_observed	BR10-BR0	1
+Coagulation	S2	13	1	-1.4788023	0.8713734	2.3501757	strict_observed	BR10-BR0	1
+Coagulation	S3	13	1	2.9660024	3.2926983	0.32669586	strict_observed	BR10-BR0	1
+Coagulation	S5	13	1	3.2312759	0.49200967	-2.7392663	strict_observed	BR10-BR0	1
+Coagulation	S6	13	1	4.0508753	-0.18554166	-4.236417	strict_observed	BR10-BR0	1
+Oxidative phosphorylation	S2	99	2A	3.395836	2.7401435	-0.65569249	strict_observed	BR10-BR0	2A
+Oxidative phosphorylation	S8	99	2A	2.4777705	3.3863283	0.9085578	strict_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S2	70	2A	3.5064587	2.9983316	-0.50812708	strict_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S8	70	2A	2.7303074	3.6775276	0.94722015	strict_observed	BR10-BR0	2A
+Complex I subunits	S2	24	2A	2.8971314	1.8269965	-1.0701349	strict_observed	BR10-BR0	2A
+Complex I subunits	S8	24	2A	1.6743819	2.6898002	1.0154183	strict_observed	BR10-BR0	2A
+Complex II subunits	S2	2	2A	3.8000615	3.1550873	-0.64497417	strict_observed	BR10-BR0	2A
+Complex II subunits	S8	2	2A	2.3834293	4.4092777	2.0258483	strict_observed	BR10-BR0	2A
+Complex III subunits	S2	9	2A	4.0322645	3.1665676	-0.86569686	strict_observed	BR10-BR0	2A
+Complex III subunits	S8	9	2A	2.5251427	3.6479449	1.1228022	strict_observed	BR10-BR0	2A
+Complex IV subunits	S2	10	2A	3.2761618	2.1686794	-1.1074824	strict_observed	BR10-BR0	2A
+Complex IV subunits	S8	10	2A	2.8093305	2.6871467	-0.12218371	strict_observed	BR10-BR0	2A
+Complex V subunits	S2	10	2A	4.178096	3.570301	-0.60779508	strict_observed	BR10-BR0	2A
+Complex V subunits	S8	10	2A	3.7489194	4.1689903	0.42007086	strict_observed	BR10-BR0	2A
+ECM organization	S2	34	2A	0.44448569	0.56030972	0.11582402	strict_observed	BR10-BR0	2A
+ECM organization	S8	34	2A	1.0377967	0.42719963	-0.61059702	strict_observed	BR10-BR0	2A
+Coagulation	S2	19	2A	-1.1839687	0.075776579	1.2597453	strict_observed	BR10-BR0	2A
+Coagulation	S8	19	2A	2.1155525	0.12990756	-1.985645	strict_observed	BR10-BR0	2A
+Oxidative phosphorylation	S1	90	2X;mix2ax	2.9702376	2.1293452	-0.84089242	strict_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S10	90	1	3.7476157	3.0128749	-0.73474078	strict_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S2	90	1;2A	3.6821433	3.0617224	-0.62042091	strict_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S3	90	1	3.8365433	3.8957484	0.059205131	strict_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S4	90	mix2ax	3.451231	3.1937775	-0.25745351	strict_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S5	90	1;mix2ax	3.3579309	3.2423307	-0.11560016	strict_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S6	90	1	3.854274	2.4450492	-1.4092248	strict_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S7	90	mix2ax	3.2577164	3.258082	0.00036558962	strict_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S8	90	2A	2.6594545	3.6287386	0.96928408	strict_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	63	2X;mix2ax	3.1670177	2.4488867	-0.71813098	strict_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	63	1	4.090111	3.4103408	-0.6797702	strict_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	63	1;2A	3.8800741	3.3907521	-0.48932195	strict_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	63	1	4.1764473	4.2721778	0.095730482	strict_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	63	mix2ax	3.7045112	3.4590157	-0.24549551	strict_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	63	1;mix2ax	3.6829244	3.4989914	-0.18393298	strict_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	63	1	4.2117181	2.7664165	-1.4453016	strict_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S7	63	mix2ax	3.5679652	3.5272393	-0.040725864	strict_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S8	63	2A	2.9443882	3.9810562	1.036668	strict_observed	BR10-BR0	all_adjusted
+Complex I subunits	S1	21	2X;mix2ax	2.0756394	1.181031	-0.89460838	strict_observed	BR10-BR0	all_adjusted
+Complex I subunits	S10	21	1	2.6756998	1.7066389	-0.96906096	strict_observed	BR10-BR0	all_adjusted
+Complex I subunits	S2	21	1;2A	3.1319916	2.1591059	-0.97288565	strict_observed	BR10-BR0	all_adjusted
+Complex I subunits	S3	21	1	2.8043609	2.7750063	-0.029354593	strict_observed	BR10-BR0	all_adjusted
+Complex I subunits	S4	21	mix2ax	2.4838005	2.4380564	-0.045744077	strict_observed	BR10-BR0	all_adjusted
+Complex I subunits	S5	21	1;mix2ax	2.3884593	2.5305409	0.14208161	strict_observed	BR10-BR0	all_adjusted
+Complex I subunits	S6	21	1	2.9505295	1.5348097	-1.4157198	strict_observed	BR10-BR0	all_adjusted
+Complex I subunits	S7	21	mix2ax	2.0083079	2.455794	0.4474861	strict_observed	BR10-BR0	all_adjusted
+Complex I subunits	S8	21	2A	1.7088101	2.6396718	0.93086169	strict_observed	BR10-BR0	all_adjusted
+Complex II subunits	S1	2	2X;mix2ax	3.4504715	2.399136	-1.0513355	strict_observed	BR10-BR0	all_adjusted
+Complex II subunits	S10	2	1	3.8209875	3.2387928	-0.58219472	strict_observed	BR10-BR0	all_adjusted
+Complex II subunits	S2	2	1;2A	3.9502935	3.3596068	-0.59068666	strict_observed	BR10-BR0	all_adjusted
+Complex II subunits	S3	2	1	3.9076073	4.1190549	0.21144764	strict_observed	BR10-BR0	all_adjusted
+Complex II subunits	S4	2	mix2ax	3.5180568	3.6396871	0.12163024	strict_observed	BR10-BR0	all_adjusted
+Complex II subunits	S5	2	1;mix2ax	3.9734741	3.6665584	-0.30691571	strict_observed	BR10-BR0	all_adjusted
+Complex II subunits	S6	2	1	4.3433339	2.9233018	-1.4200321	strict_observed	BR10-BR0	all_adjusted
+Complex II subunits	S7	2	mix2ax	3.249107	3.7905961	0.54148911	strict_observed	BR10-BR0	all_adjusted
+Complex II subunits	S8	2	2A	2.3834293	4.4092777	2.0258483	strict_observed	BR10-BR0	all_adjusted
+Complex III subunits	S1	7	2X;mix2ax	3.8239336	2.7738005	-1.0501331	strict_observed	BR10-BR0	all_adjusted
+Complex III subunits	S10	7	1	4.6393265	4.0235624	-0.61576413	strict_observed	BR10-BR0	all_adjusted
+Complex III subunits	S2	7	1;2A	4.6998945	3.8644448	-0.83544967	strict_observed	BR10-BR0	all_adjusted
+Complex III subunits	S3	7	1	4.5761127	4.9195709	0.34345814	strict_observed	BR10-BR0	all_adjusted
+Complex III subunits	S4	7	mix2ax	4.6234482	4.1610057	-0.46244243	strict_observed	BR10-BR0	all_adjusted
+Complex III subunits	S5	7	1;mix2ax	3.9645066	4.3445344	0.38002782	strict_observed	BR10-BR0	all_adjusted
+Complex III subunits	S6	7	1	4.3980241	3.1485408	-1.2494833	strict_observed	BR10-BR0	all_adjusted
+Complex III subunits	S7	7	mix2ax	4.0699356	3.7910142	-0.27892137	strict_observed	BR10-BR0	all_adjusted
+Complex III subunits	S8	7	2A	3.3562023	4.2702231	0.91402072	strict_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S1	7	2X;mix2ax	2.44528	2.5028738	0.057593836	strict_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S10	7	1	3.7860843	3.175248	-0.61083631	strict_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S2	7	1;2A	3.4125671	2.2698009	-1.1427662	strict_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S3	7	1	3.481251	3.3631552	-0.1180958	strict_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S4	7	mix2ax	3.6866544	3.0126313	-0.67402311	strict_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S5	7	1;mix2ax	3.6450022	2.7643638	-0.88063844	strict_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S6	7	1	3.6458102	1.7135045	-1.9323057	strict_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S7	7	mix2ax	2.6278573	2.9405569	0.31269965	strict_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S8	7	2A	2.7396701	3.5300803	0.79041013	strict_observed	BR10-BR0	all_adjusted
+Complex V subunits	S1	10	2X;mix2ax	3.4598562	2.4687362	-0.99111995	strict_observed	BR10-BR0	all_adjusted
+Complex V subunits	S10	10	1	4.5826998	3.8536044	-0.72909541	strict_observed	BR10-BR0	all_adjusted
+Complex V subunits	S2	10	1;2A	4.2821028	3.5144913	-0.76761141	strict_observed	BR10-BR0	all_adjusted
+Complex V subunits	S3	10	1	4.5038552	4.5143925	0.010537299	strict_observed	BR10-BR0	all_adjusted
+Complex V subunits	S4	10	mix2ax	4.076767	3.6233437	-0.45342337	strict_observed	BR10-BR0	all_adjusted
+Complex V subunits	S5	10	1;mix2ax	3.4189272	3.847303	0.42837578	strict_observed	BR10-BR0	all_adjusted
+Complex V subunits	S6	10	1	4.1592811	3.254697	-0.9045841	strict_observed	BR10-BR0	all_adjusted
+Complex V subunits	S7	10	mix2ax	3.7401084	3.4804727	-0.25963564	strict_observed	BR10-BR0	all_adjusted
+Complex V subunits	S8	10	2A	3.7489194	4.1689903	0.42007086	strict_observed	BR10-BR0	all_adjusted
+ECM organization	S1	22	2X;mix2ax	1.8072514	0.56895336	-1.238298	strict_observed	BR10-BR0	all_adjusted
+ECM organization	S10	22	1	1.4151494	0.63299764	-0.78215177	strict_observed	BR10-BR0	all_adjusted
+ECM organization	S2	22	1;2A	0.5021324	1.0040793	0.50194688	strict_observed	BR10-BR0	all_adjusted
+ECM organization	S3	22	1	2.1958837	2.8218989	0.62601517	strict_observed	BR10-BR0	all_adjusted
+ECM organization	S4	22	mix2ax	1.0934364	1.9869023	0.8934659	strict_observed	BR10-BR0	all_adjusted
+ECM organization	S5	22	1;mix2ax	1.8182831	1.0853817	-0.73290139	strict_observed	BR10-BR0	all_adjusted
+ECM organization	S6	22	1	2.5016206	0.17952601	-2.3220946	strict_observed	BR10-BR0	all_adjusted
+ECM organization	S7	22	mix2ax	1.4693164	0.45222563	-1.0170907	strict_observed	BR10-BR0	all_adjusted
+ECM organization	S8	22	2A	1.232072	0.74117462	-0.49089737	strict_observed	BR10-BR0	all_adjusted
+Coagulation	S1	12	2X;mix2ax	1.7431486	-0.3250163	-2.0681649	strict_observed	BR10-BR0	all_adjusted
+Coagulation	S10	12	1	2.1718205	-0.35704173	-2.5288622	strict_observed	BR10-BR0	all_adjusted
+Coagulation	S2	12	1;2A	-1.3654313	0.4761282	1.8415595	strict_observed	BR10-BR0	all_adjusted
+Coagulation	S3	12	1	3.0870607	3.4540019	0.36694119	strict_observed	BR10-BR0	all_adjusted
+Coagulation	S4	12	mix2ax	-0.20573084	1.9961036	2.2018345	strict_observed	BR10-BR0	all_adjusted
+Coagulation	S5	12	1;mix2ax	2.334332	0.48045868	-1.8538733	strict_observed	BR10-BR0	all_adjusted
+Coagulation	S6	12	1	4.2598874	-0.25196403	-4.5118514	strict_observed	BR10-BR0	all_adjusted
+Coagulation	S7	12	mix2ax	2.2773155	-0.40940615	-2.6867217	strict_observed	BR10-BR0	all_adjusted
+Coagulation	S8	12	2A	2.6869005	0.091245387	-2.5956551	strict_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S1	120	1	2.5973297	3.5247752	0.92744545	one_fibre_observed	BR5-BR0	1
+Oxidative phosphorylation	S2	120	1	3.1054966	2.6583216	-0.44717498	one_fibre_observed	BR5-BR0	1
+Oxidative phosphorylation	S3	120	1	3.1820064	3.4438168	0.26181044	one_fibre_observed	BR5-BR0	1
+Oxidative phosphorylation	S5	120	1	3.1376409	3.11825	-0.019390866	one_fibre_observed	BR5-BR0	1
+Oxidative phosphorylation	S6	120	1	3.201764	3.3336204	0.13185645	one_fibre_observed	BR5-BR0	1
+Oxidative phosphorylation	S8	120	1	3.3684608	3.3336984	-0.034762393	one_fibre_observed	BR5-BR0	1
+Oxidative phosphorylation	S9	120	1	3.3622041	3.0574145	-0.30478959	one_fibre_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S1	74	1	3.1161175	4.0985519	0.98243436	one_fibre_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S2	74	1	3.5484198	3.1836715	-0.36474829	one_fibre_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S3	74	1	3.8352944	4.0742511	0.23895675	one_fibre_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S5	74	1	3.6340084	3.6383386	0.0043302181	one_fibre_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S6	74	1	3.7769016	3.9269111	0.15000954	one_fibre_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S8	74	1	3.9885882	3.8820762	-0.10651196	one_fibre_observed	BR5-BR0	1
+ADT 80-protein OXPHOS set	S9	74	1	3.8642818	3.7434696	-0.12081223	one_fibre_observed	BR5-BR0	1
+Complex I subunits	S1	31	1	1.8321897	2.9205318	1.0883421	one_fibre_observed	BR5-BR0	1
+Complex I subunits	S2	31	1	2.7098758	2.0740249	-0.63585082	one_fibre_observed	BR5-BR0	1
+Complex I subunits	S3	31	1	2.4051159	2.6417557	0.23663983	one_fibre_observed	BR5-BR0	1
+Complex I subunits	S5	31	1	2.7866112	2.4025174	-0.38409378	one_fibre_observed	BR5-BR0	1
+Complex I subunits	S6	31	1	2.5272466	2.6789085	0.15166192	one_fibre_observed	BR5-BR0	1
+Complex I subunits	S8	31	1	2.6563938	2.5979429	-0.058450852	one_fibre_observed	BR5-BR0	1
+Complex I subunits	S9	31	1	2.9351807	2.5387624	-0.39641825	one_fibre_observed	BR5-BR0	1
+Complex II subunits	S1	3	1	2.4305654	3.7683501	1.3377847	one_fibre_observed	BR5-BR0	1
+Complex II subunits	S2	3	1	2.6349009	2.2425832	-0.39231773	one_fibre_observed	BR5-BR0	1
+Complex II subunits	S3	3	1	2.2672769	2.8869343	0.61965739	one_fibre_observed	BR5-BR0	1
+Complex II subunits	S5	3	1	3.5363929	2.9458837	-0.59050919	one_fibre_observed	BR5-BR0	1
+Complex II subunits	S6	3	1	1.9910749	3.1986239	1.207549	one_fibre_observed	BR5-BR0	1
+Complex II subunits	S8	3	1	2.3855253	3.6410622	1.2555368	one_fibre_observed	BR5-BR0	1
+Complex II subunits	S9	3	1	3.4748601	2.8906147	-0.58424535	one_fibre_observed	BR5-BR0	1
+Complex III subunits	S1	8	1	4.2739563	4.777935	0.50397877	one_fibre_observed	BR5-BR0	1
+Complex III subunits	S2	8	1	4.7756917	4.0469111	-0.72878058	one_fibre_observed	BR5-BR0	1
+Complex III subunits	S3	8	1	4.5149658	4.8730657	0.35809997	one_fibre_observed	BR5-BR0	1
+Complex III subunits	S5	8	1	4.2634997	4.8653638	0.60186409	one_fibre_observed	BR5-BR0	1
+Complex III subunits	S6	8	1	4.3717189	5.0260787	0.65435984	one_fibre_observed	BR5-BR0	1
+Complex III subunits	S8	8	1	4.7141473	4.8800904	0.16594304	one_fibre_observed	BR5-BR0	1
+Complex III subunits	S9	8	1	4.7976836	4.2274612	-0.57022236	one_fibre_observed	BR5-BR0	1
+Complex IV subunits	S1	11	1	2.2139693	3.2097374	0.99576807	one_fibre_observed	BR5-BR0	1
+Complex IV subunits	S2	11	1	3.2173194	2.1719022	-1.0454172	one_fibre_observed	BR5-BR0	1
+Complex IV subunits	S3	11	1	3.0670239	3.3313862	0.26436236	one_fibre_observed	BR5-BR0	1
+Complex IV subunits	S5	11	1	3.0887448	3.0542262	-0.034518617	one_fibre_observed	BR5-BR0	1
+Complex IV subunits	S6	11	1	2.8599687	3.1838244	0.32385572	one_fibre_observed	BR5-BR0	1
+Complex IV subunits	S8	11	1	2.972421	3.0129113	0.04049033	one_fibre_observed	BR5-BR0	1
+Complex IV subunits	S9	11	1	3.3696456	3.3360311	-0.033614534	one_fibre_observed	BR5-BR0	1
+Complex V subunits	S1	11	1	3.7386698	4.2782245	0.53955471	one_fibre_observed	BR5-BR0	1
+Complex V subunits	S2	11	1	4.2328722	3.377856	-0.85501619	one_fibre_observed	BR5-BR0	1
+Complex V subunits	S3	11	1	4.2679105	4.658479	0.39056852	one_fibre_observed	BR5-BR0	1
+Complex V subunits	S5	11	1	3.1154018	3.7878326	0.67243079	one_fibre_observed	BR5-BR0	1
+Complex V subunits	S6	11	1	4.0115376	4.5307449	0.51920734	one_fibre_observed	BR5-BR0	1
+Complex V subunits	S8	11	1	4.5133537	4.2747949	-0.23855887	one_fibre_observed	BR5-BR0	1
+Complex V subunits	S9	11	1	4.0802027	4.1942873	0.11408455	one_fibre_observed	BR5-BR0	1
+ECM organization	S1	39	1	0.22229165	0.84262976	0.62033812	one_fibre_observed	BR5-BR0	1
+ECM organization	S2	39	1	0.22771221	2.1210435	1.8933312	one_fibre_observed	BR5-BR0	1
+ECM organization	S3	39	1	1.1873306	0.97927468	-0.20805589	one_fibre_observed	BR5-BR0	1
+ECM organization	S5	39	1	1.3126514	0.71070231	-0.60194904	one_fibre_observed	BR5-BR0	1
+ECM organization	S6	39	1	1.1153487	0.57026114	-0.54508758	one_fibre_observed	BR5-BR0	1
+ECM organization	S8	39	1	0.80493975	0.2265188	-0.57842095	one_fibre_observed	BR5-BR0	1
+ECM organization	S9	39	1	0.79227291	0.26294086	-0.52933205	one_fibre_observed	BR5-BR0	1
+Coagulation	S1	17	1	-0.64859263	0.6948101	1.3434027	one_fibre_observed	BR5-BR0	1
+Coagulation	S2	17	1	-1.0984256	1.6109744	2.7093999	one_fibre_observed	BR5-BR0	1
+Coagulation	S3	17	1	2.5749485	1.4312879	-1.1436606	one_fibre_observed	BR5-BR0	1
+Coagulation	S5	17	1	2.639299	0.27289516	-2.3664039	one_fibre_observed	BR5-BR0	1
+Coagulation	S6	17	1	3.2263762	2.0169521	-1.2094241	one_fibre_observed	BR5-BR0	1
+Coagulation	S8	17	1	1.776087	0.021385548	-1.7547015	one_fibre_observed	BR5-BR0	1
+Coagulation	S9	17	1	1.2938694	0.31283572	-0.9810337	one_fibre_observed	BR5-BR0	1
+Oxidative phosphorylation	S1	115	2A	2.4138299	2.8357775	0.42194762	one_fibre_observed	BR5-BR0	2A
+Oxidative phosphorylation	S2	115	2A	3.1784867	2.6039571	-0.57452961	one_fibre_observed	BR5-BR0	2A
+Oxidative phosphorylation	S3	115	2A	2.8992858	3.1529098	0.25362399	one_fibre_observed	BR5-BR0	2A
+Oxidative phosphorylation	S5	115	2A	2.9174856	3.1726958	0.25521018	one_fibre_observed	BR5-BR0	2A
+Oxidative phosphorylation	S6	115	2A	3.0891447	2.7728826	-0.31626208	one_fibre_observed	BR5-BR0	2A
+Oxidative phosphorylation	S8	115	2A	2.247464	3.3404237	1.0929597	one_fibre_observed	BR5-BR0	2A
+Oxidative phosphorylation	S9	115	2A	2.9096389	2.5046566	-0.40498239	one_fibre_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S1	74	2A	2.8336858	3.2783714	0.44468562	one_fibre_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S2	74	2A	3.4576217	3.0851889	-0.37243284	one_fibre_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S3	74	2A	3.3581137	3.5641626	0.20604885	one_fibre_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S5	74	2A	3.3610345	3.5505352	0.18950071	one_fibre_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S6	74	2A	3.5500515	3.2599663	-0.29008517	one_fibre_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S8	74	2A	2.681472	3.8233758	1.1419038	one_fibre_observed	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S9	74	2A	3.4160591	3.1498572	-0.26620193	one_fibre_observed	BR5-BR0	2A
+Complex I subunits	S1	26	2A	1.9280305	2.2315972	0.30356669	one_fibre_observed	BR5-BR0	2A
+Complex I subunits	S2	26	2A	2.999256	2.1615462	-0.83770982	one_fibre_observed	BR5-BR0	2A
+Complex I subunits	S3	26	2A	2.4009402	2.4941565	0.093216307	one_fibre_observed	BR5-BR0	2A
+Complex I subunits	S5	26	2A	2.3579794	2.7164294	0.35845003	one_fibre_observed	BR5-BR0	2A
+Complex I subunits	S6	26	2A	2.4000108	2.2527383	-0.14727248	one_fibre_observed	BR5-BR0	2A
+Complex I subunits	S8	26	2A	1.4253409	2.6077576	1.1824167	one_fibre_observed	BR5-BR0	2A
+Complex I subunits	S9	26	2A	2.7367709	1.3023731	-1.4343978	one_fibre_observed	BR5-BR0	2A
+Complex II subunits	S1	2	2A	3.4862733	3.871839	0.38556563	one_fibre_observed	BR5-BR0	2A
+Complex II subunits	S2	2	2A	3.8000615	3.5576297	-0.24243172	one_fibre_observed	BR5-BR0	2A
+Complex II subunits	S3	2	2A	3.4600187	4.2601819	0.80016317	one_fibre_observed	BR5-BR0	2A
+Complex II subunits	S5	2	2A	3.8174082	3.9138958	0.096487578	one_fibre_observed	BR5-BR0	2A
+Complex II subunits	S6	2	2A	3.9591814	3.8902461	-0.068935257	one_fibre_observed	BR5-BR0	2A
+Complex II subunits	S8	2	2A	2.3834293	4.2600393	1.8766099	one_fibre_observed	BR5-BR0	2A
+Complex II subunits	S9	2	2A	4.2180375	3.0966131	-1.1214244	one_fibre_observed	BR5-BR0	2A
+Complex III subunits	S1	8	2A	4.2119929	4.2245962	0.012603318	one_fibre_observed	BR5-BR0	2A
+Complex III subunits	S2	8	2A	4.5669823	3.8781706	-0.68881174	one_fibre_observed	BR5-BR0	2A
+Complex III subunits	S3	8	2A	4.0690996	4.6655056	0.59640602	one_fibre_observed	BR5-BR0	2A
+Complex III subunits	S5	8	2A	4.2141002	4.7128712	0.49877097	one_fibre_observed	BR5-BR0	2A
+Complex III subunits	S6	8	2A	4.7544824	4.4722074	-0.28227502	one_fibre_observed	BR5-BR0	2A
+Complex III subunits	S8	8	2A	3.1080546	4.9350447	1.8269901	one_fibre_observed	BR5-BR0	2A
+Complex III subunits	S9	8	2A	3.7297175	3.8868794	0.15716191	one_fibre_observed	BR5-BR0	2A
+Complex IV subunits	S1	10	2A	2.3294933	2.532359	0.20286574	one_fibre_observed	BR5-BR0	2A
+Complex IV subunits	S2	10	2A	3.3470349	2.4636581	-0.88337673	one_fibre_observed	BR5-BR0	2A
+Complex IV subunits	S3	10	2A	3.4556462	3.1352691	-0.32037713	one_fibre_observed	BR5-BR0	2A
+Complex IV subunits	S5	10	2A	2.3757399	3.0790015	0.70326166	one_fibre_observed	BR5-BR0	2A
+Complex IV subunits	S6	10	2A	2.8139367	2.2738425	-0.5400942	one_fibre_observed	BR5-BR0	2A
+Complex IV subunits	S8	10	2A	2.915625	3.5443764	0.62875146	one_fibre_observed	BR5-BR0	2A
+Complex IV subunits	S9	10	2A	3.1800816	2.1592054	-1.0208762	one_fibre_observed	BR5-BR0	2A
+Complex V subunits	S1	11	2A	2.9765644	3.7530326	0.77646829	one_fibre_observed	BR5-BR0	2A
+Complex V subunits	S2	11	2A	4.1477136	3.0294887	-1.1182249	one_fibre_observed	BR5-BR0	2A
+Complex V subunits	S3	11	2A	3.7578182	3.5508959	-0.20692229	one_fibre_observed	BR5-BR0	2A
+Complex V subunits	S5	11	2A	3.4907835	3.6493113	0.15852782	one_fibre_observed	BR5-BR0	2A
+Complex V subunits	S6	11	2A	4.0428958	3.8742974	-0.16859849	one_fibre_observed	BR5-BR0	2A
+Complex V subunits	S8	11	2A	3.6983791	4.2089116	0.51053258	one_fibre_observed	BR5-BR0	2A
+Complex V subunits	S9	11	2A	3.7810706	3.4122295	-0.36884111	one_fibre_observed	BR5-BR0	2A
+ECM organization	S1	37	2A	0.29048079	0.78919237	0.49871158	one_fibre_observed	BR5-BR0	2A
+ECM organization	S2	37	2A	0.53565005	1.2159374	0.68028733	one_fibre_observed	BR5-BR0	2A
+ECM organization	S3	37	2A	0.71850771	1.3491406	0.63063285	one_fibre_observed	BR5-BR0	2A
+ECM organization	S5	37	2A	1.4389042	1.1027868	-0.33611734	one_fibre_observed	BR5-BR0	2A
+ECM organization	S6	37	2A	1.7398882	0.2870928	-1.4527954	one_fibre_observed	BR5-BR0	2A
+ECM organization	S8	37	2A	0.87790087	0.36864305	-0.50925782	one_fibre_observed	BR5-BR0	2A
+ECM organization	S9	37	2A	0.31732181	0.67637098	0.35904917	one_fibre_observed	BR5-BR0	2A
+Coagulation	S1	20	2A	-0.075594629	0.55767636	0.63327099	one_fibre_observed	BR5-BR0	2A
+Coagulation	S2	20	2A	-1.2372427	1.3792467	2.6164893	one_fibre_observed	BR5-BR0	2A
+Coagulation	S3	20	2A	-0.31732761	1.6897652	2.0070928	one_fibre_observed	BR5-BR0	2A
+Coagulation	S5	20	2A	2.2584256	0.88829463	-1.370131	one_fibre_observed	BR5-BR0	2A
+Coagulation	S6	20	2A	3.022455	1.1360296	-1.8864255	one_fibre_observed	BR5-BR0	2A
+Coagulation	S8	20	2A	1.6751329	0.26382455	-1.4113084	one_fibre_observed	BR5-BR0	2A
+Coagulation	S9	20	2A	-0.47999532	2.0545178	2.5345131	one_fibre_observed	BR5-BR0	2A
+Oxidative phosphorylation	S1	121	1;2A;2X	2.2373877	2.5277742	0.29038653	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S10	121	2X;mix2ax	1.6368983	0.97977656	-0.65712177	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S2	121	1;2A;mix2ax	2.2444855	2.3709255	0.12643998	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S3	121	1;2A;2X;mix2ax	2.2222794	2.6571553	0.43487597	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S4	121	mix2ax	2.7192235	2.1953443	-0.52387914	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S5	121	1;2A;mix2ax	2.7297427	2.6868863	-0.042856466	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S6	121	1;2A	3.0013244	2.8632704	-0.13805407	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S7	121	2X	2.2208448	2.4294908	0.20864601	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S8	121	1;2A;mix2ax	2.6302429	2.974984	0.34474115	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S9	121	1;2A;2X;mix2ax	2.6045184	2.1831057	-0.42141263	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	75	1;2A;2X	2.6988216	3.0789368	0.38011522	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	75	2X;mix2ax	2.0635952	1.4278289	-0.6357663	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	75	1;2A;mix2ax	2.5393989	2.8903651	0.35096614	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	75	1;2A;2X;mix2ax	2.7972326	3.1635381	0.36630541	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	75	mix2ax	3.1851839	2.7410874	-0.44409647	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	75	1;2A;mix2ax	3.2757278	3.1765297	-0.099198106	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	75	1;2A	3.5454557	3.4703889	-0.075066757	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S7	75	2X	2.8041198	2.8440051	0.039885368	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S8	75	1;2A;mix2ax	3.1374017	3.534016	0.39661438	one_fibre_observed	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S9	75	1;2A;2X;mix2ax	3.2042055	2.7552858	-0.44891973	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S1	29	1;2A;2X	1.6685392	2.1288007	0.46026148	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S10	29	2X;mix2ax	1.2376662	0.58314689	-0.65451935	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S2	29	1;2A;mix2ax	2.2321762	1.9917794	-0.24039679	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S3	29	1;2A;2X;mix2ax	1.5065181	2.1592706	0.65275252	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S4	29	mix2ax	2.2721645	1.7487912	-0.52337329	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S5	29	1;2A;mix2ax	2.3098911	2.3950792	0.085188066	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S6	29	1;2A	2.5898492	2.575385	-0.014464222	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S7	29	2X	1.659709	2.0597702	0.4000611	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S8	29	1;2A;mix2ax	2.0429689	2.5236892	0.48072033	one_fibre_observed	BR5-BR0	all_adjusted
+Complex I subunits	S9	29	1;2A;2X;mix2ax	2.2020502	1.4641775	-0.73787274	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S1	3	1;2A;2X	2.852203	2.5546537	-0.29754929	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S10	3	2X;mix2ax	2.3823421	1.3121996	-1.0701426	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S2	3	1;2A;mix2ax	1.7169055	2.7557889	1.0388834	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S3	3	1;2A;2X;mix2ax	1.9382637	2.2827197	0.34445597	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S4	3	mix2ax	2.4552788	1.0257876	-1.4294913	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S5	3	1;2A;mix2ax	2.4763581	1.7077914	-0.76856672	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S6	3	1;2A	2.3959987	2.5111879	0.11518928	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S7	3	2X	1.8545539	2.6665191	0.81196522	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S8	3	1;2A;mix2ax	2.5369826	3.1591299	0.62214737	one_fibre_observed	BR5-BR0	all_adjusted
+Complex II subunits	S9	3	1;2A;2X;mix2ax	2.5516773	1.7683304	-0.78334689	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S1	9	1;2A;2X	3.3622132	3.7789631	0.4167499	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S10	9	2X;mix2ax	2.2305304	1.8696966	-0.3608338	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S2	9	1;2A;mix2ax	3.3627153	3.3315132	-0.031202061	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S3	9	1;2A;2X;mix2ax	3.0774528	3.559841	0.48238812	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S4	9	mix2ax	3.8911824	3.4846207	-0.40656175	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S5	9	1;2A;mix2ax	3.4497616	3.5597664	0.1100048	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S6	9	1;2A	3.8708906	4.1281775	0.25728692	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S7	9	2X	3.3228984	3.3625118	0.039613433	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S8	9	1;2A;mix2ax	3.4706441	4.1987532	0.72810906	one_fibre_observed	BR5-BR0	all_adjusted
+Complex III subunits	S9	9	1;2A;2X;mix2ax	3.4259765	2.9160934	-0.50988305	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S1	9	1;2A;2X	1.9472825	2.2847948	0.33751231	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S10	9	2X;mix2ax	0.80627806	0.90585057	0.099572512	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S2	9	1;2A;mix2ax	2.594007	2.2414128	-0.35259418	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S3	9	1;2A;2X;mix2ax	2.6314296	2.988287	0.35685738	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S4	9	mix2ax	3.2207847	1.8638533	-1.3569314	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S5	9	1;2A;mix2ax	2.9202342	2.7124138	-0.20782038	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S6	9	1;2A	3.1132083	2.7130732	-0.40013509	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S7	9	2X	2.1844648	3.0552446	0.87077982	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S8	9	1;2A;mix2ax	2.9939918	3.1620001	0.16800831	one_fibre_observed	BR5-BR0	all_adjusted
+Complex IV subunits	S9	9	1;2A;2X;mix2ax	2.8094114	2.507286	-0.30212539	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S1	10	1;2A;2X	3.3768591	3.5058516	0.12899245	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S10	10	2X;mix2ax	2.9162621	2.0970058	-0.81925625	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S2	10	1;2A;mix2ax	3.3059828	3.1560453	-0.14993757	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S3	10	1;2A;2X;mix2ax	3.4356133	3.9334147	0.49780144	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S4	10	mix2ax	4.076767	3.7418864	-0.33488062	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S5	10	1;2A;mix2ax	3.5789796	3.5914518	0.012472211	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S6	10	1;2A	4.1224143	4.4347817	0.31236746	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S7	10	2X	3.4076994	2.8600679	-0.54763144	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S8	10	1;2A;mix2ax	4.0629203	4.3527368	0.28981647	one_fibre_observed	BR5-BR0	all_adjusted
+Complex V subunits	S9	10	1;2A;2X;mix2ax	3.8797476	3.7033578	-0.17638982	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S1	48	1;2A;2X	0.34644013	0.51608621	0.16964608	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S10	48	2X;mix2ax	0.27762702	-0.077862133	-0.35548915	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S2	48	1;2A;mix2ax	0.12095259	1.7725237	1.6515711	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S3	48	1;2A;2X;mix2ax	0.79124417	1.220512	0.42926784	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S4	48	mix2ax	0.61267048	0.72565249	0.11298201	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S5	48	1;2A;mix2ax	1.0934909	0.77349663	-0.31999428	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S6	48	1;2A	1.3114404	0.37029605	-0.94114437	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S7	48	2X	1.1070244	0.47983425	-0.62719014	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S8	48	1;2A;mix2ax	0.65598841	0.18943061	-0.46655781	one_fibre_observed	BR5-BR0	all_adjusted
+ECM organization	S9	48	1;2A;2X;mix2ax	0.85405494	0.24460837	-0.60944657	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S1	23	1;2A;2X	0.031246618	0.58023767	0.54899105	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S10	23	2X;mix2ax	0.3942436	-1.0811578	-1.4754014	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S2	23	1;2A;mix2ax	-0.94848641	1.1870655	2.1355519	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S3	23	1;2A;2X;mix2ax	0.65368793	0.69370026	0.040012333	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S4	23	mix2ax	-0.29295749	0.50756226	0.80051975	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S5	23	1;2A;mix2ax	1.8328949	0.33251986	-1.500375	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S6	23	1;2A	2.8522583	1.1081905	-1.7440678	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S7	23	2X	1.1292619	0.69724601	-0.43201592	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S8	23	1;2A;mix2ax	1.7583075	-0.36101873	-2.1193262	one_fibre_observed	BR5-BR0	all_adjusted
+Coagulation	S9	23	1;2A;2X;mix2ax	1.0462666	0.49770821	-0.54855841	one_fibre_observed	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S1	113	1	2.758045	3.571034	0.81298906	one_fibre_observed	BR10-BR0	1
+Oxidative phosphorylation	S10	113	1	3.2711034	2.495322	-0.77578145	one_fibre_observed	BR10-BR0	1
+Oxidative phosphorylation	S2	113	1	3.2059532	2.7239037	-0.48204952	one_fibre_observed	BR10-BR0	1
+Oxidative phosphorylation	S3	113	1	3.2627892	3.3865328	0.12374365	one_fibre_observed	BR10-BR0	1
+Oxidative phosphorylation	S5	113	1	3.2407428	3.4842034	0.24346056	one_fibre_observed	BR10-BR0	1
+Oxidative phosphorylation	S6	113	1	3.3417345	1.9610668	-1.3806677	one_fibre_observed	BR10-BR0	1
+Oxidative phosphorylation	S8	113	1	3.5036578	3.2912509	-0.21240699	one_fibre_observed	BR10-BR0	1
+Oxidative phosphorylation	S9	113	1	3.4403847	3.1890766	-0.25130818	one_fibre_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S1	69	1	3.3074461	4.2787194	0.97127328	one_fibre_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S10	69	1	3.9201336	3.2609855	-0.6591481	one_fibre_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S2	69	1	3.7309286	3.3810218	-0.34990679	one_fibre_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S3	69	1	4.0138003	4.1233249	0.10952452	one_fibre_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S5	69	1	3.8227712	4.0866449	0.26387372	one_fibre_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S6	69	1	4.0022907	2.5871279	-1.4151628	one_fibre_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S8	69	1	4.197127	3.910353	-0.28677406	one_fibre_observed	BR10-BR0	1
+ADT 80-protein OXPHOS set	S9	69	1	4.034658	3.9332045	-0.10145357	one_fibre_observed	BR10-BR0	1
+Complex I subunits	S1	28	1	2.0757197	2.9900917	0.914372	one_fibre_observed	BR10-BR0	1
+Complex I subunits	S10	28	1	2.5316339	1.4813312	-1.0503026	one_fibre_observed	BR10-BR0	1
+Complex I subunits	S2	28	1	3.0039001	2.1611439	-0.84275617	one_fibre_observed	BR10-BR0	1
+Complex I subunits	S3	28	1	2.5705675	2.6290322	0.058464738	one_fibre_observed	BR10-BR0	1
+Complex I subunits	S5	28	1	2.8220747	3.1021889	0.28011414	one_fibre_observed	BR10-BR0	1
+Complex I subunits	S6	28	1	2.8552709	1.1931006	-1.6621702	one_fibre_observed	BR10-BR0	1
+Complex I subunits	S8	28	1	2.7279599	2.5719887	-0.15597121	one_fibre_observed	BR10-BR0	1
+Complex I subunits	S9	28	1	3.1385347	2.5246879	-0.61384679	one_fibre_observed	BR10-BR0	1
+Complex II subunits	S1	3	1	2.4305654	2.9010447	0.47047925	one_fibre_observed	BR10-BR0	1
+Complex II subunits	S10	3	1	3.4103914	1.8896181	-1.5207733	one_fibre_observed	BR10-BR0	1
+Complex II subunits	S2	3	1	2.6349009	2.1017842	-0.53311671	one_fibre_observed	BR10-BR0	1
+Complex II subunits	S3	3	1	2.2672769	2.6441499	0.37687301	one_fibre_observed	BR10-BR0	1
+Complex II subunits	S5	3	1	3.5363929	3.6432847	0.10689184	one_fibre_observed	BR10-BR0	1
+Complex II subunits	S6	3	1	1.9910749	1.3198705	-0.67120434	one_fibre_observed	BR10-BR0	1
+Complex II subunits	S8	3	1	2.3855253	2.241616	-0.14390934	one_fibre_observed	BR10-BR0	1
+Complex II subunits	S9	3	1	3.4748601	1.4254959	-2.0493642	one_fibre_observed	BR10-BR0	1
+Complex III subunits	S1	8	1	4.2739563	4.4323102	0.1583539	one_fibre_observed	BR10-BR0	1
+Complex III subunits	S10	8	1	4.6545978	4.0223501	-0.63224762	one_fibre_observed	BR10-BR0	1
+Complex III subunits	S2	8	1	4.7756917	3.7957614	-0.97993023	one_fibre_observed	BR10-BR0	1
+Complex III subunits	S3	8	1	4.5149658	4.8344622	0.31949646	one_fibre_observed	BR10-BR0	1
+Complex III subunits	S5	8	1	4.2634997	4.9169129	0.65341314	one_fibre_observed	BR10-BR0	1
+Complex III subunits	S6	8	1	4.3717189	3.0892505	-1.2824685	one_fibre_observed	BR10-BR0	1
+Complex III subunits	S8	8	1	4.7141473	4.5147865	-0.19936082	one_fibre_observed	BR10-BR0	1
+Complex III subunits	S9	8	1	4.7976836	4.7838107	-0.013872839	one_fibre_observed	BR10-BR0	1
+Complex IV subunits	S1	9	1	2.4402013	3.2563849	0.81618359	one_fibre_observed	BR10-BR0	1
+Complex IV subunits	S10	9	1	3.8177349	3.0155434	-0.80219149	one_fibre_observed	BR10-BR0	1
+Complex IV subunits	S2	9	1	3.2917281	2.1146556	-1.1770724	one_fibre_observed	BR10-BR0	1
+Complex IV subunits	S3	9	1	3.2913155	3.0361806	-0.25513489	one_fibre_observed	BR10-BR0	1
+Complex IV subunits	S5	9	1	3.2621594	3.5213563	0.2591969	one_fibre_observed	BR10-BR0	1
+Complex IV subunits	S6	9	1	3.1387093	1.3019852	-1.8367241	one_fibre_observed	BR10-BR0	1
+Complex IV subunits	S8	9	1	3.6381438	3.0366301	-0.60151373	one_fibre_observed	BR10-BR0	1
+Complex IV subunits	S9	9	1	3.5111877	3.379207	-0.13198072	one_fibre_observed	BR10-BR0	1
+Complex V subunits	S1	11	1	3.7386698	4.3708868	0.63221708	one_fibre_observed	BR10-BR0	1
+Complex V subunits	S10	11	1	4.2494319	3.6905839	-0.55884802	one_fibre_observed	BR10-BR0	1
+Complex V subunits	S2	11	1	4.2328722	3.1727879	-1.0600843	one_fibre_observed	BR10-BR0	1
+Complex V subunits	S3	11	1	4.2679105	4.4095937	0.14168322	one_fibre_observed	BR10-BR0	1
+Complex V subunits	S5	11	1	3.1154018	4.4065859	1.2911841	one_fibre_observed	BR10-BR0	1
+Complex V subunits	S6	11	1	4.0115376	3.0073372	-1.0042004	one_fibre_observed	BR10-BR0	1
+Complex V subunits	S8	11	1	4.5133537	3.6293566	-0.88399717	one_fibre_observed	BR10-BR0	1
+Complex V subunits	S9	11	1	4.0802027	4.3480317	0.26782901	one_fibre_observed	BR10-BR0	1
+ECM organization	S1	32	1	0.26895147	1.0313981	0.76244664	one_fibre_observed	BR10-BR0	1
+ECM organization	S10	32	1	0.74401352	0.21564355	-0.52836997	one_fibre_observed	BR10-BR0	1
+ECM organization	S2	32	1	0.21633309	0.83531068	0.61897759	one_fibre_observed	BR10-BR0	1
+ECM organization	S3	32	1	1.4663544	2.0789405	0.61258614	one_fibre_observed	BR10-BR0	1
+ECM organization	S5	32	1	1.4759044	0.84891318	-0.62699119	one_fibre_observed	BR10-BR0	1
+ECM organization	S6	32	1	1.2137621	-0.25196037	-1.4657225	one_fibre_observed	BR10-BR0	1
+ECM organization	S8	32	1	1.1041702	0.31220123	-0.79196896	one_fibre_observed	BR10-BR0	1
+ECM organization	S9	32	1	1.0130172	0.32839556	-0.68462159	one_fibre_observed	BR10-BR0	1
+Coagulation	S1	15	1	-0.55014417	-0.28416603	0.26597814	one_fibre_observed	BR10-BR0	1
+Coagulation	S10	15	1	1.3113677	-0.50156957	-1.8129373	one_fibre_observed	BR10-BR0	1
+Coagulation	S2	15	1	-0.91886808	0.94576626	1.8646343	one_fibre_observed	BR10-BR0	1
+Coagulation	S3	15	1	2.6689413	3.1066773	0.43773603	one_fibre_observed	BR10-BR0	1
+Coagulation	S5	15	1	2.8153962	0.14093887	-2.6744573	one_fibre_observed	BR10-BR0	1
+Coagulation	S6	15	1	3.4055237	-0.51759342	-3.9231171	one_fibre_observed	BR10-BR0	1
+Coagulation	S8	15	1	2.058875	-0.55905446	-2.6179295	one_fibre_observed	BR10-BR0	1
+Coagulation	S9	15	1	1.4265544	0.70141461	-0.72513976	one_fibre_observed	BR10-BR0	1
+Oxidative phosphorylation	S1	107	2A	2.5634771	3.055806	0.49232886	one_fibre_observed	BR10-BR0	2A
+Oxidative phosphorylation	S2	107	2A	3.3078904	2.5962814	-0.71160904	one_fibre_observed	BR10-BR0	2A
+Oxidative phosphorylation	S3	107	2A	3.0141331	3.0761101	0.061977028	one_fibre_observed	BR10-BR0	2A
+Oxidative phosphorylation	S4	107	2A	3.5009728	2.6258046	-0.8751682	one_fibre_observed	BR10-BR0	2A
+Oxidative phosphorylation	S5	107	2A	3.0724543	3.7079661	0.63551184	one_fibre_observed	BR10-BR0	2A
+Oxidative phosphorylation	S6	107	2A	3.2824335	2.7575027	-0.52493073	one_fibre_observed	BR10-BR0	2A
+Oxidative phosphorylation	S7	107	2A	3.605517	3.0039435	-0.60157352	one_fibre_observed	BR10-BR0	2A
+Oxidative phosphorylation	S8	107	2A	2.4493991	3.2103842	0.76098515	one_fibre_observed	BR10-BR0	2A
+Oxidative phosphorylation	S9	107	2A	3.0694014	3.2994226	0.23002123	one_fibre_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S1	71	2A	2.9576262	3.4816374	0.5240112	one_fibre_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S2	71	2A	3.5524164	2.9941498	-0.55826658	one_fibre_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S3	71	2A	3.4287823	3.4905894	0.061807009	one_fibre_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S4	71	2A	3.7465873	3.1587363	-0.58785098	one_fibre_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S5	71	2A	3.5145556	4.0596094	0.54505375	one_fibre_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S6	71	2A	3.7080206	3.1792375	-0.52878308	one_fibre_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S7	71	2A	3.9584865	3.305384	-0.65310258	one_fibre_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S8	71	2A	2.8328032	3.6209151	0.78811185	one_fibre_observed	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S9	71	2A	3.4997174	3.6487868	0.14906947	one_fibre_observed	BR10-BR0	2A
+Complex I subunits	S1	25	2A	2.1797549	2.2152248	0.035469884	one_fibre_observed	BR10-BR0	2A
+Complex I subunits	S2	25	2A	3.1417166	1.9729712	-1.1687454	one_fibre_observed	BR10-BR0	2A
+Complex I subunits	S3	25	2A	2.4968459	2.3249632	-0.17188272	one_fibre_observed	BR10-BR0	2A
+Complex I subunits	S4	25	2A	3.1444667	1.5495454	-1.5949213	one_fibre_observed	BR10-BR0	2A
+Complex I subunits	S5	25	2A	2.5558301	3.3592194	0.80338934	one_fibre_observed	BR10-BR0	2A
+Complex I subunits	S6	25	2A	2.5771106	2.432773	-0.14433758	one_fibre_observed	BR10-BR0	2A
+Complex I subunits	S7	25	2A	3.2625165	2.6167928	-0.6457237	one_fibre_observed	BR10-BR0	2A
+Complex I subunits	S8	25	2A	1.9094048	2.7382999	0.82889509	one_fibre_observed	BR10-BR0	2A
+Complex I subunits	S9	25	2A	2.8753061	2.36385	-0.51145603	one_fibre_observed	BR10-BR0	2A
+Complex II subunits	S1	2	2A	3.4862733	4.1599453	0.67367198	one_fibre_observed	BR10-BR0	2A
+Complex II subunits	S2	2	2A	3.8000615	3.1550873	-0.64497417	one_fibre_observed	BR10-BR0	2A
+Complex II subunits	S3	2	2A	3.4600187	3.4588497	-0.0011690384	one_fibre_observed	BR10-BR0	2A
+Complex II subunits	S4	2	2A	3.8573101	2.94102	-0.91629011	one_fibre_observed	BR10-BR0	2A
+Complex II subunits	S5	2	2A	3.8174082	4.713886	0.89647779	one_fibre_observed	BR10-BR0	2A
+Complex II subunits	S6	2	2A	3.9591814	3.9287009	-0.030480509	one_fibre_observed	BR10-BR0	2A
+Complex II subunits	S7	2	2A	4.2936515	3.8394554	-0.45419609	one_fibre_observed	BR10-BR0	2A
+Complex II subunits	S8	2	2A	2.3834293	4.4092777	2.0258483	one_fibre_observed	BR10-BR0	2A
+Complex II subunits	S9	2	2A	4.2180375	4.369782	0.15174452	one_fibre_observed	BR10-BR0	2A
+Complex III subunits	S1	7	2A	4.2716768	4.3130131	0.041336301	one_fibre_observed	BR10-BR0	2A
+Complex III subunits	S2	7	2A	4.7209504	3.7422123	-0.97873818	one_fibre_observed	BR10-BR0	2A
+Complex III subunits	S3	7	2A	4.3427554	4.5247901	0.1820347	one_fibre_observed	BR10-BR0	2A
+Complex III subunits	S4	7	2A	5.4271459	3.8224603	-1.6046856	one_fibre_observed	BR10-BR0	2A
+Complex III subunits	S5	7	2A	4.2207358	5.3898877	1.1691519	one_fibre_observed	BR10-BR0	2A
+Complex III subunits	S6	7	2A	4.8790173	4.7527679	-0.12624937	one_fibre_observed	BR10-BR0	2A
+Complex III subunits	S7	7	2A	5.2592335	4.6849883	-0.57424521	one_fibre_observed	BR10-BR0	2A
+Complex III subunits	S8	7	2A	3.4217717	4.5460857	1.124314	one_fibre_observed	BR10-BR0	2A
+Complex III subunits	S9	7	2A	3.8929793	4.9312466	1.0382673	one_fibre_observed	BR10-BR0	2A
+Complex IV subunits	S1	9	2A	2.3306331	1.6742729	-0.65636025	one_fibre_observed	BR10-BR0	2A
+Complex IV subunits	S2	9	2A	3.3915193	2.4558707	-0.93564864	one_fibre_observed	BR10-BR0	2A
+Complex IV subunits	S3	9	2A	3.6048807	2.4785672	-1.1263135	one_fibre_observed	BR10-BR0	2A
+Complex IV subunits	S4	9	2A	3.8262637	1.8215493	-2.0047144	one_fibre_observed	BR10-BR0	2A
+Complex IV subunits	S5	9	2A	2.451505	3.7329251	1.2814201	one_fibre_observed	BR10-BR0	2A
+Complex IV subunits	S6	9	2A	3.1777603	1.6781966	-1.4995637	one_fibre_observed	BR10-BR0	2A
+Complex IV subunits	S7	9	2A	3.9241345	3.2023553	-0.72177921	one_fibre_observed	BR10-BR0	2A
+Complex IV subunits	S8	9	2A	3.2511572	2.6632119	-0.58794537	one_fibre_observed	BR10-BR0	2A
+Complex IV subunits	S9	9	2A	3.167186	2.6429346	-0.52425138	one_fibre_observed	BR10-BR0	2A
+Complex V subunits	S1	9	2A	3.7403864	3.4994202	-0.24096616	one_fibre_observed	BR10-BR0	2A
+Complex V subunits	S2	9	2A	4.4171174	3.6609446	-0.75617276	one_fibre_observed	BR10-BR0	2A
+Complex V subunits	S3	9	2A	4.0674603	4.6443849	0.57692463	one_fibre_observed	BR10-BR0	2A
+Complex V subunits	S4	9	2A	4.9898656	3.7790155	-1.2108501	one_fibre_observed	BR10-BR0	2A
+Complex V subunits	S5	9	2A	3.943674	4.1727407	0.22906668	one_fibre_observed	BR10-BR0	2A
+Complex V subunits	S6	9	2A	4.1518473	4.4030706	0.25122335	one_fibre_observed	BR10-BR0	2A
+Complex V subunits	S7	9	2A	4.0550537	3.2863938	-0.76865995	one_fibre_observed	BR10-BR0	2A
+Complex V subunits	S8	9	2A	3.9754107	4.1659567	0.19054609	one_fibre_observed	BR10-BR0	2A
+Complex V subunits	S9	9	2A	3.6896372	4.5087096	0.81907241	one_fibre_observed	BR10-BR0	2A
+ECM organization	S1	29	2A	0.49056164	1.685974	1.1954124	one_fibre_observed	BR10-BR0	2A
+ECM organization	S2	29	2A	0.92514677	0.31169576	-0.613451	one_fibre_observed	BR10-BR0	2A
+ECM organization	S3	29	2A	1.2521784	1.0852066	-0.16697183	one_fibre_observed	BR10-BR0	2A
+ECM organization	S4	29	2A	0.27708967	0.70117472	0.42408505	one_fibre_observed	BR10-BR0	2A
+ECM organization	S5	29	2A	1.6727396	0.99187648	-0.68086317	one_fibre_observed	BR10-BR0	2A
+ECM organization	S6	29	2A	1.9382217	0.88177401	-1.0564477	one_fibre_observed	BR10-BR0	2A
+ECM organization	S7	29	2A	1.2337081	1.0121908	-0.22151735	one_fibre_observed	BR10-BR0	2A
+ECM organization	S8	29	2A	0.8482399	0.321101	-0.5271389	one_fibre_observed	BR10-BR0	2A
+ECM organization	S9	29	2A	0.37370665	0.80472916	0.43102251	one_fibre_observed	BR10-BR0	2A
+Coagulation	S1	15	2A	0.25624176	0.16513166	-0.091110097	one_fibre_observed	BR10-BR0	2A
+Coagulation	S2	15	2A	-0.52947475	0.14892492	0.67839967	one_fibre_observed	BR10-BR0	2A
+Coagulation	S3	15	2A	0.27897487	1.6447938	1.365819	one_fibre_observed	BR10-BR0	2A
+Coagulation	S4	15	2A	-1.3647636	2.6681692	4.0329328	one_fibre_observed	BR10-BR0	2A
+Coagulation	S5	15	2A	2.3180944	1.0308477	-1.2872467	one_fibre_observed	BR10-BR0	2A
+Coagulation	S6	15	2A	3.0341579	0.20817098	-2.8259869	one_fibre_observed	BR10-BR0	2A
+Coagulation	S7	15	2A	1.1709492	0.16334446	-1.0076048	one_fibre_observed	BR10-BR0	2A
+Coagulation	S8	15	2A	1.7270044	0.41502818	-1.3119762	one_fibre_observed	BR10-BR0	2A
+Coagulation	S9	15	2A	0.051202683	1.1841396	1.1329369	one_fibre_observed	BR10-BR0	2A
+Oxidative phosphorylation	S1	126	1;2A;2X;mix2ax	2.262432	2.1943415	-0.068090518	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S10	126	1	2.8609522	2.1803839	-0.68056837	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S2	126	1;2A;mix2ax	2.2432807	2.279109	0.035828373	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S3	126	1;2A;mix2ax	2.5282322	2.6872229	0.15899073	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S4	126	2A;mix12a;mix2ax	2.8565602	2.3904337	-0.46612656	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S5	126	1;2A;mix2ax	2.6319327	2.758823	0.12689033	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S6	126	1;2A	2.9181521	2.0048702	-0.9132819	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S7	126	2A;2X;mix2ax	2.5954466	2.3757019	-0.21974475	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S8	126	1;2A;mix12a;mix2ax	2.673527	2.3432473	-0.33027976	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S9	126	1;2A;mix2ax	2.7158317	2.6659279	-0.049903761	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	76	1;2A;2X;mix2ax	2.7974737	2.8251927	0.02771907	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	76	1	3.501995	2.8914065	-0.6105885	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	76	1;2A;mix2ax	2.6123453	2.9001996	0.28785429	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	76	1;2A;mix2ax	3.1881356	3.4093288	0.22119318	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	76	2A;mix12a;mix2ax	3.4010266	3.0177566	-0.38327005	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	76	1;2A;mix2ax	3.2327978	3.3057667	0.072968836	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	76	1;2A	3.5612438	2.5770403	-0.98420351	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S7	76	2A;2X;mix2ax	3.2383816	2.9464457	-0.29193594	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S8	76	1;2A;mix12a;mix2ax	3.3545998	2.9410396	-0.41356024	one_fibre_observed	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S9	76	1;2A;mix2ax	3.3539037	3.3063494	-0.047554286	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S1	32	1;2A;2X;mix2ax	1.6739174	1.5447843	-0.12913316	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S10	32	1	2.3642803	1.2744516	-1.0898288	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S2	32	1;2A;mix2ax	2.0453873	1.6967148	-0.34867246	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S3	32	1;2A;mix2ax	1.8486533	1.9042568	0.055603482	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S4	32	2A;mix12a;mix2ax	2.4118336	1.6762965	-0.73553709	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S5	32	1;2A;mix2ax	2.0349462	2.4457067	0.41076048	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S6	32	1;2A	2.3961901	1.3525072	-1.0436829	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S7	32	2A;2X;mix2ax	1.9784726	1.810272	-0.16820052	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S8	32	1;2A;mix12a;mix2ax	1.931993	1.6141444	-0.31784853	one_fibre_observed	BR10-BR0	all_adjusted
+Complex I subunits	S9	32	1;2A;mix2ax	2.2089838	2.0301374	-0.17884636	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S1	4	1;2A;2X;mix2ax	1.4516447	0.91190967	-0.53973507	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S10	4	1	1.6561523	1.8379308	0.18177845	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S2	4	1;2A;mix2ax	1.1975223	1.2524992	0.054976893	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S3	4	1;2A;mix2ax	1.3906903	1.0384507	-0.35223958	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S4	4	2A;mix12a;mix2ax	1.7247298	1.1434083	-0.58132143	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S5	4	1;2A;mix2ax	2.0766611	2.0626765	-0.013984597	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S6	4	1;2A	1.4802427	1.6386351	0.15839239	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S7	4	2A;2X;mix2ax	1.5521605	2.022003	0.46984242	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S8	4	1;2A;mix12a;mix2ax	1.9547059	1.5918062	-0.36289972	one_fibre_observed	BR10-BR0	all_adjusted
+Complex II subunits	S9	4	1;2A;mix2ax	2.2573904	1.8734564	-0.38393401	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S1	8	1;2A;2X;mix2ax	3.9791369	3.367149	-0.61198792	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S10	8	1	4.6545978	4.0223501	-0.63224762	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S2	8	1;2A;mix2ax	3.7848127	3.6486428	-0.13616982	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S3	8	1;2A;mix2ax	3.8581818	4.3743549	0.51617318	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S4	8	2A;mix12a;mix2ax	4.580354	3.8635545	-0.71679949	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S5	8	1;2A;mix2ax	4.0200909	4.6462204	0.62612949	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S6	8	1;2A	4.5631006	3.8690326	-0.69406807	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S7	8	2A;2X;mix2ax	4.2966331	4.0333955	-0.2632376	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S8	8	1;2A;mix12a;mix2ax	4.041726	3.8822393	-0.15948663	one_fibre_observed	BR10-BR0	all_adjusted
+Complex III subunits	S9	8	1;2A;mix2ax	4.0767235	4.3655322	0.28880871	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S1	11	1;2A;2X;mix2ax	2.0012359	2.0051665	0.0039305958	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S10	11	1	3.131092	2.3969683	-0.7341237	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S2	11	1;2A;mix2ax	2.4473286	2.0921869	-0.35514173	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S3	11	1;2A;mix2ax	2.7163049	2.4098325	-0.30647246	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S4	11	2A;mix12a;mix2ax	3.1878954	2.2012865	-0.98660892	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S5	11	1;2A;mix2ax	2.5635369	2.4425231	-0.12101379	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S6	11	1;2A	2.6650777	1.3562063	-1.3088714	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S7	11	2A;2X;mix2ax	2.4796462	2.446908	-0.03273815	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S8	11	1;2A;mix12a;mix2ax	3.0814837	1.9023887	-1.179095	one_fibre_observed	BR10-BR0	all_adjusted
+Complex IV subunits	S9	11	1;2A;mix2ax	2.8190676	2.6528005	-0.16626718	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S1	11	1;2A;2X;mix2ax	3.2440112	2.9031121	-0.3408991	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S10	11	1	4.2494319	3.6905839	-0.55884802	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S2	11	1;2A;mix2ax	3.4520478	3.0276717	-0.42437603	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S3	11	1;2A;mix2ax	3.5629536	4.0005681	0.43761453	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S4	11	2A;mix12a;mix2ax	3.9375157	3.2769711	-0.6605446	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S5	11	1;2A;mix2ax	3.2989878	3.701383	0.40239527	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S6	11	1;2A	3.9296114	3.479277	-0.4503344	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S7	11	2A;2X;mix2ax	3.6209488	3.1393945	-0.48155439	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S8	11	1;2A;mix12a;mix2ax	4.0812348	3.3209387	-0.7602961	one_fibre_observed	BR10-BR0	all_adjusted
+Complex V subunits	S9	11	1;2A;mix2ax	3.7954803	3.9809576	0.18547725	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S1	54	1;2A;2X;mix2ax	0.4135388	0.32277943	-0.090759375	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S10	54	1	0.35805676	-0.2566465	-0.61470326	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S2	54	1;2A;mix2ax	-0.0017507673	0.1770815	0.17883227	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S3	54	1;2A;mix2ax	0.80922519	1.3660279	0.55680269	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S4	54	2A;mix12a;mix2ax	0.24149265	0.89588615	0.6543935	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S5	54	1;2A;mix2ax	0.74922288	0.26673829	-0.48248459	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S6	54	1;2A	1.1728702	-0.082853141	-1.2557234	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S7	54	2A;2X;mix2ax	0.66408223	0.57560194	-0.088480283	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S8	54	1;2A;mix12a;mix2ax	0.64143847	0.16112849	-0.48030998	one_fibre_observed	BR10-BR0	all_adjusted
+ECM organization	S9	54	1;2A;mix2ax	0.31756256	0.23867184	-0.078890717	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S1	26	1;2A;2X;mix2ax	0.21233566	-0.48747589	-0.69981155	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S10	26	1	0.41703468	-1.0496542	-1.4666889	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S2	26	1;2A;mix2ax	-1.0886341	-0.083579884	1.0050542	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S3	26	1;2A;mix2ax	0.73455835	1.9705899	1.2360315	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S4	26	2A;mix12a;mix2ax	-0.96711927	1.2262481	2.1933673	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S5	26	1;2A;mix2ax	1.5923865	0.12065448	-1.471732	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S6	26	1;2A	2.715833	-0.70966731	-3.4255003	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S7	26	2A;2X;mix2ax	0.94514021	0.52619874	-0.41894148	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S8	26	1;2A;mix12a;mix2ax	1.5505457	-0.48671355	-2.0372593	one_fibre_observed	BR10-BR0	all_adjusted
+Coagulation	S9	26	1;2A;mix2ax	0.38342151	0.15917854	-0.22424297	one_fibre_observed	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S2	111	1	18.761947	18.51214	-0.24980669	strict_unshifted	BR5-BR0	1
+Oxidative phosphorylation	S3	111	1	18.85938	19.197892	0.33851177	strict_unshifted	BR5-BR0	1
+Oxidative phosphorylation	S5	111	1	18.82014	19.020195	0.20005531	strict_unshifted	BR5-BR0	1
+Oxidative phosphorylation	S6	111	1	19.096479	19.195361	0.098882229	strict_unshifted	BR5-BR0	1
+Oxidative phosphorylation	S8	111	1	19.020145	19.110311	0.090165533	strict_unshifted	BR5-BR0	1
+ADT 80-protein OXPHOS set	S2	71	1	19.141001	18.949022	-0.19197946	strict_unshifted	BR5-BR0	1
+ADT 80-protein OXPHOS set	S3	71	1	19.361764	19.692824	0.33105915	strict_unshifted	BR5-BR0	1
+ADT 80-protein OXPHOS set	S5	71	1	19.221317	19.490739	0.2694219	strict_unshifted	BR5-BR0	1
+ADT 80-protein OXPHOS set	S6	71	1	19.537112	19.690311	0.1531993	strict_unshifted	BR5-BR0	1
+ADT 80-protein OXPHOS set	S8	71	1	19.526131	19.570555	0.04442407	strict_unshifted	BR5-BR0	1
+Complex I subunits	S2	30	1	18.365611	17.849666	-0.51594478	strict_unshifted	BR5-BR0	1
+Complex I subunits	S3	30	1	18.028353	18.389106	0.360753	strict_unshifted	BR5-BR0	1
+Complex I subunits	S5	30	1	18.206907	18.449653	0.24274621	strict_unshifted	BR5-BR0	1
+Complex I subunits	S6	30	1	18.355507	18.496801	0.14129355	strict_unshifted	BR5-BR0	1
+Complex I subunits	S8	30	1	18.144195	18.240844	0.096649503	strict_unshifted	BR5-BR0	1
+Complex II subunits	S2	2	1	19.558664	19.433343	-0.12532051	strict_unshifted	BR5-BR0	1
+Complex II subunits	S3	2	1	19.492983	19.821932	0.32894945	strict_unshifted	BR5-BR0	1
+Complex II subunits	S5	2	1	20.083598	19.798018	-0.2855797	strict_unshifted	BR5-BR0	1
+Complex II subunits	S6	2	1	20.066464	20.081877	0.015413017	strict_unshifted	BR5-BR0	1
+Complex II subunits	S8	2	1	19.574984	19.773559	0.19857556	strict_unshifted	BR5-BR0	1
+Complex III subunits	S2	8	1	20.287988	19.782899	-0.50508943	strict_unshifted	BR5-BR0	1
+Complex III subunits	S3	8	1	20.027172	20.483719	0.4565471	strict_unshifted	BR5-BR0	1
+Complex III subunits	S5	8	1	19.862128	20.605164	0.74303637	strict_unshifted	BR5-BR0	1
+Complex III subunits	S6	8	1	20.094849	20.782692	0.68784306	strict_unshifted	BR5-BR0	1
+Complex III subunits	S8	8	1	20.190628	20.46247	0.27184194	strict_unshifted	BR5-BR0	1
+Complex IV subunits	S2	10	1	18.561257	17.825733	-0.7355247	strict_unshifted	BR5-BR0	1
+Complex IV subunits	S3	10	1	18.544211	18.951178	0.40696673	strict_unshifted	BR5-BR0	1
+Complex IV subunits	S5	10	1	18.703234	18.973733	0.2704985	strict_unshifted	BR5-BR0	1
+Complex IV subunits	S6	10	1	18.717888	19.255307	0.53741974	strict_unshifted	BR5-BR0	1
+Complex IV subunits	S8	10	1	18.787581	18.867222	0.079641668	strict_unshifted	BR5-BR0	1
+Complex V subunits	S2	11	1	19.78109	19.055571	-0.725519	strict_unshifted	BR5-BR0	1
+Complex V subunits	S3	11	1	19.799801	20.269132	0.46933121	strict_unshifted	BR5-BR0	1
+Complex V subunits	S5	11	1	18.71403	19.527633	0.81360306	strict_unshifted	BR5-BR0	1
+Complex V subunits	S6	11	1	19.734667	20.26819	0.53352243	strict_unshifted	BR5-BR0	1
+Complex V subunits	S8	11	1	19.989609	19.951391	-0.038218	strict_unshifted	BR5-BR0	1
+ECM organization	S2	30	1	15.719783	18.256973	2.5371899	strict_unshifted	BR5-BR0	1
+ECM organization	S3	30	1	17.283953	17.038737	-0.24521562	strict_unshifted	BR5-BR0	1
+ECM organization	S5	30	1	17.303148	16.703382	-0.59976553	strict_unshifted	BR5-BR0	1
+ECM organization	S6	30	1	17.432146	16.817288	-0.61485849	strict_unshifted	BR5-BR0	1
+ECM organization	S8	30	1	16.813907	16.236637	-0.57726957	strict_unshifted	BR5-BR0	1
+Coagulation	S2	16	1	14.088598	17.435321	3.3467229	strict_unshifted	BR5-BR0	1
+Coagulation	S3	16	1	18.303218	17.412234	-0.89098407	strict_unshifted	BR5-BR0	1
+Coagulation	S5	16	1	18.49068	16.370405	-2.1202754	strict_unshifted	BR5-BR0	1
+Coagulation	S6	16	1	19.272405	18.233326	-1.0390787	strict_unshifted	BR5-BR0	1
+Coagulation	S8	16	1	17.69858	16.09165	-1.6069297	strict_unshifted	BR5-BR0	1
+Oxidative phosphorylation	S1	93	2A	18.628587	19.188839	0.56025272	strict_unshifted	BR5-BR0	2A
+Oxidative phosphorylation	S5	93	2A	19.00755	19.318527	0.31097699	strict_unshifted	BR5-BR0	2A
+Oxidative phosphorylation	S8	93	2A	18.464156	19.571109	1.106954	strict_unshifted	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S1	65	2A	18.881803	19.444669	0.56286573	strict_unshifted	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S5	65	2A	19.321308	19.58497	0.26366204	strict_unshifted	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S8	65	2A	18.752305	19.855651	1.1033455	strict_unshifted	BR5-BR0	2A
+Complex I subunits	S1	23	2A	17.788281	18.371774	0.58349243	strict_unshifted	BR5-BR0	2A
+Complex I subunits	S5	23	2A	17.990359	18.595109	0.6047508	strict_unshifted	BR5-BR0	2A
+Complex I subunits	S8	23	2A	17.600833	18.3889	0.78806728	strict_unshifted	BR5-BR0	2A
+Complex II subunits	S1	2	2A	19.120278	19.686608	0.56633057	strict_unshifted	BR5-BR0	2A
+Complex II subunits	S5	2	2A	19.396603	19.573473	0.1768696	strict_unshifted	BR5-BR0	2A
+Complex II subunits	S8	2	2A	18.251875	19.92748	1.6756048	strict_unshifted	BR5-BR0	2A
+Complex III subunits	S1	8	2A	19.845997	19.972975	0.126978	strict_unshifted	BR5-BR0	2A
+Complex III subunits	S5	8	2A	19.825557	20.410554	0.58499697	strict_unshifted	BR5-BR0	2A
+Complex III subunits	S8	8	2A	18.9765	20.602485	1.625985	strict_unshifted	BR5-BR0	2A
+Complex IV subunits	S1	8	2A	17.775722	18.305298	0.52957675	strict_unshifted	BR5-BR0	2A
+Complex IV subunits	S5	8	2A	18.6743	19.523067	0.8487665	strict_unshifted	BR5-BR0	2A
+Complex IV subunits	S8	8	2A	18.451429	19.266631	0.81520146	strict_unshifted	BR5-BR0	2A
+Complex V subunits	S1	10	2A	18.823936	19.627651	0.80371413	strict_unshifted	BR5-BR0	2A
+Complex V subunits	S5	10	2A	19.480695	19.33142	-0.14927466	strict_unshifted	BR5-BR0	2A
+Complex V subunits	S8	10	2A	19.617365	20.299937	0.68257163	strict_unshifted	BR5-BR0	2A
+ECM organization	S1	24	2A	16.380201	17.052874	0.67267368	strict_unshifted	BR5-BR0	2A
+ECM organization	S5	24	2A	17.76961	17.194919	-0.57469132	strict_unshifted	BR5-BR0	2A
+ECM organization	S8	24	2A	17.373489	16.394409	-0.97907952	strict_unshifted	BR5-BR0	2A
+Coagulation	S1	19	2A	15.591154	16.543899	0.9527452	strict_unshifted	BR5-BR0	2A
+Coagulation	S5	19	2A	18.075436	16.328476	-1.7469604	strict_unshifted	BR5-BR0	2A
+Coagulation	S8	19	2A	17.914093	15.793866	-2.1202276	strict_unshifted	BR5-BR0	2A
+Oxidative phosphorylation	S1	90	2A	18.725574	19.192115	0.4665409	strict_unshifted	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S10	90	mix2ax	18.056287	17.670596	-0.38569158	strict_unshifted	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S2	90	1	19.297171	18.987999	-0.30917204	strict_unshifted	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S3	90	1	19.282044	19.66318	0.38113507	strict_unshifted	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S4	90	mix2ax	19.058109	18.634468	-0.42364032	strict_unshifted	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S5	90	1;2A	19.124643	19.411826	0.28718237	strict_unshifted	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S6	90	1	19.515355	19.660588	0.14523261	strict_unshifted	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S8	90	1;2A	18.961689	19.549571	0.58788158	strict_unshifted	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	64	2A	18.977663	19.462276	0.48461262	strict_unshifted	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	64	mix2ax	18.296352	17.938931	-0.35742039	strict_unshifted	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	64	1	19.568745	19.241927	-0.32681752	strict_unshifted	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	64	1	19.59367	19.937159	0.34348875	strict_unshifted	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	64	mix2ax	19.320826	18.899114	-0.42171242	strict_unshifted	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	64	1;2A	19.364281	19.657502	0.29322095	strict_unshifted	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	64	1	19.788632	19.92691	0.13827772	strict_unshifted	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S8	64	1;2A	19.224922	19.812294	0.58737265	strict_unshifted	BR5-BR0	all_adjusted
+Complex I subunits	S1	20	2A	17.831311	18.439976	0.60866504	strict_unshifted	BR5-BR0	all_adjusted
+Complex I subunits	S10	20	mix2ax	17.078871	16.941897	-0.13697416	strict_unshifted	BR5-BR0	all_adjusted
+Complex I subunits	S2	20	1	18.725378	18.250948	-0.47443066	strict_unshifted	BR5-BR0	all_adjusted
+Complex I subunits	S3	20	1	18.283899	18.740224	0.45632502	strict_unshifted	BR5-BR0	all_adjusted
+Complex I subunits	S4	20	mix2ax	18.210002	17.641203	-0.56879848	strict_unshifted	BR5-BR0	all_adjusted
+Complex I subunits	S5	20	1;2A	18.515601	18.709854	0.19425268	strict_unshifted	BR5-BR0	all_adjusted
+Complex I subunits	S6	20	1	18.871793	18.920429	0.048636173	strict_unshifted	BR5-BR0	all_adjusted
+Complex I subunits	S8	20	1;2A	18.119546	18.559969	0.44042267	strict_unshifted	BR5-BR0	all_adjusted
+Complex II subunits	S1	2	2A	19.120278	19.686608	0.56633057	strict_unshifted	BR5-BR0	all_adjusted
+Complex II subunits	S10	2	mix2ax	18.630349	18.092296	-0.53805348	strict_unshifted	BR5-BR0	all_adjusted
+Complex II subunits	S2	2	1	19.558664	19.433343	-0.12532051	strict_unshifted	BR5-BR0	all_adjusted
+Complex II subunits	S3	2	1	19.492983	19.821932	0.32894945	strict_unshifted	BR5-BR0	all_adjusted
+Complex II subunits	S4	2	mix2ax	19.049815	18.941596	-0.10821954	strict_unshifted	BR5-BR0	all_adjusted
+Complex II subunits	S5	2	1;2A	19.740101	19.685745	-0.054355047	strict_unshifted	BR5-BR0	all_adjusted
+Complex II subunits	S6	2	1	20.066464	20.081877	0.015413017	strict_unshifted	BR5-BR0	all_adjusted
+Complex II subunits	S8	2	1;2A	18.913429	19.85052	0.93709019	strict_unshifted	BR5-BR0	all_adjusted
+Complex III subunits	S1	7	2A	20.139995	20.149546	0.0095509276	strict_unshifted	BR5-BR0	all_adjusted
+Complex III subunits	S10	7	mix2ax	18.77328	18.622889	-0.15039063	strict_unshifted	BR5-BR0	all_adjusted
+Complex III subunits	S2	7	1	20.58592	20.055702	-0.53021758	strict_unshifted	BR5-BR0	all_adjusted
+Complex III subunits	S3	7	1	20.425786	20.730449	0.30466314	strict_unshifted	BR5-BR0	all_adjusted
+Complex III subunits	S4	7	mix2ax	20.373443	19.773045	-0.60039803	strict_unshifted	BR5-BR0	all_adjusted
+Complex III subunits	S5	7	1;2A	20.300413	20.759377	0.45896423	strict_unshifted	BR5-BR0	all_adjusted
+Complex III subunits	S6	7	1	20.41212	20.938843	0.52672338	strict_unshifted	BR5-BR0	all_adjusted
+Complex III subunits	S8	7	1;2A	19.621506	20.75174	1.1302334	strict_unshifted	BR5-BR0	all_adjusted
+Complex IV subunits	S1	7	2A	18.257146	18.652391	0.39524462	strict_unshifted	BR5-BR0	all_adjusted
+Complex IV subunits	S10	7	mix2ax	17.234577	16.981563	-0.25301364	strict_unshifted	BR5-BR0	all_adjusted
+Complex IV subunits	S2	7	1	19.216936	18.466714	-0.75022212	strict_unshifted	BR5-BR0	all_adjusted
+Complex IV subunits	S3	7	1	18.496568	19.044972	0.54840346	strict_unshifted	BR5-BR0	all_adjusted
+Complex IV subunits	S4	7	mix2ax	18.78868	17.756448	-1.0322318	strict_unshifted	BR5-BR0	all_adjusted
+Complex IV subunits	S5	7	1;2A	18.288366	18.817479	0.52911337	strict_unshifted	BR5-BR0	all_adjusted
+Complex IV subunits	S6	7	1	18.89725	19.180487	0.28323726	strict_unshifted	BR5-BR0	all_adjusted
+Complex IV subunits	S8	7	1;2A	18.3729	18.96478	0.59188005	strict_unshifted	BR5-BR0	all_adjusted
+Complex V subunits	S1	10	2A	18.823936	19.627651	0.80371413	strict_unshifted	BR5-BR0	all_adjusted
+Complex V subunits	S10	10	mix2ax	18.594324	18.184112	-0.41021244	strict_unshifted	BR5-BR0	all_adjusted
+Complex V subunits	S2	10	1	19.928645	19.272664	-0.65598113	strict_unshifted	BR5-BR0	all_adjusted
+Complex V subunits	S3	10	1	20.030283	20.349501	0.31921811	strict_unshifted	BR5-BR0	all_adjusted
+Complex V subunits	S4	10	mix2ax	19.635079	19.409056	-0.22602244	strict_unshifted	BR5-BR0	all_adjusted
+Complex V subunits	S5	10	1;2A	19.247117	19.580088	0.3329714	strict_unshifted	BR5-BR0	all_adjusted
+Complex V subunits	S6	10	1	19.882411	20.491182	0.60877131	strict_unshifted	BR5-BR0	all_adjusted
+Complex V subunits	S8	10	1;2A	19.898145	20.236827	0.33868172	strict_unshifted	BR5-BR0	all_adjusted
+ECM organization	S1	21	2A	16.430944	17.240253	0.809309	strict_unshifted	BR5-BR0	all_adjusted
+ECM organization	S10	21	mix2ax	16.535566	16.768159	0.23259257	strict_unshifted	BR5-BR0	all_adjusted
+ECM organization	S2	21	1	16.682723	18.175585	1.4928627	strict_unshifted	BR5-BR0	all_adjusted
+ECM organization	S3	21	1	17.090981	16.986225	-0.10475604	strict_unshifted	BR5-BR0	all_adjusted
+ECM organization	S4	21	mix2ax	17.123211	17.087114	-0.036096703	strict_unshifted	BR5-BR0	all_adjusted
+ECM organization	S5	21	1;2A	17.301423	17.354876	0.053453775	strict_unshifted	BR5-BR0	all_adjusted
+ECM organization	S6	21	1	17.015557	16.818986	-0.19657095	strict_unshifted	BR5-BR0	all_adjusted
+ECM organization	S8	21	1;2A	16.790278	16.858483	0.068204562	strict_unshifted	BR5-BR0	all_adjusted
+Coagulation	S1	9	2A	15.533097	17.067719	1.5346221	strict_unshifted	BR5-BR0	all_adjusted
+Coagulation	S10	9	mix2ax	17.315154	15.780172	-1.5349811	strict_unshifted	BR5-BR0	all_adjusted
+Coagulation	S2	9	1	13.904684	17.493689	3.5890049	strict_unshifted	BR5-BR0	all_adjusted
+Coagulation	S3	9	1	18.547236	17.664144	-0.88309234	strict_unshifted	BR5-BR0	all_adjusted
+Coagulation	S4	9	mix2ax	15.927054	17.143172	1.2161179	strict_unshifted	BR5-BR0	all_adjusted
+Coagulation	S5	9	1;2A	18.703888	17.071648	-1.6322394	strict_unshifted	BR5-BR0	all_adjusted
+Coagulation	S6	9	1	19.209451	17.892547	-1.3169038	strict_unshifted	BR5-BR0	all_adjusted
+Coagulation	S8	9	1;2A	18.265806	16.850473	-1.4153324	strict_unshifted	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S10	100	1	19.127157	18.791275	-0.33588196	strict_unshifted	BR10-BR0	1
+Oxidative phosphorylation	S2	100	1	19.038521	18.483132	-0.55538972	strict_unshifted	BR10-BR0	1
+Oxidative phosphorylation	S3	100	1	19.119949	19.33155	0.21160156	strict_unshifted	BR10-BR0	1
+Oxidative phosphorylation	S5	100	1	19.064945	19.449588	0.38464234	strict_unshifted	BR10-BR0	1
+Oxidative phosphorylation	S6	100	1	19.336453	18.042205	-1.2942478	strict_unshifted	BR10-BR0	1
+ADT 80-protein OXPHOS set	S10	67	1	19.556973	19.255332	-0.30164146	strict_unshifted	BR10-BR0	1
+ADT 80-protein OXPHOS set	S2	67	1	19.332739	18.880646	-0.45209247	strict_unshifted	BR10-BR0	1
+ADT 80-protein OXPHOS set	S3	67	1	19.557064	19.769249	0.21218537	strict_unshifted	BR10-BR0	1
+ADT 80-protein OXPHOS set	S5	67	1	19.415891	19.822767	0.40687643	strict_unshifted	BR10-BR0	1
+ADT 80-protein OXPHOS set	S6	67	1	19.738572	18.424279	-1.3142936	strict_unshifted	BR10-BR0	1
+Complex I subunits	S10	24	1	18.226728	17.632305	-0.59442311	strict_unshifted	BR10-BR0	1
+Complex I subunits	S2	24	1	18.625201	17.773395	-0.85180648	strict_unshifted	BR10-BR0	1
+Complex I subunits	S3	24	1	18.223321	18.403322	0.1800005	strict_unshifted	BR10-BR0	1
+Complex I subunits	S5	24	1	18.453365	18.961428	0.50806327	strict_unshifted	BR10-BR0	1
+Complex I subunits	S6	24	1	18.625579	17.261105	-1.3644736	strict_unshifted	BR10-BR0	1
+Complex II subunits	S10	2	1	19.49691	19.451426	-0.045483275	strict_unshifted	BR10-BR0	1
+Complex II subunits	S2	2	1	19.558664	19.133807	-0.42485681	strict_unshifted	BR10-BR0	1
+Complex II subunits	S3	2	1	19.492983	19.768341	0.27535822	strict_unshifted	BR10-BR0	1
+Complex II subunits	S5	2	1	20.083598	20.062981	-0.020616833	strict_unshifted	BR10-BR0	1
+Complex II subunits	S6	2	1	20.066464	18.805956	-1.2605076	strict_unshifted	BR10-BR0	1
+Complex III subunits	S10	7	1	20.204777	20.076131	-0.12864509	strict_unshifted	BR10-BR0	1
+Complex III subunits	S2	7	1	20.307359	19.476744	-0.83061505	strict_unshifted	BR10-BR0	1
+Complex III subunits	S3	7	1	20.096584	20.571745	0.47516082	strict_unshifted	BR10-BR0	1
+Complex III subunits	S5	7	1	19.870008	20.643277	0.77326855	strict_unshifted	BR10-BR0	1
+Complex III subunits	S6	7	1	20.121154	19.031195	-1.0899588	strict_unshifted	BR10-BR0	1
+Complex IV subunits	S10	9	1	19.383997	18.978649	-0.40534764	strict_unshifted	BR10-BR0	1
+Complex IV subunits	S2	9	1	18.777816	17.744073	-1.0337425	strict_unshifted	BR10-BR0	1
+Complex IV subunits	S3	9	1	18.769576	18.703418	-0.066157277	strict_unshifted	BR10-BR0	1
+Complex IV subunits	S5	9	1	18.860787	19.238699	0.37791162	strict_unshifted	BR10-BR0	1
+Complex IV subunits	S6	9	1	18.861839	17.18464	-1.6771996	strict_unshifted	BR10-BR0	1
+Complex V subunits	S10	11	1	19.844378	19.743393	-0.10098426	strict_unshifted	BR10-BR0	1
+Complex V subunits	S2	11	1	19.78109	18.67967	-1.1014202	strict_unshifted	BR10-BR0	1
+Complex V subunits	S3	11	1	19.799801	20.061312	0.26151129	strict_unshifted	BR10-BR0	1
+Complex V subunits	S5	11	1	18.71403	20.124647	1.4106175	strict_unshifted	BR10-BR0	1
+Complex V subunits	S6	11	1	19.734667	18.889992	-0.84467585	strict_unshifted	BR10-BR0	1
+ECM organization	S10	26	1	16.810749	16.567746	-0.24300278	strict_unshifted	BR10-BR0	1
+ECM organization	S2	26	1	15.680952	16.452262	0.77130941	strict_unshifted	BR10-BR0	1
+ECM organization	S3	26	1	17.326867	18.171374	0.84450649	strict_unshifted	BR10-BR0	1
+ECM organization	S5	26	1	17.539502	16.817252	-0.7222507	strict_unshifted	BR10-BR0	1
+ECM organization	S6	26	1	17.575687	15.874031	-1.7016566	strict_unshifted	BR10-BR0	1
+Coagulation	S10	13	1	17.430255	15.583851	-1.8464034	strict_unshifted	BR10-BR0	1
+Coagulation	S2	13	1	14.057363	16.414154	2.3567911	strict_unshifted	BR10-BR0	1
+Coagulation	S3	13	1	18.508715	18.963959	0.45524441	strict_unshifted	BR10-BR0	1
+Coagulation	S5	13	1	18.829904	16.193427	-2.6364772	strict_unshifted	BR10-BR0	1
+Coagulation	S6	13	1	19.774005	15.697113	-4.0768925	strict_unshifted	BR10-BR0	1
+Oxidative phosphorylation	S2	99	2A	19.005654	18.42834	-0.57731398	strict_unshifted	BR10-BR0	2A
+Oxidative phosphorylation	S8	99	2A	18.346216	19.023224	0.67700796	strict_unshifted	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S2	70	2A	19.118073	18.685022	-0.4330514	strict_unshifted	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S8	70	2A	18.598753	19.317281	0.71852836	strict_unshifted	BR10-BR0	2A
+Complex I subunits	S2	24	2A	18.509727	17.509163	-1.0005641	strict_unshifted	BR10-BR0	2A
+Complex I subunits	S8	24	2A	17.542828	18.309329	0.76650157	strict_unshifted	BR10-BR0	2A
+Complex II subunits	S2	2	2A	19.454172	18.825672	-0.6284995	strict_unshifted	BR10-BR0	2A
+Complex II subunits	S8	2	2A	18.251875	20.060043	1.8081676	strict_unshifted	BR10-BR0	2A
+Complex III subunits	S2	9	2A	19.654845	18.85294	-0.80190424	strict_unshifted	BR10-BR0	2A
+Complex III subunits	S8	9	2A	18.393588	19.296598	0.90300974	strict_unshifted	BR10-BR0	2A
+Complex IV subunits	S2	10	2A	18.88515	17.834983	-1.0501676	strict_unshifted	BR10-BR0	2A
+Complex IV subunits	S8	10	2A	18.677776	18.329053	-0.34872344	strict_unshifted	BR10-BR0	2A
+Complex V subunits	S2	10	2A	19.771834	19.243363	-0.52847116	strict_unshifted	BR10-BR0	2A
+Complex V subunits	S8	10	2A	19.617365	19.811278	0.19391274	strict_unshifted	BR10-BR0	2A
+ECM organization	S2	34	2A	16.025867	16.276143	0.25027526	strict_unshifted	BR10-BR0	2A
+ECM organization	S8	34	2A	16.906242	16.087889	-0.81835303	strict_unshifted	BR10-BR0	2A
+Coagulation	S2	19	2A	14.428518	15.776369	1.3478516	strict_unshifted	BR10-BR0	2A
+Coagulation	S8	19	2A	17.983998	15.803233	-2.1807649	strict_unshifted	BR10-BR0	2A
+Oxidative phosphorylation	S1	90	2X;mix2ax	18.484424	17.630434	-0.85399003	strict_unshifted	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S10	90	1	19.341206	19.039772	-0.30143365	strict_unshifted	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S2	90	1;2A	19.255353	18.677073	-0.57828002	strict_unshifted	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S3	90	1	19.353117	19.549518	0.19640076	strict_unshifted	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S4	90	mix2ax	19.015135	18.797349	-0.21778584	strict_unshifted	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S5	90	1;mix2ax	18.988035	18.98174	-0.0062941447	strict_unshifted	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S6	90	1	19.577404	18.327704	-1.2497003	strict_unshifted	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S7	90	mix2ax	18.628656	18.917735	0.28907936	strict_unshifted	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S8	90	2A	18.5279	19.269404	0.7415034	strict_unshifted	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	63	2X;mix2ax	18.680963	17.952541	-0.7284216	strict_unshifted	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	63	1	19.690397	19.431015	-0.25938247	strict_unshifted	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	63	1;2A	19.45566	19.004932	-0.45072862	strict_unshifted	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	63	1	19.706085	19.925215	0.21913041	strict_unshifted	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	63	mix2ax	19.264258	19.062062	-0.2021963	strict_unshifted	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	63	1;mix2ax	19.312877	19.238272	-0.074604889	strict_unshifted	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	63	1	19.934848	18.649071	-1.2857771	strict_unshifted	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S7	63	mix2ax	18.938904	19.185681	0.24677657	strict_unshifted	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S8	63	2A	18.812834	19.624972	0.81213823	strict_unshifted	BR10-BR0	all_adjusted
+Complex I subunits	S1	21	2X;mix2ax	17.592537	16.681118	-0.91141846	strict_unshifted	BR10-BR0	all_adjusted
+Complex I subunits	S10	21	1	18.28403	17.830418	-0.4536122	strict_unshifted	BR10-BR0	all_adjusted
+Complex I subunits	S2	21	1;2A	18.710076	17.75691	-0.9531666	strict_unshifted	BR10-BR0	all_adjusted
+Complex I subunits	S3	21	1	18.327936	18.43301	0.10507434	strict_unshifted	BR10-BR0	all_adjusted
+Complex I subunits	S4	21	mix2ax	18.047363	18.035451	-0.01191153	strict_unshifted	BR10-BR0	all_adjusted
+Complex I subunits	S5	21	1;mix2ax	18.018917	18.269168	0.25025096	strict_unshifted	BR10-BR0	all_adjusted
+Complex I subunits	S6	21	1	18.673659	17.417464	-1.2561953	strict_unshifted	BR10-BR0	all_adjusted
+Complex I subunits	S7	21	mix2ax	17.379247	18.118528	0.73928058	strict_unshifted	BR10-BR0	all_adjusted
+Complex I subunits	S8	21	2A	17.577256	18.266961	0.68970492	strict_unshifted	BR10-BR0	all_adjusted
+Complex II subunits	S1	2	2X;mix2ax	18.963343	17.900673	-1.0626706	strict_unshifted	BR10-BR0	all_adjusted
+Complex II subunits	S10	2	1	19.49691	19.451426	-0.045483275	strict_unshifted	BR10-BR0	all_adjusted
+Complex II subunits	S2	2	1;2A	19.506418	18.979739	-0.52667815	strict_unshifted	BR10-BR0	all_adjusted
+Complex II subunits	S3	2	1	19.492983	19.768341	0.27535822	strict_unshifted	BR10-BR0	all_adjusted
+Complex II subunits	S4	2	mix2ax	19.049815	19.244474	0.1946588	strict_unshifted	BR10-BR0	all_adjusted
+Complex II subunits	S5	2	1;mix2ax	19.603931	19.407756	-0.19617519	strict_unshifted	BR10-BR0	all_adjusted
+Complex II subunits	S6	2	1	20.066464	18.805956	-1.2605076	strict_unshifted	BR10-BR0	all_adjusted
+Complex II subunits	S7	2	mix2ax	18.620046	19.458816	0.83876934	strict_unshifted	BR10-BR0	all_adjusted
+Complex II subunits	S8	2	2A	18.251875	20.060043	1.8081676	strict_unshifted	BR10-BR0	all_adjusted
+Complex III subunits	S1	7	2X;mix2ax	19.336805	18.296347	-1.0404587	strict_unshifted	BR10-BR0	all_adjusted
+Complex III subunits	S10	7	1	20.204777	20.076131	-0.12864509	strict_unshifted	BR10-BR0	all_adjusted
+Complex III subunits	S2	7	1;2A	20.268431	19.492679	-0.77575132	strict_unshifted	BR10-BR0	all_adjusted
+Complex III subunits	S3	7	1	20.096584	20.571745	0.47516082	strict_unshifted	BR10-BR0	all_adjusted
+Complex III subunits	S4	7	mix2ax	20.166675	19.757724	-0.4089506	strict_unshifted	BR10-BR0	all_adjusted
+Complex III subunits	S5	7	1;mix2ax	19.594964	20.084493	0.48952876	strict_unshifted	BR10-BR0	all_adjusted
+Complex III subunits	S6	7	1	20.121154	19.031195	-1.0899588	strict_unshifted	BR10-BR0	all_adjusted
+Complex III subunits	S7	7	mix2ax	19.440875	19.453559	0.012684242	strict_unshifted	BR10-BR0	all_adjusted
+Complex III subunits	S8	7	2A	19.224648	19.908341	0.68369332	strict_unshifted	BR10-BR0	all_adjusted
+Complex IV subunits	S1	7	2X;mix2ax	17.962983	17.977439	0.014456213	strict_unshifted	BR10-BR0	all_adjusted
+Complex IV subunits	S10	7	1	19.351224	19.163278	-0.18794556	strict_unshifted	BR10-BR0	all_adjusted
+Complex IV subunits	S2	7	1;2A	18.949407	17.923843	-1.0255637	strict_unshifted	BR10-BR0	all_adjusted
+Complex IV subunits	S3	7	1	18.961556	19.02863	0.067074136	strict_unshifted	BR10-BR0	all_adjusted
+Complex IV subunits	S4	7	mix2ax	19.229623	18.61205	-0.61757297	strict_unshifted	BR10-BR0	all_adjusted
+Complex IV subunits	S5	7	1;mix2ax	19.27546	18.508528	-0.76693171	strict_unshifted	BR10-BR0	all_adjusted
+Complex IV subunits	S6	7	1	19.36894	17.596159	-1.7727812	strict_unshifted	BR10-BR0	all_adjusted
+Complex IV subunits	S7	7	mix2ax	17.998796	18.594837	0.59604051	strict_unshifted	BR10-BR0	all_adjusted
+Complex IV subunits	S8	7	2A	18.608116	19.181789	0.57367327	strict_unshifted	BR10-BR0	all_adjusted
+Complex V subunits	S1	10	2X;mix2ax	18.976109	17.962745	-1.0133641	strict_unshifted	BR10-BR0	all_adjusted
+Complex V subunits	S10	10	1	20.168749	19.885611	-0.2831378	strict_unshifted	BR10-BR0	all_adjusted
+Complex V subunits	S2	10	1;2A	19.850239	19.110443	-0.73979663	strict_unshifted	BR10-BR0	all_adjusted
+Complex V subunits	S3	10	1	20.030283	20.168607	0.13832385	strict_unshifted	BR10-BR0	all_adjusted
+Complex V subunits	S4	10	mix2ax	19.635079	19.237209	-0.39786998	strict_unshifted	BR10-BR0	all_adjusted
+Complex V subunits	S5	10	1;mix2ax	19.046202	19.587717	0.54151487	strict_unshifted	BR10-BR0	all_adjusted
+Complex V subunits	S6	10	1	19.882411	19.137351	-0.74505959	strict_unshifted	BR10-BR0	all_adjusted
+Complex V subunits	S7	10	mix2ax	19.111048	19.138195	0.027147474	strict_unshifted	BR10-BR0	all_adjusted
+Complex V subunits	S8	10	2A	19.617365	19.811278	0.19391274	strict_unshifted	BR10-BR0	all_adjusted
+ECM organization	S1	22	2X;mix2ax	17.320123	16.072158	-1.2479649	strict_unshifted	BR10-BR0	all_adjusted
+ECM organization	S10	22	1	16.990719	16.645044	-0.34567428	strict_unshifted	BR10-BR0	all_adjusted
+ECM organization	S2	22	1;2A	16.064515	16.647609	0.58309422	strict_unshifted	BR10-BR0	all_adjusted
+ECM organization	S3	22	1	17.720555	18.479438	0.75888257	strict_unshifted	BR10-BR0	all_adjusted
+ECM organization	S4	22	mix2ax	16.639867	17.593688	0.95382097	strict_unshifted	BR10-BR0	all_adjusted
+ECM organization	S5	22	1;mix2ax	17.445847	16.818665	-0.62718164	strict_unshifted	BR10-BR0	all_adjusted
+ECM organization	S6	22	1	18.22475	16.06218	-2.1625701	strict_unshifted	BR10-BR0	all_adjusted
+ECM organization	S7	22	mix2ax	16.840256	16.119285	-0.72097085	strict_unshifted	BR10-BR0	all_adjusted
+ECM organization	S8	22	2A	17.100518	16.407838	-0.69267989	strict_unshifted	BR10-BR0	all_adjusted
+Coagulation	S1	12	2X;mix2ax	17.257429	15.179909	-2.0775202	strict_unshifted	BR10-BR0	all_adjusted
+Coagulation	S10	12	1	17.746589	15.599285	-2.1473037	strict_unshifted	BR10-BR0	all_adjusted
+Coagulation	S2	12	1;2A	14.208956	16.088507	1.8795512	strict_unshifted	BR10-BR0	all_adjusted
+Coagulation	S3	12	1	18.629792	19.128971	0.49917939	strict_unshifted	BR10-BR0	all_adjusted
+Coagulation	S4	12	mix2ax	15.346106	17.59904	2.2529341	strict_unshifted	BR10-BR0	all_adjusted
+Coagulation	S5	12	1;mix2ax	17.964789	16.215995	-1.7487942	strict_unshifted	BR10-BR0	all_adjusted
+Coagulation	S6	12	1	19.983017	15.63069	-4.3523269	strict_unshifted	BR10-BR0	all_adjusted
+Coagulation	S7	12	mix2ax	17.648255	15.251049	-2.3972058	strict_unshifted	BR10-BR0	all_adjusted
+Coagulation	S8	12	2A	18.555346	15.759263	-2.7960831	strict_unshifted	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S2	109	1	3.2740905	2.7727735	-0.50131694	strict_omit_filename_flags	BR5-BR0	1
+Oxidative phosphorylation	S3	109	1	3.3747055	3.6353723	0.2606668	strict_omit_filename_flags	BR5-BR0	1
+Oxidative phosphorylation	S5	109	1	3.2623217	3.3195735	0.057251804	strict_omit_filename_flags	BR5-BR0	1
+Oxidative phosphorylation	S6	109	1	3.4259278	3.5096316	0.083703786	strict_omit_filename_flags	BR5-BR0	1
+Oxidative phosphorylation	S8	109	1	3.6077591	3.6138396	0.0060804739	strict_omit_filename_flags	BR5-BR0	1
+ADT 80-protein OXPHOS set	S2	70	1	3.6485563	3.1922418	-0.45631444	strict_omit_filename_flags	BR5-BR0	1
+ADT 80-protein OXPHOS set	S3	70	1	3.8476514	4.1324106	0.28475921	strict_omit_filename_flags	BR5-BR0	1
+ADT 80-protein OXPHOS set	S5	70	1	3.6563317	3.7893294	0.13299773	strict_omit_filename_flags	BR5-BR0	1
+ADT 80-protein OXPHOS set	S6	70	1	3.8632322	4.0021478	0.13891556	strict_omit_filename_flags	BR5-BR0	1
+ADT 80-protein OXPHOS set	S8	70	1	4.0940498	4.0435829	-0.050466897	strict_omit_filename_flags	BR5-BR0	1
+Complex I subunits	S2	28	1	2.9663748	2.1252332	-0.84114157	strict_omit_filename_flags	BR5-BR0	1
+Complex I subunits	S3	28	1	2.567735	2.9080579	0.34032291	strict_omit_filename_flags	BR5-BR0	1
+Complex I subunits	S5	28	1	2.7233431	2.8216163	0.098273147	strict_omit_filename_flags	BR5-BR0	1
+Complex I subunits	S6	28	1	2.7841332	2.9311323	0.14699909	strict_omit_filename_flags	BR5-BR0	1
+Complex I subunits	S8	28	1	2.879702	2.9252246	0.045522558	strict_omit_filename_flags	BR5-BR0	1
+Complex II subunits	S2	2	1	4.1005255	3.6204354	-0.48009008	strict_omit_filename_flags	BR5-BR0	1
+Complex II subunits	S3	2	1	3.9076073	4.2112794	0.30367213	strict_omit_filename_flags	BR5-BR0	1
+Complex II subunits	S5	2	1	4.48497	4.058218	-0.42675197	strict_omit_filename_flags	BR5-BR0	1
+Complex II subunits	S6	2	1	4.3433339	4.3139916	-0.029342309	strict_omit_filename_flags	BR5-BR0	1
+Complex II subunits	S8	2	1	4.1747037	4.1592544	-0.015449275	strict_omit_filename_flags	BR5-BR0	1
+Complex III subunits	S2	8	1	4.7756917	4.0469111	-0.72878058	strict_omit_filename_flags	BR5-BR0	1
+Complex III subunits	S3	8	1	4.5149658	4.8730657	0.35809997	strict_omit_filename_flags	BR5-BR0	1
+Complex III subunits	S5	8	1	4.2634997	4.8653638	0.60186409	strict_omit_filename_flags	BR5-BR0	1
+Complex III subunits	S6	8	1	4.3717189	5.0260787	0.65435984	strict_omit_filename_flags	BR5-BR0	1
+Complex III subunits	S8	8	1	4.6776801	5.0474291	0.36974907	strict_omit_filename_flags	BR5-BR0	1
+Complex IV subunits	S2	10	1	3.0632742	2.0159793	-1.0472949	strict_omit_filename_flags	BR5-BR0	1
+Complex IV subunits	S3	10	1	3.0734425	3.3405249	0.26708234	strict_omit_filename_flags	BR5-BR0	1
+Complex IV subunits	S5	10	1	3.104606	3.2339323	0.12932623	strict_omit_filename_flags	BR5-BR0	1
+Complex IV subunits	S6	10	1	2.9947578	3.5062427	0.51148489	strict_omit_filename_flags	BR5-BR0	1
+Complex IV subunits	S8	10	1	3.2190131	3.4723502	0.25333715	strict_omit_filename_flags	BR5-BR0	1
+Complex V subunits	S2	11	1	4.2328722	3.377856	-0.85501619	strict_omit_filename_flags	BR5-BR0	1
+Complex V subunits	S3	11	1	4.2679105	4.658479	0.39056852	strict_omit_filename_flags	BR5-BR0	1
+Complex V subunits	S5	11	1	3.1154018	3.7878326	0.67243079	strict_omit_filename_flags	BR5-BR0	1
+Complex V subunits	S6	11	1	4.0115376	4.5307449	0.51920734	strict_omit_filename_flags	BR5-BR0	1
+Complex V subunits	S8	11	1	4.4886173	4.5564751	0.067857706	strict_omit_filename_flags	BR5-BR0	1
+ECM organization	S2	29	1	0.28493366	2.5029356	2.218002	strict_omit_filename_flags	BR5-BR0	1
+ECM organization	S3	29	1	1.7012656	1.4474224	-0.2538432	strict_omit_filename_flags	BR5-BR0	1
+ECM organization	S5	29	1	1.6784402	1.0890613	-0.58937885	strict_omit_filename_flags	BR5-BR0	1
+ECM organization	S6	29	1	1.6550322	1.0745734	-0.58045877	strict_omit_filename_flags	BR5-BR0	1
+ECM organization	S8	29	1	1.406964	0.32812539	-1.0788386	strict_omit_filename_flags	BR5-BR0	1
+Coagulation	S2	15	1	-1.3431595	1.8369381	3.1800976	strict_omit_filename_flags	BR5-BR0	1
+Coagulation	S3	15	1	2.7688688	1.7819521	-0.9869167	strict_omit_filename_flags	BR5-BR0	1
+Coagulation	S5	15	1	2.9601822	0.51240138	-2.4477808	strict_omit_filename_flags	BR5-BR0	1
+Coagulation	S6	15	1	3.6544514	2.4720022	-1.1824492	strict_omit_filename_flags	BR5-BR0	1
+Coagulation	S8	15	1	2.3375478	0.46281955	-1.8747282	strict_omit_filename_flags	BR5-BR0	1
+Oxidative phosphorylation	S1	117	2A	2.5710434	2.8625707	0.29152738	strict_omit_filename_flags	BR5-BR0	2A
+Oxidative phosphorylation	S5	117	2A	2.9410793	3.1448512	0.20377189	strict_omit_filename_flags	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S1	74	2A	2.9987884	3.3551019	0.35631352	strict_omit_filename_flags	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S5	74	2A	3.3685871	3.5793152	0.2107281	strict_omit_filename_flags	BR5-BR0	2A
+Complex I subunits	S1	30	2A	1.8912766	2.1667991	0.27552256	strict_omit_filename_flags	BR5-BR0	2A
+Complex I subunits	S5	30	2A	2.2971894	2.6654502	0.36826079	strict_omit_filename_flags	BR5-BR0	2A
+Complex II subunits	S1	3	2A	2.8962743	2.7361285	-0.1601458	strict_omit_filename_flags	BR5-BR0	2A
+Complex II subunits	S5	3	2A	2.8433521	2.0695666	-0.77378557	strict_omit_filename_flags	BR5-BR0	2A
+Complex III subunits	S1	9	2A	4.0279108	3.894704	-0.13320678	strict_omit_filename_flags	BR5-BR0	2A
+Complex III subunits	S5	9	2A	3.6222143	3.8724496	0.25023535	strict_omit_filename_flags	BR5-BR0	2A
+Complex IV subunits	S1	12	2A	2.0771927	2.1754064	0.098213712	strict_omit_filename_flags	BR5-BR0	2A
+Complex IV subunits	S5	12	2A	2.2601573	3.107988	0.84783073	strict_omit_filename_flags	BR5-BR0	2A
+Complex V subunits	S1	11	2A	2.9765644	3.7530326	0.77646829	strict_omit_filename_flags	BR5-BR0	2A
+Complex V subunits	S5	11	2A	3.4907835	3.6493113	0.15852782	strict_omit_filename_flags	BR5-BR0	2A
+ECM organization	S1	42	2A	-0.18426658	0.45955357	0.64382014	strict_omit_filename_flags	BR5-BR0	2A
+ECM organization	S5	42	2A	1.1127448	0.75714756	-0.35559727	strict_omit_filename_flags	BR5-BR0	2A
+Coagulation	S1	26	2A	-0.1893226	0.46273472	0.65205732	strict_omit_filename_flags	BR5-BR0	2A
+Coagulation	S5	26	2A	1.8590459	0.20973658	-1.6493093	strict_omit_filename_flags	BR5-BR0	2A
+Oxidative phosphorylation	S1	90	2A	3.0915694	3.4256638	0.3340944	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S10	90	mix2ax	2.465525	1.7140354	-0.7514896	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S2	90	1	3.7667455	3.2367785	-0.52996694	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S3	90	1	3.7663149	4.0525265	0.28621159	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S4	90	mix2ax	3.4969635	2.9845316	-0.51243189	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S5	90	1;2A	3.5140614	3.6946407	0.18057925	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S6	90	1	3.7922253	3.9162158	0.12399053	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S8	90	1	3.979066	3.9697287	-0.0093373435	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	64	2A	3.3436591	3.6981013	0.3544422	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	64	mix2ax	2.6915935	1.9823709	-0.70922265	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	64	1	4.0358223	3.4956601	-0.54016217	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	64	1	4.0642607	4.3265056	0.26224492	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	64	mix2ax	3.764753	3.2509644	-0.51378861	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	64	1;2A	3.7532472	3.9405228	0.18727567	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	64	1	4.0655023	4.1823956	0.11689327	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S8	64	1	4.2694836	4.2443237	-0.025159868	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex I subunits	S1	20	2A	2.1973062	2.683578	0.48627177	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex I subunits	S10	20	mix2ax	1.5255622	0.98533665	-0.54022557	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex I subunits	S2	20	1	3.1817327	2.509865	-0.6718677	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex I subunits	S3	20	1	2.7739978	3.1295714	0.35557356	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex I subunits	S4	20	mix2ax	2.6478021	1.9895955	-0.65820668	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex I subunits	S5	20	1;2A	2.8875616	2.9946845	0.10712291	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex I subunits	S6	20	1	3.1486628	3.1819529	0.033290112	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex I subunits	S8	20	1	2.999987	3.0453618	0.045374815	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex II subunits	S1	2	2A	3.4862733	3.871839	0.38556563	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex II subunits	S10	2	mix2ax	2.9558536	2.1357354	-0.82011819	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex II subunits	S2	2	1	4.1005255	3.6204354	-0.48009008	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex II subunits	S3	2	1	3.9076073	4.2112794	0.30367213	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex II subunits	S4	2	mix2ax	3.5180568	3.3152025	-0.20285436	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex II subunits	S5	2	1;2A	4.1511891	3.9860569	-0.1651322	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex II subunits	S6	2	1	4.3433339	4.3139916	-0.029342309	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex II subunits	S8	2	1	4.1747037	4.1592544	-0.015449275	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex III subunits	S1	7	2A	4.5059907	4.397032	-0.10895875	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex III subunits	S10	7	mix2ax	3.150894	2.666329	-0.48456503	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex III subunits	S2	7	1	5.0861618	4.3083482	-0.77781356	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex III subunits	S3	7	1	4.9166322	5.1197958	0.20316359	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex III subunits	S4	7	mix2ax	4.8192678	4.1363605	-0.6829073	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex III subunits	S5	7	1;2A	4.6903618	5.041759	0.35139716	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex III subunits	S6	7	1	4.6889899	5.180102	0.49111213	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex III subunits	S8	7	1	4.7710367	5.2340834	0.46304677	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex IV subunits	S1	7	2A	2.6231416	2.8934793	0.2703377	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex IV subunits	S10	7	mix2ax	1.568699	1.0250027	-0.54369626	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex IV subunits	S2	7	1	3.7228626	2.6750114	-1.0478513	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex IV subunits	S3	7	1	3.0070263	3.4343184	0.42729217	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex IV subunits	S4	7	mix2ax	3.2457117	2.0873191	-1.1583926	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex IV subunits	S5	7	1;2A	2.6703304	3.0996081	0.42927772	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex IV subunits	S6	7	1	3.1741198	3.4249219	0.25080214	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex IV subunits	S8	7	1	3.1821388	3.8555544	0.67341559	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex V subunits	S1	10	2A	3.1899321	3.8967884	0.70685629	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex V subunits	S10	10	mix2ax	3.1177987	2.2275516	-0.89024717	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex V subunits	S2	10	1	4.3861095	3.6013279	-0.78478155	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex V subunits	S3	10	1	4.5038552	4.7388479	0.23499272	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex V subunits	S4	10	mix2ax	4.076767	3.7418864	-0.33488062	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex V subunits	S5	10	1;2A	3.6379614	3.8633657	0.22540433	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex V subunits	S6	10	1	4.1592811	4.7541646	0.59488341	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Complex V subunits	S8	10	1	4.6577664	4.6688123	0.011045904	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ECM organization	S1	21	2A	0.79693964	1.5112916	0.714352	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ECM organization	S10	21	mix2ax	0.87862017	0.81159839	-0.067021777	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ECM organization	S2	21	1	1.1330224	2.423376	1.2903536	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ECM organization	S3	21	1	1.5645308	1.3755722	-0.18895861	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ECM organization	S4	21	mix2ax	1.5725097	1.4246108	-0.14789887	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ECM organization	S5	21	1;2A	1.676306	1.6401753	-0.036130691	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ECM organization	S6	21	1	1.2924274	1.0742434	-0.21818394	strict_omit_filename_flags	BR5-BR0	all_adjusted
+ECM organization	S8	21	1	1.3257023	0.90751547	-0.4181868	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Coagulation	S1	9	2A	-0.100907	1.3688084	1.4697154	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Coagulation	S10	9	mix2ax	1.6980058	-0.17638796	-1.8743937	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Coagulation	S2	9	1	-1.6401766	1.811681	3.4518576	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Coagulation	S3	9	1	2.9849406	2.0534907	-0.93144986	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Coagulation	S4	9	mix2ax	0.35954304	1.4796791	1.1201361	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Coagulation	S5	9	1;2A	3.092487	1.3531321	-1.7393549	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Coagulation	S6	9	1	3.4863208	2.1550905	-1.3312303	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Coagulation	S8	9	1	2.7133157	1.151654	-1.5616617	strict_omit_filename_flags	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S10	100	1	3.5301542	2.7692447	-0.76090957	strict_omit_filename_flags	BR10-BR0	1
+Oxidative phosphorylation	S2	100	1	3.5038871	2.9423026	-0.56158452	strict_omit_filename_flags	BR10-BR0	1
+Oxidative phosphorylation	S3	100	1	3.6064699	3.6768778	0.070407916	strict_omit_filename_flags	BR10-BR0	1
+Oxidative phosphorylation	S5	100	1	3.4663173	3.7363678	0.27005049	strict_omit_filename_flags	BR10-BR0	1
+Oxidative phosphorylation	S6	100	1	3.613323	2.1595507	-1.4537723	strict_omit_filename_flags	BR10-BR0	1
+ADT 80-protein OXPHOS set	S10	67	1	3.9520401	3.2348847	-0.71715542	strict_omit_filename_flags	BR10-BR0	1
+ADT 80-protein OXPHOS set	S2	67	1	3.7939917	3.34166	-0.45233165	strict_omit_filename_flags	BR10-BR0	1
+ADT 80-protein OXPHOS set	S3	67	1	4.0285849	4.1149523	0.086367316	strict_omit_filename_flags	BR10-BR0	1
+ADT 80-protein OXPHOS set	S5	67	1	3.8172627	4.1100339	0.29277123	strict_omit_filename_flags	BR10-BR0	1
+ADT 80-protein OXPHOS set	S6	67	1	4.0154422	2.5416241	-1.4738181	strict_omit_filename_flags	BR10-BR0	1
+Complex I subunits	S10	24	1	2.6105824	1.535993	-1.0745894	strict_omit_filename_flags	BR10-BR0	1
+Complex I subunits	S2	24	1	3.081066	2.2403055	-0.8407605	strict_omit_filename_flags	BR10-BR0	1
+Complex I subunits	S3	24	1	2.7064497	2.7443902	0.037940442	strict_omit_filename_flags	BR10-BR0	1
+Complex I subunits	S5	24	1	2.8547368	3.2494951	0.39475835	strict_omit_filename_flags	BR10-BR0	1
+Complex I subunits	S6	24	1	2.9024488	1.3784507	-1.5239981	strict_omit_filename_flags	BR10-BR0	1
+Complex II subunits	S10	2	1	3.8209875	3.2387928	-0.58219472	strict_omit_filename_flags	BR10-BR0	1
+Complex II subunits	S2	2	1	4.1005255	3.5641264	-0.53639915	strict_omit_filename_flags	BR10-BR0	1
+Complex II subunits	S3	2	1	3.9076073	4.1190549	0.21144764	strict_omit_filename_flags	BR10-BR0	1
+Complex II subunits	S5	2	1	4.48497	4.3475486	-0.13742137	strict_omit_filename_flags	BR10-BR0	1
+Complex II subunits	S6	2	1	4.3433339	2.9233018	-1.4200321	strict_omit_filename_flags	BR10-BR0	1
+Complex III subunits	S10	7	1	4.6393265	4.0235624	-0.61576413	strict_omit_filename_flags	BR10-BR0	1
+Complex III subunits	S2	7	1	4.8083121	3.9216049	-0.88670718	strict_omit_filename_flags	BR10-BR0	1
+Complex III subunits	S3	7	1	4.5761127	4.9195709	0.34345814	strict_omit_filename_flags	BR10-BR0	1
+Complex III subunits	S5	7	1	4.2713802	4.9303234	0.6589432	strict_omit_filename_flags	BR10-BR0	1
+Complex III subunits	S6	7	1	4.3980241	3.1485408	-1.2494833	strict_omit_filename_flags	BR10-BR0	1
+Complex IV subunits	S10	9	1	3.8177349	3.0155434	-0.80219149	strict_omit_filename_flags	BR10-BR0	1
+Complex IV subunits	S2	9	1	3.2917281	2.1146556	-1.1770724	strict_omit_filename_flags	BR10-BR0	1
+Complex IV subunits	S3	9	1	3.2913155	3.0361806	-0.25513489	strict_omit_filename_flags	BR10-BR0	1
+Complex IV subunits	S5	9	1	3.2621594	3.5213563	0.2591969	strict_omit_filename_flags	BR10-BR0	1
+Complex IV subunits	S6	9	1	3.1387093	1.3019852	-1.8367241	strict_omit_filename_flags	BR10-BR0	1
+Complex V subunits	S10	11	1	4.2494319	3.6905839	-0.55884802	strict_omit_filename_flags	BR10-BR0	1
+Complex V subunits	S2	11	1	4.2328722	3.1727879	-1.0600843	strict_omit_filename_flags	BR10-BR0	1
+Complex V subunits	S3	11	1	4.2679105	4.4095937	0.14168322	strict_omit_filename_flags	BR10-BR0	1
+Complex V subunits	S5	11	1	3.1154018	4.4065859	1.2911841	strict_omit_filename_flags	BR10-BR0	1
+Complex V subunits	S6	11	1	4.0115376	3.0073372	-1.0042004	strict_omit_filename_flags	BR10-BR0	1
+ECM organization	S10	26	1	1.2442602	0.56765629	-0.67660389	strict_omit_filename_flags	BR10-BR0	1
+ECM organization	S2	26	1	0.13932733	0.89538681	0.75605947	strict_omit_filename_flags	BR10-BR0	1
+ECM organization	S3	26	1	1.8037985	2.5158279	0.71202939	strict_omit_filename_flags	BR10-BR0	1
+ECM organization	S5	26	1	1.9408742	1.1130107	-0.82786358	strict_omit_filename_flags	BR10-BR0	1
+ECM organization	S6	26	1	1.8525573	-0.0086238183	-1.8611811	strict_omit_filename_flags	BR10-BR0	1
+Coagulation	S10	13	1	1.8476454	-0.37089543	-2.2185409	strict_omit_filename_flags	BR10-BR0	1
+Coagulation	S2	13	1	-1.4788023	0.8713734	2.3501757	strict_omit_filename_flags	BR10-BR0	1
+Coagulation	S3	13	1	2.9660024	3.2926983	0.32669586	strict_omit_filename_flags	BR10-BR0	1
+Coagulation	S5	13	1	3.2312759	0.49200967	-2.7392663	strict_omit_filename_flags	BR10-BR0	1
+Coagulation	S6	13	1	4.0508753	-0.18554166	-4.236417	strict_omit_filename_flags	BR10-BR0	1
+Oxidative phosphorylation	S2	127	2A	2.8955202	2.2078599	-0.68766032	strict_omit_filename_flags	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S2	77	2A	3.3728615	2.756619	-0.61624249	strict_omit_filename_flags	BR10-BR0	2A
+Complex I subunits	S2	32	2A	2.7104685	1.6132197	-1.0972488	strict_omit_filename_flags	BR10-BR0	2A
+Complex II subunits	S2	3	2A	2.5171719	1.7161791	-0.80099282	strict_omit_filename_flags	BR10-BR0	2A
+Complex III subunits	S2	9	2A	4.0322645	3.1665676	-0.86569686	strict_omit_filename_flags	BR10-BR0	2A
+Complex IV subunits	S2	11	2A	3.4871191	2.3967575	-1.0903616	strict_omit_filename_flags	BR10-BR0	2A
+Complex V subunits	S2	11	2A	4.1477136	3.1501538	-0.99755984	strict_omit_filename_flags	BR10-BR0	2A
+ECM organization	S2	59	2A	0.4838939	0.25840974	-0.22548415	strict_omit_filename_flags	BR10-BR0	2A
+Coagulation	S2	29	2A	-0.9008429	-0.033165475	0.86767742	strict_omit_filename_flags	BR10-BR0	2A
+Oxidative phosphorylation	S1	96	2X;mix2ax	2.8110703	1.3826671	-1.4284032	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S10	96	1	3.6021271	2.8689554	-0.73317165	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S2	96	1;2A	3.577413	2.9540436	-0.62336943	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S3	96	1	3.687964	3.7776786	0.089714616	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S4	96	mix2ax	3.3493027	2.8308562	-0.51844655	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S5	96	1;mix2ax	3.2517913	3.1198556	-0.13193573	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S6	96	1	3.7402272	2.2556299	-1.4845973	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	66	2X;mix2ax	2.9984904	1.7066651	-1.2918253	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	66	1	3.9193028	3.2387608	-0.68054199	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	66	1;2A	3.7720549	3.2727548	-0.49930008	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	66	1	4.0127803	4.1385618	0.12578156	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	66	mix2ax	3.5840554	3.0855271	-0.49852828	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	66	1;mix2ax	3.566849	3.3701404	-0.19670861	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	66	1	4.0734316	2.5738047	-1.4996269	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex I subunits	S1	22	2X;mix2ax	2.1572619	0.50617661	-1.6510853	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex I subunits	S10	22	1	2.7703402	1.7387936	-1.0315466	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex I subunits	S2	22	1;2A	3.2652614	2.2922615	-0.97299988	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex I subunits	S3	22	1	2.8874282	2.873831	-0.013597264	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex I subunits	S4	22	mix2ax	2.6732944	2.291851	-0.38144342	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex I subunits	S5	22	1;mix2ax	2.5909068	2.6299933	0.039086506	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex I subunits	S6	22	1	3.1062312	1.5557454	-1.5504857	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex II subunits	S1	2	2X;mix2ax	3.4504715	1.8780445	-1.572427	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex II subunits	S10	2	1	3.8209875	3.2387928	-0.58219472	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex II subunits	S2	2	1;2A	3.9502935	3.3596068	-0.59068666	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex II subunits	S3	2	1	3.9076073	4.1190549	0.21144764	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex II subunits	S4	2	mix2ax	3.5180568	3.5730118	0.054955014	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex II subunits	S5	2	1;mix2ax	3.9734741	3.6665584	-0.30691571	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex II subunits	S6	2	1	4.3433339	2.9233018	-1.4200321	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex III subunits	S1	7	2X;mix2ax	3.6237078	1.876328	-1.7473798	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex III subunits	S10	7	1	4.6393265	4.0235624	-0.61576413	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex III subunits	S2	7	1;2A	4.6998945	3.8644448	-0.83544967	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex III subunits	S3	7	1	4.5761127	4.9195709	0.34345814	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex III subunits	S4	7	mix2ax	4.6234482	3.4098383	-1.2136099	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex III subunits	S5	7	1;mix2ax	3.9645066	4.3445344	0.38002782	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex III subunits	S6	7	1	4.3980241	3.1485408	-1.2494833	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex IV subunits	S1	7	2X;mix2ax	2.6550281	1.1257083	-1.5293198	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex IV subunits	S10	7	1	4.2222222	3.6299559	-0.59226626	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex IV subunits	S2	7	1;2A	3.8091517	2.7094355	-1.0997162	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex IV subunits	S3	7	1	2.963608	2.8158812	-0.14772683	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex IV subunits	S4	7	mix2ax	3.684953	2.6869478	-0.99800523	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex IV subunits	S5	7	1;mix2ax	3.1418136	3.1058761	-0.035937506	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex IV subunits	S6	7	1	3.5650546	1.6222457	-1.9428089	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex V subunits	S1	10	2X;mix2ax	3.3517539	2.1179333	-1.2338207	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex V subunits	S10	10	1	4.3271078	3.8168398	-0.51026807	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex V subunits	S2	10	1;2A	4.3029744	3.3103845	-0.99258985	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex V subunits	S3	10	1	4.3425804	4.5201925	0.17761208	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex V subunits	S4	10	mix2ax	3.9763243	3.0375765	-0.9387478	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex V subunits	S5	10	1;mix2ax	3.2913921	3.5372125	0.24582042	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Complex V subunits	S6	10	1	4.1344027	3.1099233	-1.0244794	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ECM organization	S1	27	2X;mix2ax	1.3526487	0.36361128	-0.98903745	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ECM organization	S10	27	1	1.0787927	0.32892918	-0.74986357	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ECM organization	S2	27	1;2A	0.37947135	0.64584458	0.26637323	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ECM organization	S3	27	1	1.6850987	2.2534872	0.56838855	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ECM organization	S4	27	mix2ax	0.88670241	1.468248	0.58154557	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ECM organization	S5	27	1;mix2ax	1.4429681	0.82277348	-0.62019464	strict_omit_filename_flags	BR10-BR0	all_adjusted
+ECM organization	S6	27	1	1.8623632	0.1334362	-1.728927	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Coagulation	S1	14	2X;mix2ax	1.2850069	-0.19522891	-1.4802358	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Coagulation	S10	14	1	1.3697439	-0.6452731	-2.015017	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Coagulation	S2	14	1;2A	-1.1618961	0.42747109	1.5893672	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Coagulation	S3	14	1	2.8178492	3.012703	0.19485384	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Coagulation	S4	14	mix2ax	-0.13325588	1.8116831	1.944939	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Coagulation	S5	14	1;mix2ax	2.2117975	0.50683249	-1.704965	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Coagulation	S6	14	1	3.7796188	-0.23787735	-4.0174961	strict_omit_filename_flags	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S2	111	1	3.2320879	2.7600303	-0.47205761	strict_low_tail	BR5-BR0	1
+Oxidative phosphorylation	S3	111	1	3.3463391	3.5872391	0.24090004	strict_low_tail	BR5-BR0	1
+Oxidative phosphorylation	S5	111	1	3.2215119	3.2803949	0.058883034	strict_low_tail	BR5-BR0	1
+Oxidative phosphorylation	S6	111	1	3.3733488	3.4513154	0.077966593	strict_low_tail	BR5-BR0	1
+Oxidative phosphorylation	S8	111	1	3.536842	3.4578593	-0.078982651	strict_low_tail	BR5-BR0	1
+ADT 80-protein OXPHOS set	S2	71	1	3.607302	3.1981747	-0.40912729	strict_low_tail	BR5-BR0	1
+ADT 80-protein OXPHOS set	S3	71	1	3.8340246	4.0821705	0.24814598	strict_low_tail	BR5-BR0	1
+ADT 80-protein OXPHOS set	S5	71	1	3.6226892	3.7509388	0.12824963	strict_low_tail	BR5-BR0	1
+ADT 80-protein OXPHOS set	S6	71	1	3.8139817	3.9439359	0.1299542	strict_low_tail	BR5-BR0	1
+ADT 80-protein OXPHOS set	S8	71	1	4.0453714	3.9216067	-0.12376476	strict_low_tail	BR5-BR0	1
+Complex I subunits	S2	30	1	2.8314798	2.1212527	-0.71022707	strict_low_tail	BR5-BR0	1
+Complex I subunits	S3	30	1	2.5165773	2.7784527	0.26187547	strict_low_tail	BR5-BR0	1
+Complex I subunits	S5	30	1	2.6082789	2.7098528	0.10157394	strict_low_tail	BR5-BR0	1
+Complex I subunits	S6	30	1	2.6323773	2.7539291	0.12155179	strict_low_tail	BR5-BR0	1
+Complex I subunits	S8	30	1	2.6691015	2.5912357	-0.077865747	strict_low_tail	BR5-BR0	1
+Complex II subunits	S2	2	1	4.1005255	3.6204354	-0.48009008	strict_low_tail	BR5-BR0	1
+Complex II subunits	S3	2	1	3.9076073	4.2112794	0.30367213	strict_low_tail	BR5-BR0	1
+Complex II subunits	S5	2	1	4.48497	4.058218	-0.42675197	strict_low_tail	BR5-BR0	1
+Complex II subunits	S6	2	1	4.3433339	4.3139916	-0.029342309	strict_low_tail	BR5-BR0	1
+Complex II subunits	S8	2	1	4.053666	4.1592544	0.10558845	strict_low_tail	BR5-BR0	1
+Complex III subunits	S2	8	1	4.7756917	4.0469111	-0.72878058	strict_low_tail	BR5-BR0	1
+Complex III subunits	S3	8	1	4.5149658	4.8730657	0.35809997	strict_low_tail	BR5-BR0	1
+Complex III subunits	S5	8	1	4.2634997	4.8653638	0.60186409	strict_low_tail	BR5-BR0	1
+Complex III subunits	S6	8	1	4.3717189	5.0260787	0.65435984	strict_low_tail	BR5-BR0	1
+Complex III subunits	S8	8	1	4.7141473	4.8800904	0.16594304	strict_low_tail	BR5-BR0	1
+Complex IV subunits	S2	10	1	3.0632742	2.0159793	-1.0472949	strict_low_tail	BR5-BR0	1
+Complex IV subunits	S3	10	1	3.0734425	3.3405249	0.26708234	strict_low_tail	BR5-BR0	1
+Complex IV subunits	S5	10	1	3.104606	3.2339323	0.12932623	strict_low_tail	BR5-BR0	1
+Complex IV subunits	S6	10	1	2.9947578	3.5062427	0.51148489	strict_low_tail	BR5-BR0	1
+Complex IV subunits	S8	10	1	3.2599274	3.2865756	0.026648194	strict_low_tail	BR5-BR0	1
+Complex V subunits	S2	11	1	4.2328722	3.377856	-0.85501619	strict_low_tail	BR5-BR0	1
+Complex V subunits	S3	11	1	4.2679105	4.658479	0.39056852	strict_low_tail	BR5-BR0	1
+Complex V subunits	S5	11	1	3.1154018	3.7878326	0.67243079	strict_low_tail	BR5-BR0	1
+Complex V subunits	S6	11	1	4.0115376	4.5307449	0.51920734	strict_low_tail	BR5-BR0	1
+Complex V subunits	S8	11	1	4.5133537	4.2747949	-0.23855887	strict_low_tail	BR5-BR0	1
+ECM organization	S2	30	1	0.18166234	2.5050989	2.3234365	strict_low_tail	BR5-BR0	1
+ECM organization	S3	30	1	1.7446605	1.4280839	-0.31657661	strict_low_tail	BR5-BR0	1
+ECM organization	S5	30	1	1.7045198	0.96358202	-0.74093781	strict_low_tail	BR5-BR0	1
+ECM organization	S6	30	1	1.7090166	1.0759057	-0.63311097	strict_low_tail	BR5-BR0	1
+ECM organization	S8	30	1	1.3134294	0.59301286	-0.72041655	strict_low_tail	BR5-BR0	1
+Coagulation	S2	16	1	-1.4556102	1.7312051	3.1868153	strict_low_tail	BR5-BR0	1
+Coagulation	S3	16	1	2.7637407	1.801581	-0.96215969	strict_low_tail	BR5-BR0	1
+Coagulation	S5	16	1	2.8920525	0.63060474	-2.2614477	strict_low_tail	BR5-BR0	1
+Coagulation	S6	16	1	3.5492751	2.4952691	-1.0540061	strict_low_tail	BR5-BR0	1
+Coagulation	S8	16	1	2.1934467	0.50083571	-1.692611	strict_low_tail	BR5-BR0	1
+Oxidative phosphorylation	S1	93	2A	2.9945823	3.4239113	0.42932897	strict_low_tail	BR5-BR0	2A
+Oxidative phosphorylation	S5	93	2A	3.3863185	3.623201	0.23688246	strict_low_tail	BR5-BR0	2A
+Oxidative phosphorylation	S8	93	2A	2.5957099	3.903669	1.3079591	strict_low_tail	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S1	65	2A	3.2477985	3.683319	0.43552055	strict_low_tail	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S5	65	2A	3.7009384	3.8912062	0.19026782	strict_low_tail	BR5-BR0	2A
+ADT 80-protein OXPHOS set	S8	65	2A	2.8838594	4.18821	1.3043506	strict_low_tail	BR5-BR0	2A
+Complex I subunits	S1	23	2A	2.1542769	2.6221077	0.46783082	strict_low_tail	BR5-BR0	2A
+Complex I subunits	S5	23	2A	2.3511831	2.8994366	0.54825344	strict_low_tail	BR5-BR0	2A
+Complex I subunits	S8	23	2A	1.7323871	2.7214596	0.98907241	strict_low_tail	BR5-BR0	2A
+Complex II subunits	S1	2	2A	3.4862733	3.871839	0.38556563	strict_low_tail	BR5-BR0	2A
+Complex II subunits	S5	2	2A	3.8174082	3.9138958	0.096487578	strict_low_tail	BR5-BR0	2A
+Complex II subunits	S8	2	2A	2.3834293	4.2600393	1.8766099	strict_low_tail	BR5-BR0	2A
+Complex III subunits	S1	8	2A	4.2119929	4.2245962	0.012603318	strict_low_tail	BR5-BR0	2A
+Complex III subunits	S5	8	2A	4.2141002	4.7128712	0.49877097	strict_low_tail	BR5-BR0	2A
+Complex III subunits	S8	8	2A	3.1080546	4.9350447	1.8269901	strict_low_tail	BR5-BR0	2A
+Complex IV subunits	S1	8	2A	2.1417174	2.5513219	0.40960448	strict_low_tail	BR5-BR0	2A
+Complex IV subunits	S5	8	2A	3.0472878	3.827767	0.78047922	strict_low_tail	BR5-BR0	2A
+Complex IV subunits	S8	8	2A	2.5829835	3.5991901	1.0162066	strict_low_tail	BR5-BR0	2A
+Complex V subunits	S1	10	2A	3.1899321	3.8967884	0.70685629	strict_low_tail	BR5-BR0	2A
+Complex V subunits	S5	10	2A	3.8610125	3.637776	-0.22323653	strict_low_tail	BR5-BR0	2A
+Complex V subunits	S8	10	2A	3.7489194	4.6324962	0.88357676	strict_low_tail	BR5-BR0	2A
+ECM organization	S1	24	2A	0.74619632	1.3372953	0.59109898	strict_low_tail	BR5-BR0	2A
+ECM organization	S5	24	2A	2.1244239	1.4940967	-0.63032722	strict_low_tail	BR5-BR0	2A
+ECM organization	S8	24	2A	1.505043	0.72696865	-0.77807439	strict_low_tail	BR5-BR0	2A
+Coagulation	S1	19	2A	-0.042850292	0.86848667	0.91133697	strict_low_tail	BR5-BR0	2A
+Coagulation	S5	19	2A	2.4384736	0.62367024	-1.8148034	strict_low_tail	BR5-BR0	2A
+Coagulation	S8	19	2A	2.0456476	0.12642515	-1.9192224	strict_low_tail	BR5-BR0	2A
+Oxidative phosphorylation	S1	90	2A	3.0915694	3.4256638	0.3340944	strict_low_tail	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S10	90	mix2ax	2.465525	1.7140354	-0.7514896	strict_low_tail	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S2	90	1	3.7667455	3.2367785	-0.52996694	strict_low_tail	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S3	90	1	3.7663149	4.0525265	0.28621159	strict_low_tail	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S4	90	mix2ax	3.4969635	2.9845316	-0.51243189	strict_low_tail	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S5	90	1;2A	3.5344383	3.6620182	0.12757995	strict_low_tail	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S6	90	1	3.7922253	3.9162158	0.12399053	strict_low_tail	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S8	90	1;2A	3.2656265	3.87091	0.60528348	strict_low_tail	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	64	2A	3.3436591	3.6981013	0.3544422	strict_low_tail	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	64	mix2ax	2.6915935	1.9823709	-0.70922265	strict_low_tail	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	64	1	4.0358223	3.4956601	-0.54016217	strict_low_tail	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	64	1	4.0642607	4.3265056	0.26224492	strict_low_tail	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	64	mix2ax	3.764753	3.2509644	-0.51378861	strict_low_tail	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	64	1;2A	3.7804412	3.927848	0.14740674	strict_low_tail	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	64	1	4.0655023	4.1823956	0.11689327	strict_low_tail	BR5-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S8	64	1;2A	3.5567546	4.1366263	0.5798717	strict_low_tail	BR5-BR0	all_adjusted
+Complex I subunits	S1	20	2A	2.1973062	2.683578	0.48627177	strict_low_tail	BR5-BR0	all_adjusted
+Complex I subunits	S10	20	mix2ax	1.5255622	0.98533665	-0.54022557	strict_low_tail	BR5-BR0	all_adjusted
+Complex I subunits	S2	20	1	3.1817327	2.509865	-0.6718677	strict_low_tail	BR5-BR0	all_adjusted
+Complex I subunits	S3	20	1	2.7739978	3.1295714	0.35557356	strict_low_tail	BR5-BR0	all_adjusted
+Complex I subunits	S4	20	mix2ax	2.6478021	1.9895955	-0.65820668	strict_low_tail	BR5-BR0	all_adjusted
+Complex I subunits	S5	20	1;2A	2.8875616	2.9946845	0.10712291	strict_low_tail	BR5-BR0	all_adjusted
+Complex I subunits	S6	20	1	3.1486628	3.1819529	0.033290112	strict_low_tail	BR5-BR0	all_adjusted
+Complex I subunits	S8	20	1;2A	2.2920399	2.8196483	0.52760845	strict_low_tail	BR5-BR0	all_adjusted
+Complex II subunits	S1	2	2A	3.4862733	3.871839	0.38556563	strict_low_tail	BR5-BR0	all_adjusted
+Complex II subunits	S10	2	mix2ax	2.9558536	2.1357354	-0.82011819	strict_low_tail	BR5-BR0	all_adjusted
+Complex II subunits	S2	2	1	4.1005255	3.6204354	-0.48009008	strict_low_tail	BR5-BR0	all_adjusted
+Complex II subunits	S3	2	1	3.9076073	4.2112794	0.30367213	strict_low_tail	BR5-BR0	all_adjusted
+Complex II subunits	S4	2	mix2ax	3.5180568	3.3152025	-0.20285436	strict_low_tail	BR5-BR0	all_adjusted
+Complex II subunits	S5	2	1;2A	4.1511891	3.9860569	-0.1651322	strict_low_tail	BR5-BR0	all_adjusted
+Complex II subunits	S6	2	1	4.3433339	4.3139916	-0.029342309	strict_low_tail	BR5-BR0	all_adjusted
+Complex II subunits	S8	2	1;2A	3.2185477	4.2096469	0.9910992	strict_low_tail	BR5-BR0	all_adjusted
+Complex III subunits	S1	7	2A	4.5059907	4.397032	-0.10895875	strict_low_tail	BR5-BR0	all_adjusted
+Complex III subunits	S10	7	mix2ax	3.150894	2.666329	-0.48456503	strict_low_tail	BR5-BR0	all_adjusted
+Complex III subunits	S2	7	1	5.0861618	4.3083482	-0.77781356	strict_low_tail	BR5-BR0	all_adjusted
+Complex III subunits	S3	7	1	4.9166322	5.1197958	0.20316359	strict_low_tail	BR5-BR0	all_adjusted
+Complex III subunits	S4	7	mix2ax	4.8192678	4.1363605	-0.6829073	strict_low_tail	BR5-BR0	all_adjusted
+Complex III subunits	S5	7	1;2A	4.6903618	5.041759	0.35139716	strict_low_tail	BR5-BR0	all_adjusted
+Complex III subunits	S6	7	1	4.6889899	5.180102	0.49111213	strict_low_tail	BR5-BR0	all_adjusted
+Complex III subunits	S8	7	1;2A	3.9522457	5.1321365	1.1798908	strict_low_tail	BR5-BR0	all_adjusted
+Complex IV subunits	S1	7	2A	2.6231416	2.8934793	0.2703377	strict_low_tail	BR5-BR0	all_adjusted
+Complex IV subunits	S10	7	mix2ax	1.568699	1.0250027	-0.54369626	strict_low_tail	BR5-BR0	all_adjusted
+Complex IV subunits	S2	7	1	3.7228626	2.6750114	-1.0478513	strict_low_tail	BR5-BR0	all_adjusted
+Complex IV subunits	S3	7	1	3.0070263	3.4343184	0.42729217	strict_low_tail	BR5-BR0	all_adjusted
+Complex IV subunits	S4	7	mix2ax	3.2457117	2.0873191	-1.1583926	strict_low_tail	BR5-BR0	all_adjusted
+Complex IV subunits	S5	7	1;2A	2.918962	2.9837238	0.064761803	strict_low_tail	BR5-BR0	all_adjusted
+Complex IV subunits	S6	7	1	3.1741198	3.4249219	0.25080214	strict_low_tail	BR5-BR0	all_adjusted
+Complex IV subunits	S8	7	1;2A	3.0501603	3.1115937	0.06143346	strict_low_tail	BR5-BR0	all_adjusted
+Complex V subunits	S1	10	2A	3.1899321	3.8967884	0.70685629	strict_low_tail	BR5-BR0	all_adjusted
+Complex V subunits	S10	10	mix2ax	3.1177987	2.2275516	-0.89024717	strict_low_tail	BR5-BR0	all_adjusted
+Complex V subunits	S2	10	1	4.3861095	3.6013279	-0.78478155	strict_low_tail	BR5-BR0	all_adjusted
+Complex V subunits	S3	10	1	4.5038552	4.7388479	0.23499272	strict_low_tail	BR5-BR0	all_adjusted
+Complex V subunits	S4	10	mix2ax	4.076767	3.7418864	-0.33488062	strict_low_tail	BR5-BR0	all_adjusted
+Complex V subunits	S5	10	1;2A	3.6379614	3.8633657	0.22540433	strict_low_tail	BR5-BR0	all_adjusted
+Complex V subunits	S6	10	1	4.1592811	4.7541646	0.59488341	strict_low_tail	BR5-BR0	all_adjusted
+Complex V subunits	S8	10	1;2A	4.2280477	4.5599621	0.33191439	strict_low_tail	BR5-BR0	all_adjusted
+ECM organization	S1	21	2A	0.79693964	1.5112916	0.714352	strict_low_tail	BR5-BR0	all_adjusted
+ECM organization	S10	21	mix2ax	0.87862017	0.81159839	-0.067021777	strict_low_tail	BR5-BR0	all_adjusted
+ECM organization	S2	21	1	1.1330224	2.423376	1.2903536	strict_low_tail	BR5-BR0	all_adjusted
+ECM organization	S3	21	1	1.5645308	1.3755722	-0.18895861	strict_low_tail	BR5-BR0	all_adjusted
+ECM organization	S4	21	mix2ax	1.5725097	1.4246108	-0.14789887	strict_low_tail	BR5-BR0	all_adjusted
+ECM organization	S5	21	1;2A	1.6566768	1.4505685	-0.20610834	strict_low_tail	BR5-BR0	all_adjusted
+ECM organization	S6	21	1	1.2924274	1.0742434	-0.21818394	strict_low_tail	BR5-BR0	all_adjusted
+ECM organization	S8	21	1;2A	0.93282181	0.98905407	0.056232264	strict_low_tail	BR5-BR0	all_adjusted
+Coagulation	S1	9	2A	-0.100907	1.3688084	1.4697154	strict_low_tail	BR5-BR0	all_adjusted
+Coagulation	S10	9	mix2ax	1.6980058	-0.17638796	-1.8743937	strict_low_tail	BR5-BR0	all_adjusted
+Coagulation	S2	9	1	-1.6401766	1.811681	3.4518576	strict_low_tail	BR5-BR0	all_adjusted
+Coagulation	S3	9	1	2.9849406	2.0534907	-0.93144986	strict_low_tail	BR5-BR0	all_adjusted
+Coagulation	S4	9	mix2ax	0.35954304	1.4796791	1.1201361	strict_low_tail	BR5-BR0	all_adjusted
+Coagulation	S5	9	1;2A	3.092487	1.3531321	-1.7393549	strict_low_tail	BR5-BR0	all_adjusted
+Coagulation	S6	9	1	3.4863208	2.1550905	-1.3312303	strict_low_tail	BR5-BR0	all_adjusted
+Coagulation	S8	9	1;2A	2.5799672	1.2237453	-1.3562219	strict_low_tail	BR5-BR0	all_adjusted
+Oxidative phosphorylation	S10	100	1	3.5301542	2.7692447	-0.76090957	strict_low_tail	BR10-BR0	1
+Oxidative phosphorylation	S2	100	1	3.5038871	2.9423026	-0.56158452	strict_low_tail	BR10-BR0	1
+Oxidative phosphorylation	S3	100	1	3.6064699	3.6768778	0.070407916	strict_low_tail	BR10-BR0	1
+Oxidative phosphorylation	S5	100	1	3.4663173	3.7363678	0.27005049	strict_low_tail	BR10-BR0	1
+Oxidative phosphorylation	S6	100	1	3.613323	2.1595507	-1.4537723	strict_low_tail	BR10-BR0	1
+ADT 80-protein OXPHOS set	S10	67	1	3.9520401	3.2348847	-0.71715542	strict_low_tail	BR10-BR0	1
+ADT 80-protein OXPHOS set	S2	67	1	3.7939917	3.34166	-0.45233165	strict_low_tail	BR10-BR0	1
+ADT 80-protein OXPHOS set	S3	67	1	4.0285849	4.1149523	0.086367316	strict_low_tail	BR10-BR0	1
+ADT 80-protein OXPHOS set	S5	67	1	3.8172627	4.1100339	0.29277123	strict_low_tail	BR10-BR0	1
+ADT 80-protein OXPHOS set	S6	67	1	4.0154422	2.5416241	-1.4738181	strict_low_tail	BR10-BR0	1
+Complex I subunits	S10	24	1	2.6105824	1.535993	-1.0745894	strict_low_tail	BR10-BR0	1
+Complex I subunits	S2	24	1	3.081066	2.2403055	-0.8407605	strict_low_tail	BR10-BR0	1
+Complex I subunits	S3	24	1	2.7064497	2.7443902	0.037940442	strict_low_tail	BR10-BR0	1
+Complex I subunits	S5	24	1	2.8547368	3.2494951	0.39475835	strict_low_tail	BR10-BR0	1
+Complex I subunits	S6	24	1	2.9024488	1.3784507	-1.5239981	strict_low_tail	BR10-BR0	1
+Complex II subunits	S10	2	1	3.8209875	3.2387928	-0.58219472	strict_low_tail	BR10-BR0	1
+Complex II subunits	S2	2	1	4.1005255	3.5641264	-0.53639915	strict_low_tail	BR10-BR0	1
+Complex II subunits	S3	2	1	3.9076073	4.1190549	0.21144764	strict_low_tail	BR10-BR0	1
+Complex II subunits	S5	2	1	4.48497	4.3475486	-0.13742137	strict_low_tail	BR10-BR0	1
+Complex II subunits	S6	2	1	4.3433339	2.9233018	-1.4200321	strict_low_tail	BR10-BR0	1
+Complex III subunits	S10	7	1	4.6393265	4.0235624	-0.61576413	strict_low_tail	BR10-BR0	1
+Complex III subunits	S2	7	1	4.8083121	3.9216049	-0.88670718	strict_low_tail	BR10-BR0	1
+Complex III subunits	S3	7	1	4.5761127	4.9195709	0.34345814	strict_low_tail	BR10-BR0	1
+Complex III subunits	S5	7	1	4.2713802	4.9303234	0.6589432	strict_low_tail	BR10-BR0	1
+Complex III subunits	S6	7	1	4.3980241	3.1485408	-1.2494833	strict_low_tail	BR10-BR0	1
+Complex IV subunits	S10	9	1	3.8177349	3.0155434	-0.80219149	strict_low_tail	BR10-BR0	1
+Complex IV subunits	S2	9	1	3.2917281	2.1146556	-1.1770724	strict_low_tail	BR10-BR0	1
+Complex IV subunits	S3	9	1	3.2913155	3.0361806	-0.25513489	strict_low_tail	BR10-BR0	1
+Complex IV subunits	S5	9	1	3.2621594	3.5213563	0.2591969	strict_low_tail	BR10-BR0	1
+Complex IV subunits	S6	9	1	3.1387093	1.3019852	-1.8367241	strict_low_tail	BR10-BR0	1
+Complex V subunits	S10	11	1	4.2494319	3.6905839	-0.55884802	strict_low_tail	BR10-BR0	1
+Complex V subunits	S2	11	1	4.2328722	3.1727879	-1.0600843	strict_low_tail	BR10-BR0	1
+Complex V subunits	S3	11	1	4.2679105	4.4095937	0.14168322	strict_low_tail	BR10-BR0	1
+Complex V subunits	S5	11	1	3.1154018	4.4065859	1.2911841	strict_low_tail	BR10-BR0	1
+Complex V subunits	S6	11	1	4.0115376	3.0073372	-1.0042004	strict_low_tail	BR10-BR0	1
+ECM organization	S10	26	1	1.2442602	0.56765629	-0.67660389	strict_low_tail	BR10-BR0	1
+ECM organization	S2	26	1	0.13932733	0.89538681	0.75605947	strict_low_tail	BR10-BR0	1
+ECM organization	S3	26	1	1.8037985	2.5158279	0.71202939	strict_low_tail	BR10-BR0	1
+ECM organization	S5	26	1	1.9408742	1.1130107	-0.82786358	strict_low_tail	BR10-BR0	1
+ECM organization	S6	26	1	1.8525573	-0.0086238183	-1.8611811	strict_low_tail	BR10-BR0	1
+Coagulation	S10	13	1	1.8476454	-0.37089543	-2.2185409	strict_low_tail	BR10-BR0	1
+Coagulation	S2	13	1	-1.4788023	0.8713734	2.3501757	strict_low_tail	BR10-BR0	1
+Coagulation	S3	13	1	2.9660024	3.2926983	0.32669586	strict_low_tail	BR10-BR0	1
+Coagulation	S5	13	1	3.2312759	0.49200967	-2.7392663	strict_low_tail	BR10-BR0	1
+Coagulation	S6	13	1	4.0508753	-0.18554166	-4.236417	strict_low_tail	BR10-BR0	1
+Oxidative phosphorylation	S2	99	2A	3.395836	2.7401435	-0.65569249	strict_low_tail	BR10-BR0	2A
+Oxidative phosphorylation	S8	99	2A	2.4777705	3.3863283	0.9085578	strict_low_tail	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S2	70	2A	3.5064587	2.9983316	-0.50812708	strict_low_tail	BR10-BR0	2A
+ADT 80-protein OXPHOS set	S8	70	2A	2.7303074	3.6775276	0.94722015	strict_low_tail	BR10-BR0	2A
+Complex I subunits	S2	24	2A	2.8971314	1.8269965	-1.0701349	strict_low_tail	BR10-BR0	2A
+Complex I subunits	S8	24	2A	1.6743819	2.6898002	1.0154183	strict_low_tail	BR10-BR0	2A
+Complex II subunits	S2	2	2A	3.8000615	3.1550873	-0.64497417	strict_low_tail	BR10-BR0	2A
+Complex II subunits	S8	2	2A	2.3834293	4.4092777	2.0258483	strict_low_tail	BR10-BR0	2A
+Complex III subunits	S2	9	2A	4.0322645	3.1665676	-0.86569686	strict_low_tail	BR10-BR0	2A
+Complex III subunits	S8	9	2A	2.5251427	3.6479449	1.1228022	strict_low_tail	BR10-BR0	2A
+Complex IV subunits	S2	10	2A	3.2761618	2.1686794	-1.1074824	strict_low_tail	BR10-BR0	2A
+Complex IV subunits	S8	10	2A	2.8093305	2.6871467	-0.12218371	strict_low_tail	BR10-BR0	2A
+Complex V subunits	S2	10	2A	4.178096	3.570301	-0.60779508	strict_low_tail	BR10-BR0	2A
+Complex V subunits	S8	10	2A	3.7489194	4.1689903	0.42007086	strict_low_tail	BR10-BR0	2A
+ECM organization	S2	34	2A	0.44448569	0.56030972	0.11582402	strict_low_tail	BR10-BR0	2A
+ECM organization	S8	34	2A	1.0377967	0.42719963	-0.61059702	strict_low_tail	BR10-BR0	2A
+Coagulation	S2	19	2A	-1.1839687	0.075776579	1.2597453	strict_low_tail	BR10-BR0	2A
+Coagulation	S8	19	2A	2.1155525	0.12990756	-1.985645	strict_low_tail	BR10-BR0	2A
+Oxidative phosphorylation	S1	90	2X;mix2ax	2.9472166	2.0815209	-0.86569569	strict_low_tail	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S10	90	1	3.7476157	3.0128749	-0.73474078	strict_low_tail	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S2	90	1;2A	3.6815537	3.0606124	-0.62094132	strict_low_tail	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S3	90	1	3.8365433	3.8957484	0.059205131	strict_low_tail	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S4	90	mix2ax	3.451231	3.1937775	-0.25745351	strict_low_tail	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S5	90	1;mix2ax	3.3492342	3.2147575	-0.13447664	strict_low_tail	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S6	90	1	3.854274	2.4450492	-1.4092248	strict_low_tail	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S7	90	mix2ax	3.2577164	3.258082	0.00036558962	strict_low_tail	BR10-BR0	all_adjusted
+Oxidative phosphorylation	S8	90	2A	2.6594545	3.6287386	0.96928408	strict_low_tail	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S1	63	2X;mix2ax	3.1534238	2.4003994	-0.7530244	strict_low_tail	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S10	63	1	4.090111	3.4103408	-0.6797702	strict_low_tail	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S2	63	1;2A	3.8792318	3.3891664	-0.4900654	strict_low_tail	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S3	63	1	4.1764473	4.2721778	0.095730482	strict_low_tail	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S4	63	mix2ax	3.7045112	3.4590157	-0.24549551	strict_low_tail	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S5	63	1;mix2ax	3.6705006	3.4596012	-0.21089938	strict_low_tail	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S6	63	1	4.2117181	2.7664165	-1.4453016	strict_low_tail	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S7	63	mix2ax	3.5679652	3.5272393	-0.040725864	strict_low_tail	BR10-BR0	all_adjusted
+ADT 80-protein OXPHOS set	S8	63	2A	2.9443882	3.9810562	1.036668	strict_low_tail	BR10-BR0	all_adjusted
+Complex I subunits	S1	21	2X;mix2ax	1.8044926	0.94160122	-0.86289134	strict_low_tail	BR10-BR0	all_adjusted
+Complex I subunits	S10	21	1	2.6756998	1.7066389	-0.96906096	strict_low_tail	BR10-BR0	all_adjusted
+Complex I subunits	S2	21	1;2A	3.1319916	2.1591059	-0.97288565	strict_low_tail	BR10-BR0	all_adjusted
+Complex I subunits	S3	21	1	2.8043609	2.7750063	-0.029354593	strict_low_tail	BR10-BR0	all_adjusted
+Complex I subunits	S4	21	mix2ax	2.4838005	2.4380564	-0.045744077	strict_low_tail	BR10-BR0	all_adjusted
+Complex I subunits	S5	21	1;mix2ax	2.3884593	2.5305409	0.14208161	strict_low_tail	BR10-BR0	all_adjusted
+Complex I subunits	S6	21	1	2.9505295	1.5348097	-1.4157198	strict_low_tail	BR10-BR0	all_adjusted
+Complex I subunits	S7	21	mix2ax	2.0083079	2.455794	0.4474861	strict_low_tail	BR10-BR0	all_adjusted
+Complex I subunits	S8	21	2A	1.7088101	2.6396718	0.93086169	strict_low_tail	BR10-BR0	all_adjusted
+Complex II subunits	S1	2	2X;mix2ax	3.4504715	2.399136	-1.0513355	strict_low_tail	BR10-BR0	all_adjusted
+Complex II subunits	S10	2	1	3.8209875	3.2387928	-0.58219472	strict_low_tail	BR10-BR0	all_adjusted
+Complex II subunits	S2	2	1;2A	3.9502935	3.3596068	-0.59068666	strict_low_tail	BR10-BR0	all_adjusted
+Complex II subunits	S3	2	1	3.9076073	4.1190549	0.21144764	strict_low_tail	BR10-BR0	all_adjusted
+Complex II subunits	S4	2	mix2ax	3.5180568	3.6396871	0.12163024	strict_low_tail	BR10-BR0	all_adjusted
+Complex II subunits	S5	2	1;mix2ax	3.9734741	3.6665584	-0.30691571	strict_low_tail	BR10-BR0	all_adjusted
+Complex II subunits	S6	2	1	4.3433339	2.9233018	-1.4200321	strict_low_tail	BR10-BR0	all_adjusted
+Complex II subunits	S7	2	mix2ax	3.249107	3.7905961	0.54148911	strict_low_tail	BR10-BR0	all_adjusted
+Complex II subunits	S8	2	2A	2.3834293	4.4092777	2.0258483	strict_low_tail	BR10-BR0	all_adjusted
+Complex III subunits	S1	7	2X;mix2ax	3.8239336	2.7738005	-1.0501331	strict_low_tail	BR10-BR0	all_adjusted
+Complex III subunits	S10	7	1	4.6393265	4.0235624	-0.61576413	strict_low_tail	BR10-BR0	all_adjusted
+Complex III subunits	S2	7	1;2A	4.6998945	3.8644448	-0.83544967	strict_low_tail	BR10-BR0	all_adjusted
+Complex III subunits	S3	7	1	4.5761127	4.9195709	0.34345814	strict_low_tail	BR10-BR0	all_adjusted
+Complex III subunits	S4	7	mix2ax	4.6234482	4.1610057	-0.46244243	strict_low_tail	BR10-BR0	all_adjusted
+Complex III subunits	S5	7	1;mix2ax	3.9645066	4.3445344	0.38002782	strict_low_tail	BR10-BR0	all_adjusted
+Complex III subunits	S6	7	1	4.3980241	3.1485408	-1.2494833	strict_low_tail	BR10-BR0	all_adjusted
+Complex III subunits	S7	7	mix2ax	4.0699356	3.7910142	-0.27892137	strict_low_tail	BR10-BR0	all_adjusted
+Complex III subunits	S8	7	2A	3.3562023	4.2702231	0.91402072	strict_low_tail	BR10-BR0	all_adjusted
+Complex IV subunits	S1	7	2X;mix2ax	2.290372	2.0910829	-0.19928906	strict_low_tail	BR10-BR0	all_adjusted
+Complex IV subunits	S10	7	1	3.7860843	3.175248	-0.61083631	strict_low_tail	BR10-BR0	all_adjusted
+Complex IV subunits	S2	7	1;2A	3.4125671	2.2698009	-1.1427662	strict_low_tail	BR10-BR0	all_adjusted
+Complex IV subunits	S3	7	1	3.481251	3.3631552	-0.1180958	strict_low_tail	BR10-BR0	all_adjusted
+Complex IV subunits	S4	7	mix2ax	3.6866544	3.0126313	-0.67402311	strict_low_tail	BR10-BR0	all_adjusted
+Complex IV subunits	S5	7	1;mix2ax	3.6450022	2.7643638	-0.88063844	strict_low_tail	BR10-BR0	all_adjusted
+Complex IV subunits	S6	7	1	3.6458102	1.7135045	-1.9323057	strict_low_tail	BR10-BR0	all_adjusted
+Complex IV subunits	S7	7	mix2ax	2.6278573	2.9405569	0.31269965	strict_low_tail	BR10-BR0	all_adjusted
+Complex IV subunits	S8	7	2A	2.7396701	3.5300803	0.79041013	strict_low_tail	BR10-BR0	all_adjusted
+Complex V subunits	S1	10	2X;mix2ax	3.2598578	2.1901888	-1.069669	strict_low_tail	BR10-BR0	all_adjusted
+Complex V subunits	S10	10	1	4.5826998	3.8536044	-0.72909541	strict_low_tail	BR10-BR0	all_adjusted
+Complex V subunits	S2	10	1;2A	4.2821028	3.5144913	-0.76761141	strict_low_tail	BR10-BR0	all_adjusted
+Complex V subunits	S3	10	1	4.5038552	4.5143925	0.010537299	strict_low_tail	BR10-BR0	all_adjusted
+Complex V subunits	S4	10	mix2ax	4.076767	3.6233437	-0.45342337	strict_low_tail	BR10-BR0	all_adjusted
+Complex V subunits	S5	10	1;mix2ax	3.340657	3.5991445	0.25848748	strict_low_tail	BR10-BR0	all_adjusted
+Complex V subunits	S6	10	1	4.1592811	3.254697	-0.9045841	strict_low_tail	BR10-BR0	all_adjusted
+Complex V subunits	S7	10	mix2ax	3.7401084	3.4804727	-0.25963564	strict_low_tail	BR10-BR0	all_adjusted
+Complex V subunits	S8	10	2A	3.7489194	4.1689903	0.42007086	strict_low_tail	BR10-BR0	all_adjusted
+ECM organization	S1	22	2X;mix2ax	1.7191017	0.62375582	-1.0953459	strict_low_tail	BR10-BR0	all_adjusted
+ECM organization	S10	22	1	1.4151494	0.63299764	-0.78215177	strict_low_tail	BR10-BR0	all_adjusted
+ECM organization	S2	22	1;2A	0.5021324	1.0040793	0.50194688	strict_low_tail	BR10-BR0	all_adjusted
+ECM organization	S3	22	1	2.1958837	2.8218989	0.62601517	strict_low_tail	BR10-BR0	all_adjusted
+ECM organization	S4	22	mix2ax	1.0934364	1.9869023	0.8934659	strict_low_tail	BR10-BR0	all_adjusted
+ECM organization	S5	22	1;mix2ax	1.8504255	0.99542716	-0.85499837	strict_low_tail	BR10-BR0	all_adjusted
+ECM organization	S6	22	1	2.5016206	0.17952601	-2.3220946	strict_low_tail	BR10-BR0	all_adjusted
+ECM organization	S7	22	mix2ax	1.4693164	0.45222563	-1.0170907	strict_low_tail	BR10-BR0	all_adjusted
+ECM organization	S8	22	2A	1.232072	0.74117462	-0.49089737	strict_low_tail	BR10-BR0	all_adjusted
+Coagulation	S1	12	2X;mix2ax	1.6180444	-0.17520501	-1.7932494	strict_low_tail	BR10-BR0	all_adjusted
+Coagulation	S10	12	1	2.1718205	-0.35704173	-2.5288622	strict_low_tail	BR10-BR0	all_adjusted
+Coagulation	S2	12	1;2A	-1.3654313	0.4761282	1.8415595	strict_low_tail	BR10-BR0	all_adjusted
+Coagulation	S3	12	1	3.0870607	3.4540019	0.36694119	strict_low_tail	BR10-BR0	all_adjusted
+Coagulation	S4	12	mix2ax	-0.20573084	1.9961036	2.2018345	strict_low_tail	BR10-BR0	all_adjusted
+Coagulation	S5	12	1;mix2ax	2.334332	0.48045868	-1.8538733	strict_low_tail	BR10-BR0	all_adjusted
+Coagulation	S6	12	1	4.2598874	-0.25196403	-4.5118514	strict_low_tail	BR10-BR0	all_adjusted
+Coagulation	S7	12	mix2ax	2.2773155	-0.40940615	-2.6867217	strict_low_tail	BR10-BR0	all_adjusted
+Coagulation	S8	12	2A	2.6869005	0.091245387	-2.5956551	strict_low_tail	BR10-BR0	all_adjusted

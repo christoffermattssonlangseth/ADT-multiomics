@@ -1,0 +1,19 @@
+quantity	n
+LFQ_headers	89
+unlabelled_pooled_LFQ_headers	1
+unannotated_named_LFQ_runs	1
+nonplasma_SDRF_rows_ignored	28
+annotated_plasma_injections	87
+distinct_nominal_replicate_slots	86
+independent_participants	10
+participant_visits	30
+submitted_protein_groups	597
+Potential contaminant	22
+Reverse	11
+Only identified by site	40
+groups_excluded_by_any_flag	62
+groups_after_row_QC	535
+groups_detected_in_annotated_runs	438
+ALB_flagged_contaminant_and_detected	1
+workbook_columns_with_muscle_loss	0
+handling_flagged_visit_count	1

@@ -1,0 +1,317 @@
+branch	contrast	panel	subject	pre_score	post_score	change
+observed	BR10-BR0	Plasma marker panel	S1	5.9195224	5.7543202	-0.16520221
+observed	BR10-BR0	Plasma marker panel	S10	5.8289162	6.1807875	0.35187133
+observed	BR10-BR0	Plasma marker panel	S2	5.8826575	5.8533843	-0.029273188
+observed	BR10-BR0	Plasma marker panel	S3	6.2809768	5.9616741	-0.31930277
+observed	BR10-BR0	Plasma marker panel	S4	5.6892027	5.4597134	-0.22948927
+observed	BR10-BR0	Plasma marker panel	S5	5.8780586	6.1334278	0.2553692
+observed	BR10-BR0	Plasma marker panel	S6	6.1307987	6.0406418	-0.090156835
+observed	BR10-BR0	Plasma marker panel	S7	5.9952313	5.9542922	-0.040939136
+observed	BR10-BR0	Plasma marker panel	S8	6.0602125	5.7707567	-0.28945576
+observed	BR10-BR0	Plasma marker panel	S9	5.6834356	5.8958812	0.21244562
+observed	BR10-BR0	Red-cell and ferritin panel	S1	3.4735184	4.6607987	1.1872803
+observed	BR10-BR0	Red-cell and ferritin panel	S10	3.359262	4.2251659	0.86590383
+observed	BR10-BR0	Red-cell and ferritin panel	S2	3.8430165	4.6309583	0.78794177
+observed	BR10-BR0	Red-cell and ferritin panel	S3	5.1295225	4.4414114	-0.68811108
+observed	BR10-BR0	Red-cell and ferritin panel	S4	3.8046518	4.8188749	1.0142231
+observed	BR10-BR0	Red-cell and ferritin panel	S5	3.7999448	3.8794179	0.079473072
+observed	BR10-BR0	Red-cell and ferritin panel	S6	5.2262798	4.4762949	-0.74998494
+observed	BR10-BR0	Red-cell and ferritin panel	S7	4.6211227	4.8065227	0.18540003
+observed	BR10-BR0	Red-cell and ferritin panel	S8	4.0622977	4.331146	0.26884825
+observed	BR10-BR0	Red-cell and ferritin panel	S9	3.6940952	4.3194393	0.62534413
+observed	BR10-BR0	Hallmark coagulation	S1	1.4471169	1.2102365	-0.2368804
+observed	BR10-BR0	Hallmark coagulation	S10	1.2883486	1.6976479	0.40929927
+observed	BR10-BR0	Hallmark coagulation	S2	1.6415819	1.5457994	-0.095782486
+observed	BR10-BR0	Hallmark coagulation	S3	1.7058405	1.5614952	-0.14434532
+observed	BR10-BR0	Hallmark coagulation	S4	1.2386097	1.2556708	0.017061081
+observed	BR10-BR0	Hallmark coagulation	S5	1.496875	1.594823	0.097948029
+observed	BR10-BR0	Hallmark coagulation	S6	1.8783412	1.7143161	-0.16402516
+observed	BR10-BR0	Hallmark coagulation	S7	1.6469936	1.5410818	-0.10591178
+observed	BR10-BR0	Hallmark coagulation	S8	1.5513215	1.4677539	-0.083567624
+observed	BR10-BR0	Hallmark coagulation	S9	1.3298464	1.5652402	0.23539374
+observed	BR10-BR0	Hallmark complement	S1	1.9901022	1.7863142	-0.20378791
+observed	BR10-BR0	Hallmark complement	S10	1.8203399	2.1700209	0.34968097
+observed	BR10-BR0	Hallmark complement	S2	2.0922244	2.0407291	-0.051495369
+observed	BR10-BR0	Hallmark complement	S3	2.2711249	2.1640962	-0.10702863
+observed	BR10-BR0	Hallmark complement	S4	1.7948406	1.8013975	0.0065568801
+observed	BR10-BR0	Hallmark complement	S5	1.9159591	2.0100333	0.094074279
+observed	BR10-BR0	Hallmark complement	S6	2.391157	2.2472082	-0.14394878
+observed	BR10-BR0	Hallmark complement	S7	2.3214343	2.1774292	-0.1440051
+observed	BR10-BR0	Hallmark complement	S8	2.1238806	1.9406257	-0.18325486
+observed	BR10-BR0	Hallmark complement	S9	1.8635589	2.0906334	0.22707452
+observed	R+2-BR10	Plasma marker panel	S1	5.7543202	6.7371519	0.98283169
+observed	R+2-BR10	Plasma marker panel	S10	6.1807875	5.6686831	-0.51210443
+observed	R+2-BR10	Plasma marker panel	S2	5.8533843	5.7343422	-0.11904218
+observed	R+2-BR10	Plasma marker panel	S3	5.9616741	6.0659136	0.10423959
+observed	R+2-BR10	Plasma marker panel	S4	5.4597134	5.669309	0.20959559
+observed	R+2-BR10	Plasma marker panel	S5	6.1334278	6.1098094	-0.023618436
+observed	R+2-BR10	Plasma marker panel	S6	6.0406418	5.8878581	-0.15278374
+observed	R+2-BR10	Plasma marker panel	S7	5.9542922	5.9061182	-0.048174016
+observed	R+2-BR10	Plasma marker panel	S8	5.7707567	5.6641829	-0.10657384
+observed	R+2-BR10	Plasma marker panel	S9	5.8958812	5.6231171	-0.27276406
+observed	R+2-BR10	Red-cell and ferritin panel	S1	4.6607987	4.5954579	-0.065340792
+observed	R+2-BR10	Red-cell and ferritin panel	S10	4.2251659	4.4631301	0.23796424
+observed	R+2-BR10	Red-cell and ferritin panel	S2	4.6309583	3.8557587	-0.77519951
+observed	R+2-BR10	Red-cell and ferritin panel	S3	4.4414114	3.9873794	-0.454032
+observed	R+2-BR10	Red-cell and ferritin panel	S4	4.8188749	3.8059242	-1.0129507
+observed	R+2-BR10	Red-cell and ferritin panel	S5	3.8794179	4.2822764	0.40285847
+observed	R+2-BR10	Red-cell and ferritin panel	S6	4.4762949	3.9614421	-0.51485277
+observed	R+2-BR10	Red-cell and ferritin panel	S7	4.8065227	4.61535	-0.1911727
+observed	R+2-BR10	Red-cell and ferritin panel	S8	4.331146	3.9108521	-0.42029393
+observed	R+2-BR10	Red-cell and ferritin panel	S9	4.3194393	3.48718	-0.83225932
+observed	R+2-BR10	Hallmark coagulation	S1	1.3250557	1.7481151	0.42305944
+observed	R+2-BR10	Hallmark coagulation	S10	1.8156	1.3075748	-0.50802516
+observed	R+2-BR10	Hallmark coagulation	S2	1.671594	1.4209743	-0.25061974
+observed	R+2-BR10	Hallmark coagulation	S3	1.6668199	1.6540582	-0.012761661
+observed	R+2-BR10	Hallmark coagulation	S4	1.376169	1.2777211	-0.098447883
+observed	R+2-BR10	Hallmark coagulation	S5	1.7066033	1.5562144	-0.15038888
+observed	R+2-BR10	Hallmark coagulation	S6	1.8295897	1.5313223	-0.29826735
+observed	R+2-BR10	Hallmark coagulation	S7	1.6526074	1.5077571	-0.14485027
+observed	R+2-BR10	Hallmark coagulation	S8	1.587643	1.4098621	-0.1777809
+observed	R+2-BR10	Hallmark coagulation	S9	1.6962462	1.3549708	-0.34127547
+observed	R+2-BR10	Hallmark complement	S1	1.7863142	1.9096051	0.1232909
+observed	R+2-BR10	Hallmark complement	S10	2.1700209	1.7127845	-0.45723634
+observed	R+2-BR10	Hallmark complement	S2	2.0407291	1.8275896	-0.21313948
+observed	R+2-BR10	Hallmark complement	S3	2.1640962	2.0231817	-0.14091449
+observed	R+2-BR10	Hallmark complement	S4	1.8013975	1.5908908	-0.21050675
+observed	R+2-BR10	Hallmark complement	S5	2.0100333	1.9214175	-0.088615871
+observed	R+2-BR10	Hallmark complement	S6	2.2472082	1.930216	-0.31699217
+observed	R+2-BR10	Hallmark complement	S7	2.1774292	1.9569285	-0.22050061
+observed	R+2-BR10	Hallmark complement	S8	1.9406257	1.8736949	-0.066930838
+observed	R+2-BR10	Hallmark complement	S9	2.0906334	1.7972636	-0.29336984
+unshifted	BR10-BR0	Plasma marker panel	S1	34.446114	34.434919	-0.011194329
+unshifted	BR10-BR0	Plasma marker panel	S10	34.4819	34.396322	-0.085578042
+unshifted	BR10-BR0	Plasma marker panel	S2	34.249925	34.324844	0.074919204
+unshifted	BR10-BR0	Plasma marker panel	S3	34.53476	34.320223	-0.21453671
+unshifted	BR10-BR0	Plasma marker panel	S4	34.343067	34.045731	-0.29733613
+unshifted	BR10-BR0	Plasma marker panel	S5	34.421649	34.436373	0.01472397
+unshifted	BR10-BR0	Plasma marker panel	S6	34.311795	34.284798	-0.02699756
+unshifted	BR10-BR0	Plasma marker panel	S7	34.276018	34.309976	0.033957152
+unshifted	BR10-BR0	Plasma marker panel	S8	34.417809	34.277069	-0.1407396
+unshifted	BR10-BR0	Plasma marker panel	S9	34.43677	34.36182	-0.074949852
+unshifted	BR10-BR0	Red-cell and ferritin panel	S1	32.030324	33.306201	1.2758761
+unshifted	BR10-BR0	Red-cell and ferritin panel	S10	31.99722	32.397084	0.39986365
+unshifted	BR10-BR0	Red-cell and ferritin panel	S2	32.190959	33.12417	0.93321085
+unshifted	BR10-BR0	Red-cell and ferritin panel	S3	33.353502	33.003483	-0.35001851
+unshifted	BR10-BR0	Red-cell and ferritin panel	S4	32.478125	33.437504	0.95937869
+unshifted	BR10-BR0	Red-cell and ferritin panel	S5	32.387692	32.244196	-0.14349562
+unshifted	BR10-BR0	Red-cell and ferritin panel	S6	33.395221	32.725964	-0.66925653
+unshifted	BR10-BR0	Red-cell and ferritin panel	S7	32.887872	33.220579	0.33270667
+unshifted	BR10-BR0	Red-cell and ferritin panel	S8	32.368384	32.837458	0.46907427
+unshifted	BR10-BR0	Red-cell and ferritin panel	S9	32.483613	32.795484	0.3118706
+unshifted	BR10-BR0	Hallmark coagulation	S1	29.942748	29.889097	-0.053650321
+unshifted	BR10-BR0	Hallmark coagulation	S10	29.914199	29.933401	0.019202222
+unshifted	BR10-BR0	Hallmark coagulation	S2	29.951647	30.026085	0.074438621
+unshifted	BR10-BR0	Hallmark coagulation	S3	29.961082	29.917754	-0.04332795
+unshifted	BR10-BR0	Hallmark coagulation	S4	29.876751	29.840724	-0.036027292
+unshifted	BR10-BR0	Hallmark coagulation	S5	30.033512	29.973707	-0.059805787
+unshifted	BR10-BR0	Hallmark coagulation	S6	30.019838	30.022521	0.0026838844
+unshifted	BR10-BR0	Hallmark coagulation	S7	29.951082	29.900972	-0.050109791
+unshifted	BR10-BR0	Hallmark coagulation	S8	29.939012	29.969128	0.030115226
+unshifted	BR10-BR0	Hallmark coagulation	S9	30.036773	30.003512	-0.033261077
+unshifted	BR10-BR0	Hallmark complement	S1	30.499534	30.461961	-0.037572648
+unshifted	BR10-BR0	Hallmark complement	S10	30.4321	30.42612	-0.0059800901
+unshifted	BR10-BR0	Hallmark complement	S2	30.420546	30.501311	0.080765063
+unshifted	BR10-BR0	Hallmark complement	S3	30.512811	30.499778	-0.01303326
+unshifted	BR10-BR0	Hallmark complement	S4	30.448726	30.390248	-0.058478458
+unshifted	BR10-BR0	Hallmark complement	S5	30.472853	30.399834	-0.07301901
+unshifted	BR10-BR0	Hallmark complement	S6	30.549296	30.556427	0.0071317104
+unshifted	BR10-BR0	Hallmark complement	S7	30.652921	30.544751	-0.10816956
+unshifted	BR10-BR0	Hallmark complement	S8	30.498407	30.438246	-0.060160973
+unshifted	BR10-BR0	Hallmark complement	S9	30.58375	30.552302	-0.031447165
+unshifted	R+2-BR10	Plasma marker panel	S1	34.434919	35.085149	0.65022975
+unshifted	R+2-BR10	Plasma marker panel	S10	34.396322	34.402346	0.0060241827
+unshifted	R+2-BR10	Plasma marker panel	S2	34.324844	34.428112	0.10326776
+unshifted	R+2-BR10	Plasma marker panel	S3	34.320223	34.576998	0.25677534
+unshifted	R+2-BR10	Plasma marker panel	S4	34.045731	34.445838	0.40010716
+unshifted	R+2-BR10	Plasma marker panel	S5	34.436373	34.677556	0.24118312
+unshifted	R+2-BR10	Plasma marker panel	S6	34.284798	34.548379	0.26358121
+unshifted	R+2-BR10	Plasma marker panel	S7	34.309976	34.54508	0.23510398
+unshifted	R+2-BR10	Plasma marker panel	S8	34.277069	34.31564	0.038571071
+unshifted	R+2-BR10	Plasma marker panel	S9	34.36182	34.448221	0.086401649
+unshifted	R+2-BR10	Red-cell and ferritin panel	S1	33.306201	32.943826	-0.3623741
+unshifted	R+2-BR10	Red-cell and ferritin panel	S10	32.397084	33.196793	0.79970944
+unshifted	R+2-BR10	Red-cell and ferritin panel	S2	33.12417	32.591787	-0.53238226
+unshifted	R+2-BR10	Red-cell and ferritin panel	S3	33.003483	32.497694	-0.5057894
+unshifted	R+2-BR10	Red-cell and ferritin panel	S4	33.437504	32.549931	-0.88757302
+unshifted	R+2-BR10	Red-cell and ferritin panel	S5	32.244196	32.83051	0.58631369
+unshifted	R+2-BR10	Red-cell and ferritin panel	S6	32.725964	32.622156	-0.10380823
+unshifted	R+2-BR10	Red-cell and ferritin panel	S7	33.220579	33.235064	0.014485156
+unshifted	R+2-BR10	Red-cell and ferritin panel	S8	32.837458	32.562309	-0.27514902
+unshifted	R+2-BR10	Red-cell and ferritin panel	S9	32.795484	32.312284	-0.48319956
+unshifted	R+2-BR10	Hallmark coagulation	S1	30.003721	30.204993	0.20127239
+unshifted	R+2-BR10	Hallmark coagulation	S10	30.052912	30.041238	-0.011674173
+unshifted	R+2-BR10	Hallmark coagulation	S2	30.151579	30.125399	-0.026179836
+unshifted	R+2-BR10	Hallmark coagulation	S3	30.026602	30.126517	0.099914833
+unshifted	R+2-BR10	Hallmark coagulation	S4	29.962694	30.09991	0.13721555
+unshifted	R+2-BR10	Hallmark coagulation	S5	30.081332	30.093449	0.012116876
+unshifted	R+2-BR10	Hallmark coagulation	S6	30.136202	30.201531	0.065329676
+unshifted	R+2-BR10	Hallmark coagulation	S7	30.01674	30.151602	0.13486161
+unshifted	R+2-BR10	Hallmark coagulation	S8	30.088902	30.059696	-0.029205711
+unshifted	R+2-BR10	Hallmark coagulation	S9	30.131033	30.178905	0.04787193
+unshifted	R+2-BR10	Hallmark complement	S1	30.461961	30.357816	-0.10414528
+unshifted	R+2-BR10	Hallmark complement	S10	30.42612	30.454577	0.028456368
+unshifted	R+2-BR10	Hallmark complement	S2	30.501311	30.567946	0.066634188
+unshifted	R+2-BR10	Hallmark complement	S3	30.499778	30.50197	0.002191452
+unshifted	R+2-BR10	Hallmark complement	S4	30.390248	30.43136	0.041111725
+unshifted	R+2-BR10	Hallmark complement	S5	30.399834	30.454061	0.054226493
+unshifted	R+2-BR10	Hallmark complement	S6	30.556427	30.599933	0.043505902
+unshifted	R+2-BR10	Hallmark complement	S7	30.544751	30.594703	0.049951324
+unshifted	R+2-BR10	Hallmark complement	S8	30.438246	30.525152	0.086906404
+unshifted	R+2-BR10	Hallmark complement	S9	30.552302	30.622368	0.070065336
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S1	5.9195224	5.7543202	-0.16520221
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S10	5.8289162	6.1807875	0.35187133
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S2	5.8826575	5.8533843	-0.029273188
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S3	6.2809768	5.9616741	-0.31930277
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S4	5.6892027	5.4597134	-0.22948927
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S5	5.8780586	6.1334278	0.2553692
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S6	6.1307987	6.0406418	-0.090156835
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S7	5.9952313	5.9542922	-0.040939136
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S8	6.0602125	5.7707567	-0.28945576
+two_replicates_per_visit	BR10-BR0	Plasma marker panel	S9	5.6834356	5.8958812	0.21244562
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S1	3.4735184	4.6607987	1.1872803
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S10	3.359262	4.2251659	0.86590383
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S2	3.8430165	4.6309583	0.78794177
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S3	5.1295225	4.4414114	-0.68811108
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S4	3.8046518	4.8188749	1.0142231
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S5	3.7999448	3.8794179	0.079473072
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S6	5.2262798	4.4762949	-0.74998494
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S7	4.6211227	4.8065227	0.18540003
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S8	4.0622977	4.331146	0.26884825
+two_replicates_per_visit	BR10-BR0	Red-cell and ferritin panel	S9	3.6940952	4.3194393	0.62534413
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S1	1.8730652	1.6620957	-0.21096945
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S10	1.7194108	2.1530957	0.43368488
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S2	2.1397302	2.0225549	-0.1171753
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S3	2.163848	2.0062919	-0.15755606
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S4	1.6799221	1.6965634	0.016641311
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S5	1.9092662	2.0245586	0.1152924
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S6	2.3079856	2.1399984	-0.16798714
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S7	2.1183688	1.9971428	-0.121226
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S8	2.004617	1.886407	-0.11820999
+two_replicates_per_visit	BR10-BR0	Hallmark coagulation	S9	1.7572782	2.0208574	0.26357914
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S1	2.1913824	1.9895573	-0.20182518
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S10	2.0056622	2.3920201	0.38635781
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S2	2.3101809	2.2279477	-0.08223322
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S3	2.4957285	2.3932009	-0.10252763
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S4	1.9765411	1.9864105	0.0098693633
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S5	2.1308618	2.2446734	0.11381154
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S6	2.6009547	2.4549005	-0.14605424
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S7	2.5249651	2.391212	-0.13375307
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S8	2.3519938	2.1429928	-0.20900101
+two_replicates_per_visit	BR10-BR0	Hallmark complement	S9	2.0620895	2.3128574	0.25076789
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S1	5.7543202	6.7371519	0.98283169
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S10	6.1807875	5.6686831	-0.51210443
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S2	5.8533843	5.7343422	-0.11904218
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S3	5.9616741	6.0659136	0.10423959
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S4	5.4597134	5.669309	0.20959559
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S5	6.1334278	6.1098094	-0.023618436
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S6	6.0406418	5.8878581	-0.15278374
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S7	5.9542922	5.9061182	-0.048174016
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S8	5.7707567	5.6641829	-0.10657384
+two_replicates_per_visit	R+2-BR10	Plasma marker panel	S9	5.8958812	5.6231171	-0.27276406
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S1	4.6607987	4.5954579	-0.065340792
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S10	4.2251659	4.4631301	0.23796424
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S2	4.6309583	3.8557587	-0.77519951
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S3	4.4414114	3.9873794	-0.454032
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S4	4.8188749	3.8059242	-1.0129507
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S5	3.8794179	4.2822764	0.40285847
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S6	4.4762949	3.9614421	-0.51485277
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S7	4.8065227	4.61535	-0.1911727
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S8	4.331146	3.9108521	-0.42029393
+two_replicates_per_visit	R+2-BR10	Red-cell and ferritin panel	S9	4.3194393	3.48718	-0.83225932
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S1	1.7464165	2.1039692	0.3575527
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S10	2.2100614	1.7532545	-0.45680697
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S2	2.1139713	1.8663004	-0.24767085
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S3	2.0798586	2.1101791	0.030320496
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S4	1.7662797	1.6916804	-0.074599268
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S5	2.0765428	1.9578274	-0.11871534
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S6	2.2110719	1.9338792	-0.27719268
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S7	2.0901276	1.9552009	-0.13492663
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S8	1.9683205	1.8401251	-0.12819538
+two_replicates_per_visit	R+2-BR10	Hallmark coagulation	S9	2.0771845	1.7844444	-0.29274003
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S1	1.9895573	2.140585	0.15102773
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S10	2.3920201	1.9333827	-0.45863734
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S2	2.2279477	2.027167	-0.20078069
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S3	2.3932009	2.2490433	-0.14415755
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S4	1.9864105	1.7934221	-0.19298843
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S5	2.2446734	2.1520589	-0.092614522
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S6	2.4549005	2.1387604	-0.31614008
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S7	2.391212	2.177981	-0.21323105
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S8	2.1429928	2.1030998	-0.039893022
+two_replicates_per_visit	R+2-BR10	Hallmark complement	S9	2.3128574	2.0398612	-0.27299614
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S1	5.9195224	5.7543202	-0.16520221
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S10	5.8289162	6.1807875	0.35187133
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S2	5.8826575	5.8533843	-0.029273188
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S3	6.2809768	5.9616741	-0.31930277
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S4	5.6892027	5.4597134	-0.22948927
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S5	5.8780586	6.1334278	0.2553692
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S6	6.1307987	6.0406418	-0.090156835
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S7	5.9952313	5.9542922	-0.040939136
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S8	6.0602125	5.7707567	-0.28945576
+omit_high_fibrinogen_visit	BR10-BR0	Plasma marker panel	S9	5.6834356	5.8958812	0.21244562
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S1	3.4735184	4.6607987	1.1872803
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S10	3.359262	4.2251659	0.86590383
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S2	3.8430165	4.6309583	0.78794177
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S3	5.1295225	4.4414114	-0.68811108
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S4	3.8046518	4.8188749	1.0142231
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S5	3.7999448	3.8794179	0.079473072
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S6	5.2262798	4.4762949	-0.74998494
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S7	4.6211227	4.8065227	0.18540003
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S8	4.0622977	4.331146	0.26884825
+omit_high_fibrinogen_visit	BR10-BR0	Red-cell and ferritin panel	S9	3.6940952	4.3194393	0.62534413
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S1	1.4471169	1.2102365	-0.2368804
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S10	1.2883486	1.6976479	0.40929927
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S2	1.6415819	1.5457994	-0.095782486
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S3	1.7058405	1.5614952	-0.14434532
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S4	1.2386097	1.2556708	0.017061081
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S5	1.496875	1.594823	0.097948029
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S6	1.8783412	1.7143161	-0.16402516
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S7	1.6469936	1.5410818	-0.10591178
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S8	1.5513215	1.4677539	-0.083567624
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark coagulation	S9	1.3298464	1.5652402	0.23539374
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S1	1.9901022	1.7863142	-0.20378791
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S10	1.8203399	2.1700209	0.34968097
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S2	2.0922244	2.0407291	-0.051495369
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S3	2.2711249	2.1640962	-0.10702863
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S4	1.7948406	1.8013975	0.0065568801
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S5	1.9159591	2.0100333	0.094074279
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S6	2.391157	2.2472082	-0.14394878
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S7	2.3214343	2.1774292	-0.1440051
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S8	2.1238806	1.9406257	-0.18325486
+omit_high_fibrinogen_visit	BR10-BR0	Hallmark complement	S9	1.8635589	2.0906334	0.22707452
+omit_high_fibrinogen_visit	R+2-BR10	Plasma marker panel	S10	6.1807875	5.6686831	-0.51210443
+omit_high_fibrinogen_visit	R+2-BR10	Plasma marker panel	S2	5.8533843	5.7343422	-0.11904218
+omit_high_fibrinogen_visit	R+2-BR10	Plasma marker panel	S3	5.9616741	6.0659136	0.10423959
+omit_high_fibrinogen_visit	R+2-BR10	Plasma marker panel	S4	5.4597134	5.669309	0.20959559
+omit_high_fibrinogen_visit	R+2-BR10	Plasma marker panel	S5	6.1334278	6.1098094	-0.023618436
+omit_high_fibrinogen_visit	R+2-BR10	Plasma marker panel	S6	6.0406418	5.8878581	-0.15278374
+omit_high_fibrinogen_visit	R+2-BR10	Plasma marker panel	S7	5.9542922	5.9061182	-0.048174016
+omit_high_fibrinogen_visit	R+2-BR10	Plasma marker panel	S8	5.7707567	5.6641829	-0.10657384
+omit_high_fibrinogen_visit	R+2-BR10	Plasma marker panel	S9	5.8958812	5.6231171	-0.27276406
+omit_high_fibrinogen_visit	R+2-BR10	Red-cell and ferritin panel	S10	4.2251659	4.4631301	0.23796424
+omit_high_fibrinogen_visit	R+2-BR10	Red-cell and ferritin panel	S2	4.6309583	3.8557587	-0.77519951
+omit_high_fibrinogen_visit	R+2-BR10	Red-cell and ferritin panel	S3	4.4414114	3.9873794	-0.454032
+omit_high_fibrinogen_visit	R+2-BR10	Red-cell and ferritin panel	S4	4.8188749	3.8059242	-1.0129507
+omit_high_fibrinogen_visit	R+2-BR10	Red-cell and ferritin panel	S5	3.8794179	4.2822764	0.40285847
+omit_high_fibrinogen_visit	R+2-BR10	Red-cell and ferritin panel	S6	4.4762949	3.9614421	-0.51485277
+omit_high_fibrinogen_visit	R+2-BR10	Red-cell and ferritin panel	S7	4.8065227	4.61535	-0.1911727
+omit_high_fibrinogen_visit	R+2-BR10	Red-cell and ferritin panel	S8	4.331146	3.9108521	-0.42029393
+omit_high_fibrinogen_visit	R+2-BR10	Red-cell and ferritin panel	S9	4.3194393	3.48718	-0.83225932
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark coagulation	S10	1.8156	1.3075748	-0.50802516
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark coagulation	S2	1.671594	1.4209743	-0.25061974
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark coagulation	S3	1.6668199	1.6540582	-0.012761661
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark coagulation	S4	1.376169	1.2777211	-0.098447883
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark coagulation	S5	1.7066033	1.5562144	-0.15038888
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark coagulation	S6	1.8295897	1.5313223	-0.29826735
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark coagulation	S7	1.6526074	1.5077571	-0.14485027
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark coagulation	S8	1.587643	1.4098621	-0.1777809
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark coagulation	S9	1.6962462	1.3549708	-0.34127547
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark complement	S10	2.1700209	1.7127845	-0.45723634
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark complement	S2	2.0407291	1.8275896	-0.21313948
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark complement	S3	2.1640962	2.0231817	-0.14091449
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark complement	S4	1.8013975	1.5908908	-0.21050675
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark complement	S5	2.0100333	1.9214175	-0.088615871
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark complement	S6	2.2472082	1.930216	-0.31699217
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark complement	S7	2.1774292	1.9569285	-0.22050061
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark complement	S8	1.9406257	1.8736949	-0.066930838
+omit_high_fibrinogen_visit	R+2-BR10	Hallmark complement	S9	2.0906334	1.7972636	-0.29336984

@@ -1,0 +1,9 @@
+branch	contrast	n_groups_tested	n_groups_FDR05	n_FDR05_increase	n_FDR05_decrease	min_q	n_men	n_tests_in_branch
+low_tail	BR10-BR0	292	17	8	9	0.0036591328	10	568
+low_tail	R+2-BR10	276	114	2	112	0.0032250416	10	568
+observed	BR10-BR0	292	20	10	10	0.0030183088	10	568
+observed	R+2-BR10	276	112	2	110	0.0028481889	10	568
+omit_high_fibrinogen_visit	BR10-BR0	292	21	10	11	0.0014657962	10	566
+omit_high_fibrinogen_visit	R+2-BR10	274	127	3	124	0.0011653771	9	566
+unshifted	BR10-BR0	292	11	4	7	0.011188404	10	568
+unshifted	R+2-BR10	276	19	4	15	0.010058319	10	568
